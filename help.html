@@ -1,0 +1,1150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="description" content="Gomdori math graph — complete help and button-by-button reference guide (English / 한국어).">
+<meta name="theme-color" content="#0f766e">
+<title>Gomdori math graph — Help / 도움말</title>
+<style>
+  :root{
+    --bg:#f4f7f9; --card:#ffffff; --ink:#16202b; --muted:#586673; --line:#e2e8ef;
+    --brand:#0f766e; --brand-2:#4ca1af; --brand-soft:#e6f4f1;
+    --code:#f2f5f8; --warn:#8a4b0f; --warn-soft:#fdf3e6;
+    --shadow:0 1px 2px rgba(16,24,40,.05), 0 10px 26px rgba(16,24,40,.05);
+    --radius:14px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0e1418; --card:#161d23; --ink:#e7edf2; --muted:#9aa8b4; --line:#26313a;
+      --brand:#63cdc1; --brand-2:#4ca1af; --brand-soft:#16302d;
+      --code:#1c252c; --warn:#f0b779; --warn-soft:#2a2117;
+      --shadow:none;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",Arial,sans-serif;
+    line-height:1.65; font-size:16px;
+  }
+  .topbar{
+    position:sticky; top:0; z-index:20;
+    background:var(--card); border-bottom:1px solid var(--line);
+  }
+  .topbar-inner{
+    max-width:1040px; margin:0 auto; padding:10px 16px;
+    display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+  }
+  .brand{font-weight:800; letter-spacing:-.01em; font-size:1rem; margin-right:auto}
+  .brand span{color:var(--brand); font-weight:700}
+  .langsw{display:flex; gap:6px; align-items:center; flex-wrap:wrap}
+  .langsw button{
+    font:inherit; font-size:.85rem; font-weight:600; cursor:pointer;
+    padding:5px 12px; border-radius:999px; border:1.5px solid var(--brand);
+    background:transparent; color:var(--brand);
+  }
+  .langsw button.on{background:var(--brand); color:#fff; border-color:var(--brand)}
+  .langsw a.tlink{
+    font-size:.85rem; font-weight:600; text-decoration:none;
+    color:var(--ink); border:1.5px solid var(--line); padding:5px 12px; border-radius:999px;
+  }
+  .wrap{max-width:1040px; margin:0 auto; padding:20px 16px 72px}
+
+  .hero{
+    background:linear-gradient(135deg,#134e4a,#4ca1af);
+    color:#fff; border-radius:var(--radius); padding:26px 20px; margin-bottom:6px;
+  }
+  .hero h1{margin:0 0 6px; font-size:1.6rem; line-height:1.25; letter-spacing:-.02em}
+  .hero p{margin:0; opacity:.92; font-size:.98rem}
+  .hero .meta{margin-top:12px; font-size:.82rem; opacity:.86}
+
+  h2{
+    font-size:1.22rem; margin:34px 0 10px; letter-spacing:-.01em;
+    display:flex; align-items:center; gap:10px;
+  }
+  h2 .num{
+    flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center;
+    width:30px; height:30px; border-radius:9px; background:var(--brand); color:#fff;
+    font-size:.9rem; font-weight:800;
+  }
+  h3{font-size:1.02rem; margin:22px 0 8px; color:var(--brand)}
+  h4{font-size:.97rem; margin:0; line-height:1.4}
+  p{margin:8px 0}
+  ul,ol{margin:8px 0; padding-left:1.25rem}
+  li{margin:5px 0}
+  a{color:var(--brand)}
+  code{
+    background:var(--code); border:1px solid var(--line); border-radius:6px;
+    padding:1px 5px; font-size:.9em;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+  }
+
+  .card{
+    background:var(--card); border:1px solid var(--line); border-radius:var(--radius);
+    padding:16px 18px; margin:12px 0; box-shadow:var(--shadow);
+  }
+  .card.tight{padding:12px 14px}
+  .lead{color:var(--muted); font-size:.95rem}
+
+  .toc{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:8px 16px; margin:14px 0 4px}
+  .toc summary{cursor:pointer; font-weight:700; padding:8px 0}
+  .toc ol{columns:1; margin:6px 0 12px}
+  @media(min-width:820px){ .toc ol{columns:2; column-gap:32px} }
+  .toc li{break-inside:avoid}
+  .toc a{text-decoration:none}
+  .toc a:hover{text-decoration:underline}
+
+  /* screen map */
+  .map{border:1px solid var(--line); border-radius:12px; overflow:hidden; margin:12px 0; background:var(--card)}
+  .map-row{padding:10px 12px; border-bottom:1px solid var(--line); font-size:.86rem; display:flex; gap:8px; flex-wrap:wrap; align-items:center}
+  .map-row:last-child{border-bottom:0}
+  .map-tag{font-weight:800; color:var(--brand); margin-right:4px}
+  .map-graph{background:var(--brand-soft); min-height:76px; align-items:center; justify-content:center; font-weight:700; color:var(--brand)}
+  .map-cell{border:1px solid var(--line); border-radius:7px; padding:3px 8px; background:var(--bg); font-size:.8rem}
+
+  /* button reference entries */
+  .grid2{display:grid; gap:12px; grid-template-columns:1fr; margin:12px 0}
+  @media(min-width:840px){ .grid2{grid-template-columns:1fr 1fr} }
+  .btn{
+    background:var(--card); border:1px solid var(--line); border-radius:12px;
+    padding:14px 15px; box-shadow:var(--shadow);
+  }
+  .btn-head{display:flex; gap:10px; align-items:flex-start; margin-bottom:6px}
+  .btn p{margin:6px 0 0; font-size:.93rem; color:var(--ink)}
+  .btn p.muted, .muted{color:var(--muted)}
+  .k{
+    flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center;
+    min-width:2.5em; padding:5px 9px; border-radius:9px;
+    font-weight:700; font-size:.85rem; line-height:1.2; color:#fff; background:#5b6472;
+    text-align:center;
+  }
+  .k-teal{background:#0f766e}
+  .k-blue{background:#2b6cb0}
+  .k-ink{background:#334155}
+  .k-green{background:#2f855a}
+  .k-orange{background:#c05621}
+  .k-red{background:#b83232}
+  .k-purple{background:#6b46c1}
+  .k-plum{background:#8e4585}
+  .k-gray{background:#6b7280}
+  .k-olive{background:#6b7d3a}
+
+  .note{
+    border-left:4px solid var(--brand-2); background:var(--brand-soft);
+    border-radius:0 10px 10px 0; padding:10px 14px; margin:12px 0; font-size:.93rem;
+  }
+  .warn{
+    border-left:4px solid var(--warn); background:var(--warn-soft);
+    border-radius:0 10px 10px 0; padding:10px 14px; margin:12px 0; font-size:.93rem;
+  }
+  .tw{overflow-x:auto; margin:10px 0; -webkit-overflow-scrolling:touch}
+  table{border-collapse:collapse; width:100%; font-size:.9rem; min-width:520px}
+  th,td{border:1px solid var(--line); padding:7px 10px; text-align:left; vertical-align:top}
+  th{background:var(--brand-soft); font-weight:700; white-space:nowrap}
+  tbody tr:nth-child(even) td{background:rgba(127,127,127,.035)}
+
+  footer{
+    max-width:1040px; margin:0 auto; padding:24px 16px 56px;
+    color:var(--muted); font-size:.86rem; border-top:1px solid var(--line);
+  }
+  footer a{color:var(--brand)}
+  .totop{display:inline-block; margin-top:10px; font-weight:600}
+  @media print{
+    .topbar{position:static}
+    .btn,.card,.map{box-shadow:none}
+    .doc[hidden]{display:none !important}
+    body{background:#fff}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">Gomdori math graph <span>· Help</span></div>
+    <nav class="langsw" aria-label="Language / 언어">
+      <button type="button" data-set-lang="en" class="on" aria-pressed="true">English</button>
+      <button type="button" data-set-lang="ko" aria-pressed="false">한국어</button>
+      <a class="tlink" href="terms.html">Terms of Service</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+<!-- ==================================================================== -->
+<!-- ENGLISH                                                              -->
+<!-- ==================================================================== -->
+<div class="doc" data-lang="en">
+
+  <section class="hero">
+    <h1>Gomdori math graph — Help &amp; User Guide</h1>
+    <p>Every button, every popup, and the input rules of version 300, in the order you meet them on the screen.</p>
+    <div class="meta">App version 300.0.0 · Guide updated 2026-12-15 · <a href="terms.html" style="color:#fff;text-decoration:underline">Terms of Service</a></div>
+  </section>
+
+  <details class="toc" open>
+    <summary>Contents</summary>
+    <ol>
+      <li><a href="#en-new">What is new in version 300</a></li>
+      <li><a href="#en-start">Quick start</a></li>
+      <li><a href="#en-layout">The screen, area by area</a></li>
+      <li><a href="#en-touch">Touch: pan and zoom</a></li>
+      <li><a href="#en-bar">Range &amp; grid bar — button reference</a></li>
+      <li><a href="#en-row1">Action row 1 — button reference</a></li>
+      <li><a href="#en-row2">Action row 2 — button reference</a></li>
+      <li><a href="#en-fn1">Function row, top line — button reference</a></li>
+      <li><a href="#en-fn2">Function row, bottom line — button reference</a></li>
+      <li><a href="#en-label">Graph Label Settings &amp; intersections</a></li>
+      <li><a href="#en-dialogs">Other popups — button reference</a></li>
+      <li><a href="#en-analysis">Function Analysis — what it prints</a></li>
+      <li><a href="#en-syntax">Input syntax</a></li>
+      <li><a href="#en-tips">Tips, limits &amp; troubleshooting</a></li>
+      <li><a href="#en-info">App information</a></li>
+    </ol>
+  </details>
+
+  <!-- 1 ---------------------------------------------------------------- -->
+  <h2 id="en-new"><span class="num">1</span>What is new in version 300</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Area</strong> replaces the old <em>Integrate</em> button and opens a roomier screen: two function boxes with library shortcuts, Above/Below direction, Full/Custom range, an <em>Intersection</em> button and an area result.</li>
+      <li><strong>Label → Intersection</strong> now opens a picker. Choose any functions, apply, and the graph keeps only those curves and their intersection points. A new <strong>Points</strong> button lists every intersection of every chosen pair.</li>
+      <li>The built-in <strong>Function Library</strong> holds a large set of curves, beginning with <em>Gomdori Blossom</em>.</li>
+      <li>One-finger pan and two-finger pinch react immediately; the range and grid boxes are rewritten the moment you lift your finger, with the numbers rounded to a clean step.</li>
+      <li>When you zoom past a window width of <strong>0.02</strong>, the outer axis numbers step aside and a small box in the corner prints the range and the grid step in superscript form.</li>
+      <li><strong>Function Analysis</strong> (the <code>Fn N</code> button) now also handles circles, ellipses, <code>x=f(y)</code> and short implicit curves, not only <code>y=f(x)</code>.</li>
+      <li>This guide and the Terms of Service page are new and live outside the app, so they can be corrected without shipping a new build.</li>
+    </ul>
+  </div>
+
+  <!-- 2 ---------------------------------------------------------------- -->
+  <h2 id="en-start"><span class="num">2</span>Quick start</h2>
+  <div class="card">
+    <ol>
+      <li>Open the app. A Gomdori (bear) curve is already drawn on a <code>−10 … 10</code> window.</li>
+      <li>Tap the equation field of <strong>Fn 1</strong> and type something. <code>y=sin(x)</code> and <code>x^2+y^2=9</code> both work; exponents turn into superscripts as you type.</li>
+      <li>Press <strong>P</strong> to draw only this function, or <strong>Plot</strong> to draw every function in the list.</li>
+      <li>Drag with one finger to move the view, pinch with two fingers to zoom. The four range boxes and two grid boxes follow you.</li>
+      <li>Tap <strong>Label</strong> to choose which points and labels are printed on the graph.</li>
+      <li>Tap <strong>JPG</strong> to save the picture, or <strong>G</strong> to load a curve from the built-in library.</li>
+    </ol>
+  </div>
+
+  <!-- 3 ---------------------------------------------------------------- -->
+  <h2 id="en-layout"><span class="num">3</span>The screen, area by area</h2>
+  <p class="lead">From the top of the screen downwards:</p>
+  <div class="map">
+    <div class="map-row map-graph"><span class="map-tag">1</span> Graph area — the drawing</div>
+    <div class="map-row"><span class="map-tag">2</span>
+      <span class="map-cell">1:1</span><span class="map-cell">10</span><span class="map-cell">15</span>
+      <span class="map-cell">X min</span><span class="map-cell">X max</span><span class="map-cell">Y min</span><span class="map-cell">Y max</span>
+      <span class="map-cell">X grid</span><span class="map-cell">Y grid</span>
+    </div>
+    <div class="map-row"><span class="map-tag">3</span>
+      <span class="map-cell">Plot</span><span class="map-cell">JPG</span><span class="map-cell">Clear</span>
+      <span class="map-cell">Rotate</span><span class="map-cell">Area</span><span class="map-cell">Tune</span>
+    </div>
+    <div class="map-row"><span class="map-tag">4</span>
+      <span class="map-cell">Help</span><span class="map-cell">+ Add Function</span><span class="map-cell">Label</span>
+    </div>
+    <div class="map-row"><span class="map-tag">5</span>
+      <span class="map-cell">Fn 1 · equation · P · D</span>
+      <span class="map-cell">X min · X max · Y min · Y max · L · B · S · G · F</span>
+    </div>
+  </div>
+  <div class="card tight">
+    <ol>
+      <li><strong>Graph area</strong> — half of the screen. Tap, drag and pinch here; buttons elsewhere are unaffected.</li>
+      <li><strong>Range &amp; grid bar</strong> — the current window and grid spacing, plus three shortcuts.</li>
+      <li><strong>Action row 1</strong> — six actions that act on the whole graph.</li>
+      <li><strong>Action row 2</strong> — Help, a new function row, and the label settings.</li>
+      <li><strong>Function list</strong> — one two-line row per function; the list scrolls when it grows.</li>
+    </ol>
+  </div>
+
+  <!-- 4 ---------------------------------------------------------------- -->
+  <h2 id="en-touch"><span class="num">4</span>Touch: pan and zoom</h2>
+  <div class="card">
+    <ul>
+      <li><strong>One finger — move.</strong> The graph starts following your finger after a 5&nbsp;px move, like a map. There is no limit on how far you can travel; the window may leave the range written in the boxes.</li>
+      <li><strong>Two fingers — zoom.</strong> The point between your fingers stays put while the scale changes. One pinch can magnify or shrink between 0.05× and 20×; the window width and height stay between <code>0.001</code> and <code>1000</code>.</li>
+      <li><strong>While you move</strong>, the picture refreshes about eight times a second so the phone stays responsive; the six boxes below are not touched.</li>
+      <li><strong>When you lift your finger</strong>, both range endpoints are rounded to a clean step (for example <code>12500.54356</code> becomes <code>12500.543</code>), the grid step is re-fitted, the six boxes are rewritten and the graph is drawn once more.</li>
+      <li><strong>Grid follows the window.</strong> The step is chosen from 1, 2 and 5 × 10<sup>n</sup> so that about 6 to 20 cells fit across the screen; a step you typed yourself is kept while it stays in that comfortable band.</li>
+      <li><strong>Very high magnification.</strong> When the window is <code>0.02</code> wide or narrower, the outer axis numbers are hidden and a translucent box at the bottom right of the graph prints the range and grid, for example <code>−4×10⁻³ ≤ x ≤ 5×10⁻³</code> and <code>Grid: 2×10⁻⁴</code>. The boxes below always keep the exact numbers.</li>
+      <li><strong>Labels grow.</strong> While zoomed in, point labels become one step larger for every 0.1× of magnification, up to the maximum of 35.</li>
+      <li><strong>Going back.</strong> <strong>10</strong> or <strong>15</strong> return to a fixed window (and reset the grid), <strong>1:1</strong> squares the scale, and <strong>Plot</strong> returns the window to the range that was set in the boxes before you zoomed.</li>
+    </ul>
+  </div>
+
+  <!-- 5 ---------------------------------------------------------------- -->
+  <h2 id="en-bar"><span class="num">5</span>Range &amp; grid bar — button reference</h2>
+  <div class="grid2">
+    <article class="btn" id="en-b-11">
+      <div class="btn-head"><span class="k k-teal">1:1</span><h4>1:1 — equal scale on both axes</h4></div>
+      <p>Keeps the current Y range and widens or narrows X to match the screen's shape, so one unit on X looks as long as one unit on Y. The new X endpoints are then rounded by the same rule used after a gesture. Works while zoomed: the view and all boxes change immediately.</p>
+    </article>
+    <article class="btn" id="en-b-10">
+      <div class="btn-head"><span class="k k-blue">10</span><h4>10 — the −10 … 10 preset</h4></div>
+      <p>Sets X and Y to <code>−10 … 10</code> and both grid boxes to <code>1.0</code>, and leaves zoom state. The button flashes red for a moment as confirmation.</p>
+    </article>
+    <article class="btn" id="en-b-15">
+      <div class="btn-head"><span class="k k-teal">15</span><h4>15 — the −15 … 15 preset</h4></div>
+      <p>Sets X and Y to <code>−15 … 15</code> and both grid boxes to <code>1.0</code>, and leaves zoom state.</p>
+    </article>
+    <article class="btn" id="en-b-xmin">
+      <div class="btn-head"><span class="k k-orange">X min</span><h4>X min — left edge of the window</h4></div>
+      <p>Type a number and press <strong>Enter</strong>. It must be smaller than X max; otherwise the value is ignored.</p>
+    </article>
+    <article class="btn" id="en-b-xmax">
+      <div class="btn-head"><span class="k k-orange">X max</span><h4>X max — right edge of the window</h4></div>
+      <p>Type a number and press <strong>Enter</strong>. Must be larger than X min.</p>
+    </article>
+    <article class="btn" id="en-b-ymin">
+      <div class="btn-head"><span class="k k-purple">Y min</span><h4>Y min — bottom edge of the window</h4></div>
+      <p>Type a number and press <strong>Enter</strong>. Must be smaller than Y max.</p>
+    </article>
+    <article class="btn" id="en-b-ymax">
+      <div class="btn-head"><span class="k k-purple">Y max</span><h4>Y max — top edge of the window</h4></div>
+      <p>Type a number and press <strong>Enter</strong>. Must be larger than Y min.</p>
+    </article>
+    <article class="btn" id="en-b-xgrid">
+      <div class="btn-head"><span class="k k-green">X grid</span><h4>X grid — distance between vertical grid lines</h4></div>
+      <p>For example <code>1.0</code> draws a dashed line every unit. Press <strong>Enter</strong> to apply; must be greater than 0.</p>
+    </article>
+    <article class="btn" id="en-b-ygrid">
+      <div class="btn-head"><span class="k k-green">Y grid</span><h4>Y grid — distance between horizontal grid lines</h4></div>
+      <p>Same rule as X grid. Pan and zoom rewrite both grid boxes automatically.</p>
+    </article>
+  </div>
+  <div class="note">X boxes are tinted peach, Y boxes lavender and grid boxes green, so you can tell at a glance which axis a box belongs to.</div>
+
+  <!-- 6 ---------------------------------------------------------------- -->
+  <h2 id="en-row1"><span class="num">6</span>Action row 1 — button reference</h2>
+  <div class="grid2">
+    <article class="btn" id="en-b-plot">
+      <div class="btn-head"><span class="k k-gray">Plot</span><h4>Plot — draw every function</h4></div>
+      <p>Draws all rows that hold an equation, each in its own colour, using the <em>plot Graph</em> label settings. It also releases the "only the checked functions" state set by the intersection picker, returns from P and Area mode, and brings a zoomed window back to the range set in the boxes.</p>
+    </article>
+    <article class="btn" id="en-b-jpg">
+      <div class="btn-head"><span class="k k-gray">JPG</span><h4>JPG — save the picture</h4></div>
+      <p>Saves the graph as a JPEG (quality 95). On Android the system's <em>Save as</em> dialog opens every time, so you choose the folder and name; if that window cannot open, the file goes to <code>Pictures/GomdoriGraph</code> and then to the app's own <code>saved_graphs</code> folder. The default name is <code>gomdori_graph_YYYYMMDD_HHMMSS.jpg</code>.</p>
+    </article>
+    <article class="btn" id="en-b-clear">
+      <div class="btn-head"><span class="k k-red">Clear</span><h4>Clear — empty the drawing</h4></div>
+      <p>Removes every curve from the graph and stops a running rotation. The function rows and the equations in them stay; press <strong>Plot</strong> or <strong>P</strong> to draw again.</p>
+    </article>
+    <article class="btn" id="en-b-rotate">
+      <div class="btn-head"><span class="k k-gray">Rotate</span><h4>Rotate — turn the curves</h4></div>
+      <p>Opens the Rotation popup for every non-empty function. If an animation is already running you get <em>Animation in progress</em>; if no row holds an equation, <em>No functions to rotate</em>.</p>
+    </article>
+    <article class="btn" id="en-b-area">
+      <div class="btn-head"><span class="k k-gray">Area</span><h4>Area — area between two curves</h4></div>
+      <p>Opens the Integration screen. Enter Function 1 and Function 2, choose the side and the x range, press <strong>Calc Area</strong>, and the app fills the region and prints the area.</p>
+    </article>
+    <article class="btn" id="en-b-tune">
+      <div class="btn-head"><span class="k k-gray">Tune</span><h4>Tune — the look of the graph</h4></div>
+      <p>Opens Graph Style: axis and grid widths, their colours, and the background. The same popup holds <strong>Open Source Licenses</strong> and <strong>Terms of Service</strong>.</p>
+    </article>
+  </div>
+
+  <!-- 7 ---------------------------------------------------------------- -->
+  <h2 id="en-row2"><span class="num">7</span>Action row 2 — button reference</h2>
+  <div class="grid2">
+    <article class="btn" id="en-b-help">
+      <div class="btn-head"><span class="k k-purple">Help</span><h4>Help — this page</h4></div>
+      <p>Opens this guide in your phone's browser, so it always shows the newest version. A connection is needed for this and for nothing else in the app.</p>
+    </article>
+    <article class="btn" id="en-b-add">
+      <div class="btn-head"><span class="k k-blue">+ Add Function</span><h4>+ Add Function — one more row</h4></div>
+      <p>Appends a new function row with the range <code>−10 … 10</code>. The new row takes the first colour that no other row is using, and the list scrolls to it.</p>
+    </article>
+    <article class="btn" id="en-b-label">
+      <div class="btn-head"><span class="k k-purple">Label</span><h4>Label — what is printed on the graph</h4></div>
+      <p>Opens <strong>Graph Label Settings</strong>: text size, intercepts, maximum and minimum points, intersections and function labels, set separately for P, Plot and Area graphs.</p>
+    </article>
+  </div>
+
+  <!-- 8 ---------------------------------------------------------------- -->
+  <h2 id="en-fn1"><span class="num">8</span>Function row, top line — button reference</h2>
+  <div class="grid2">
+    <article class="btn" id="en-b-fn">
+      <div class="btn-head"><span class="k k-teal">Fn N</span><h4>Fn N — Function Analysis</h4></div>
+      <p>The coloured badge on the left. Tap it to analyse the equation in that row: critical points, x-intercepts, y-intercepts and, for circles and ellipses, the highest and lowest points. An empty row answers <em>No function to analyze</em>. See section 12 for exactly what is printed.</p>
+    </article>
+    <article class="btn" id="en-b-eq">
+      <div class="btn-head"><span class="k k-ink">equation</span><h4>The equation field</h4></div>
+      <p>The wide white box. Type <code>y=sin(x)</code>, a bare expression, an implicit equation or <code>x=f(y)</code>. The hint inside reads <em>Enter function (G:Library, F:Symmetry)</em>. Press <strong>Enter</strong> to apply. A long press pastes the last equation that <strong>D</strong> removed.</p>
+    </article>
+    <article class="btn" id="en-b-p">
+      <div class="btn-head"><span class="k k-blue">P</span><h4>P — draw only this function</h4></div>
+      <p>The graph shows this row alone, with the <em>p Graph</em> label settings, and leaves zoom. Use it to study one curve without deleting the others; <strong>Plot</strong> brings the rest back.</p>
+    </article>
+    <article class="btn" id="en-b-d">
+      <div class="btn-head"><span class="k k-red">D</span><h4>D — delete this row</h4></div>
+      <p>Copies the equation to the clipboard, then removes the row. The remaining rows are renumbered <code>Fn 1</code>, <code>Fn 2</code> … from the top, and each keeps its colour.</p>
+    </article>
+  </div>
+
+  <!-- 9 ---------------------------------------------------------------- -->
+  <h2 id="en-fn2"><span class="num">9</span>Function row, bottom line — button reference</h2>
+  <div class="grid2">
+    <article class="btn" id="en-b-range">
+      <div class="btn-head"><span class="k k-olive">4 boxes</span><h4>X min · X max · Y min · Y max</h4></div>
+      <p>This function's own range, tinted with the colour of its curve. It travels with the function when you save or load it, and rotation samples the curve between X min and X max. The visible window is still set by the bar at the top.</p>
+    </article>
+    <article class="btn" id="en-b-l">
+      <div class="btn-head"><span class="k k-red">L</span><h4>L — line colour and width</h4></div>
+      <p>Opens <em>Select Color</em>: a 4 × 6 palette and a <strong>Line Width:</strong> box. Tap a swatch to apply at once, or type a width and press <strong>Apply</strong>. The badge and range boxes take the new colour.</p>
+    </article>
+    <article class="btn" id="en-b-b">
+      <div class="btn-head"><span class="k k-olive">B</span><h4>B — outline around the line</h4></div>
+      <p>Opens <em>Select Outline</em>: outline colour and <strong>Outline Width:</strong>. A width of <code>0</code> means no outline; a wider outline makes the curve stand out against a busy background.</p>
+    </article>
+    <article class="btn" id="en-b-s">
+      <div class="btn-head"><span class="k k-green">S</span><h4>S — save this function</h4></div>
+      <p>Opens <em>Save Function</em>. Type a name and press <strong>Save</strong>; the equation, colour, widths and range are stored on the phone (<code>functions.json</code>). Leave the name empty to get <code>UserFunction_YYYYMMDD_HHMMSS</code>. An invalid range is reported instead of saved.</p>
+    </article>
+    <article class="btn" id="en-b-g">
+      <div class="btn-head"><span class="k k-blue">G</span><h4>G — the built-in library</h4></div>
+      <p>Opens <em>Function Library</em>: the built-in curves in four columns, with a search box. It starts with Gomdori Blossom, Galaxy Spiral, Gomdori Square, Gomdori Square 15 and Gomdori Heart 15. Tapping one loads its equation and range into this row and draws it alone.</p>
+    </article>
+    <article class="btn" id="en-b-f">
+      <div class="btn-head"><span class="k k-purple">F</span><h4>F — symmetry</h4></div>
+      <p>Opens <em>Symmetry</em> with five tick boxes: X-axis (y→−y), Y-axis (x→−x), Origin, y=x and y=−x. Tick as many as you like and press <strong>Apply</strong>; a new row is created for each one, named after the original with a suffix.</p>
+    </article>
+  </div>
+
+  <!-- 10 --------------------------------------------------------------- -->
+  <h2 id="en-label"><span class="num">10</span>Graph Label Settings &amp; intersections</h2>
+  <div class="card">
+    <p>The <strong>Label</strong> button opens <em>Graph Label Settings</em>. Settings are kept separately for the three kinds of graph, so you can turn on a lot for a single curve and almost nothing for a full plot.</p>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Control</th><th>What it does</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Apply to</strong></td><td>One of <strong>p Graph</strong>, <strong>plot Graph</strong> or <strong>Integral Graph</strong>. Only the selected kind is edited; the others keep their own values.</td></tr>
+          <tr><td><strong>Text Size</strong></td><td>Slider from <strong>15 to 35</strong>, default <strong>25</strong>, with the number beside it. Zooming in raises the printed size by itself, up to 35.</td></tr>
+          <tr><td><strong>X Intercept</strong></td><td>Marks where the curve crosses the x-axis.</td></tr>
+          <tr><td><strong>Y Intercept</strong></td><td>Marks where the curve crosses the y-axis.</td></tr>
+          <tr><td><strong>Maximum Point</strong> / <strong>Minimum Point</strong></td><td>Marks the highest and lowest points found in the visible window.</td></tr>
+          <tr><td><strong>Intersection</strong></td><td>The tick box switches intersection marks on and off. The text next to it, <em>Intersection (Fn1~Fn3)</em> or the names you chose, opens the picker.</td></tr>
+          <tr><td><strong>Function Labels</strong></td><td>Prints each equation in the top right corner of the graph.</td></tr>
+          <tr><td><strong>Apply</strong> / <strong>Cancel</strong></td><td>Apply stores the values and redraws; Cancel closes without changes.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted">Starting values: <em>plot Graph</em> shows Intersection and Function Labels; <em>p Graph</em> shows all five; <em>Integral Graph</em> shows Function Labels only. The Intersection row is hidden in P and Integral mode.</p>
+  </div>
+
+  <h3 id="en-intersect">Intersection Functions — choosing which curves to compare</h3>
+  <div class="grid2">
+    <article class="btn">
+      <div class="btn-head"><span class="k k-ink">list</span><h4>The list of equations</h4></div>
+      <p>Every row that holds an equation appears as <em>Fn 1: expression</em> with a tick box. Long expressions wrap instead of overlapping. Tapping the expression opens the same Function Analysis as the <code>Fn N</code> badge.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-green">Apply</span><h4>Apply — keep only these curves</h4></div>
+      <p>Stores the ticks, draws only the ticked functions and their pairwise intersections, and closes both this popup and Graph Label Settings so you land back on the graph. <strong>Plot</strong> undoes the filtering.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-blue">Points</span><h4>Points — list every intersection</h4></div>
+      <p>Needs at least two ticked functions; otherwise a short notice asks for two. Opens <em>Intersection Points</em>, which prints the chosen equations, then every pair (<em>Fn 1, Fn 2</em> …) and its points, up to 21 per pair, with <em>No</em> when a pair never meets.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-gray">Cancel</span><h4>Cancel — back to Label</h4></div>
+      <p>Closes only the picker and returns to Graph Label Settings with the previous selection untouched.</p>
+    </article>
+  </div>
+  <div class="note">Points are ordered from top to bottom, and left to right when two share a height. The list is calculated in the background, so a long list shows <em>Calculating...</em> first and never freezes the screen. A first-time selection ticks explicit functions and circles or ellipses among Fn 1 to Fn 3, so the common case needs no work.</div>
+
+  <!-- 11 --------------------------------------------------------------- -->
+  <h2 id="en-dialogs"><span class="num">11</span>Other popups — button reference</h2>
+
+  <h3>Select Color / Select Outline</h3>
+  <div class="card">
+    <p>24 colour swatches in four columns, then a width box (<strong>Line Width:</strong> or <strong>Outline Width:</strong>), then <strong>Apply</strong> and <strong>Cancel</strong>. Tapping a swatch applies colour and width immediately and closes the popup.</p>
+  </div>
+
+  <h3>Function Library</h3>
+  <div class="grid2">
+    <article class="btn">
+      <div class="btn-head"><span class="k k-ink">Search</span><h4>Search box</h4></div>
+      <p>Filters the built-in curves by name as you type; clearing it brings the whole list back.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-green">curve</span><h4>A curve button</h4></div>
+      <p>Loads that equation and its recommended range into the row you pressed <strong>G</strong> on, then draws it alone.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-gray">Close</span><h4>Close</h4></div>
+      <p>Closes the library without loading anything.</p>
+    </article>
+  </div>
+
+  <h3>Save Function / Manage Saved Functions</h3>
+  <div class="grid2">
+    <article class="btn">
+      <div class="btn-head"><span class="k k-green">Save</span><h4>Save</h4></div>
+      <p>Stores the equation under the name you typed and shows a short <em>"name" saved</em> confirmation.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-blue">Manage</span><h4>Manage</h4></div>
+      <p>Opens <em>Manage Saved Functions</em>: one button per saved name, a red <strong>Delete</strong> under each, and <strong>Close</strong>. Tapping a name loads the function into the current row and draws it; Delete asks for confirmation in a <em>Confirm Delete</em> popup with <strong>Delete</strong> and <strong>Cancel</strong>.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-gray">Cancel</span><h4>Cancel</h4></div>
+      <p>Closes the save popup without storing anything.</p>
+    </article>
+  </div>
+
+  <h3>Rotation</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Control</th><th>Meaning</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Center X</strong>, <strong>Y</strong></td><td>The point the curves turn around; default <code>0</code>, <code>0</code>.</td></tr>
+        <tr><td><strong>Angle</strong></td><td>Total turn in degrees, default <code>360</code>.</td></tr>
+        <tr><td><strong>Step</strong></td><td>Turn between two copies, default <code>10</code>°; a step of 0 or more than 360 is corrected.</td></tr>
+        <tr><td><strong>Points</strong></td><td>Samples per curve, default <code>1000</code>, allowed <code>100 … 5000</code>.</td></tr>
+        <tr><td><strong>Show traces</strong></td><td>Ticked: earlier copies stay on screen so the motion draws a fan. Cleared: one copy at a time.</td></tr>
+        <tr><td><strong>Apply</strong> / <strong>Cancel</strong></td><td>Starts the animation, or closes. Non-numbers produce <em>Please enter valid numbers.</em></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note">Rotating a <code>y=f(x)</code> curve samples it between its own X min and X max; each copy gets a new colour. Implicit curves are not turned, they are simply redrawn once for each angle. A red line at the top reminds you that only explicit functions rotate.</div>
+
+  <h3>Area — the Integration screen</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>Control</th><th>What it does</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1. Function 1</strong> and its <strong>A</strong>, <strong>Save</strong>, <strong>Manage</strong></td><td>The first curve. With <em>Above</em> it is treated as the upper edge of the filled region. <strong>A</strong> opens <em>Select Function</em> with ready-made equations: short ones three per row (≤ 14 characters) and long ones one per row, plus anything you saved in this screen. Save and Manage work as they do in a function row.</td></tr>
+        <tr><td><strong>2. Function 2</strong> and its <strong>A</strong>, <strong>Save</strong>, <strong>Manage</strong></td><td>The second curve. The direction below is measured against this one.</td></tr>
+        <tr><td><strong>3. Direction (based on Function 2)</strong></td><td><strong>Above</strong> fills between Function 2 and Function 1 where Function 1 is higher; <strong>Below</strong> fills the other side.</td></tr>
+        <tr><td><strong>4. Range (x range)</strong></td><td><strong>Full</strong> uses the whole visible window; <strong>Custom</strong> enables two boxes so you can give the start and end of x yourself.</td></tr>
+        <tr><td><strong>Intersection</strong></td><td>Finds where the two curves meet and shows the coordinates in a three-column grid; an empty box clears it.</td></tr>
+        <tr><td><strong>Function 1</strong> / <strong>Function 2</strong></td><td>Open the full analysis of that curve, or <em>Function 1 is empty</em> when nothing is typed.</td></tr>
+        <tr><td><strong>Area Result</strong></td><td>Printed just above the bottom row, as a multiple of π for trigonometric curves, as a power of e for exponential ones, and as a decimal otherwise.</td></tr>
+        <tr><td><strong>Calc Area</strong></td><td>Fills the region, switches the graph to the Integral label settings, and closes the popup. <em>No area found</em> means the two curves do not enclose a region in that range.</td></tr>
+        <tr><td><strong>Settings</strong></td><td><em>Area Interval</em> (default <code>0.01</code>), <em>Function Width</em> (<code>2</code>), <em>Reference Width</em> (<code>2</code>), <em>Function Color</em> (red), <em>Reference Color</em> (blue), <em>Area Fill Color</em> (light purple), with <strong>Apply</strong> and <strong>Cancel</strong>.</td></tr>
+        <tr><td><strong>Cancel</strong></td><td>Closes without calculating.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warn">A curve of the form <code>x=f(y)</code> is accepted but the app warns <em>x=f(y) function may produce inaccurate results.</em> For an exact area, write both curves as <code>y=f(x)</code>.</div>
+
+  <h3>Graph Style (Tune)</h3>
+  <div class="card">
+    <p><strong>X-axis width</strong>, <strong>Y-axis width</strong>, <strong>Grid width</strong>, <strong>X-axis color</strong>, <strong>Y-axis color</strong>, <strong>Grid color</strong> and <strong>Background</strong>. Each colour button opens a swatch picker. <strong>Apply</strong> keeps the changes and closes; <strong>Cancel</strong> puts back the values you opened the popup with. <strong>Open Source Licenses</strong> shows the licence text of the open-source libraries the app uses, with a <strong>Close</strong> button. <strong>Terms of Service</strong> opens the app terms of service page.</p>
+  </div>
+
+  <h3>Analysis result window</h3>
+  <div class="card">
+    <p>Tapping the coloured <code>Fn N</code> badge opens a popup titled <em>Function Analysis</em> with a scrollable result and <strong>Close</strong>. The list of what it prints is in the next section.</p>
+  </div>
+
+  <!-- 12 --------------------------------------------------------------- -->
+  <h2 id="en-analysis"><span class="num">12</span>Function Analysis — what it prints</h2>
+  <div class="card">
+    <p>The header repeats the equation as you typed it and the window used for the search:</p>
+    <ul>
+      <li><code>Function:</code> your equation with superscripts intact.</li>
+      <li><code>Range: X ∈ [ … ], Y ∈ [ … ]</code> — the current window.</li>
+      <li><strong>Critical Points</strong> — each maximum and minimum as <em>Max: (x, y)</em> or <em>Min: (x, y)</em>, or <em>None</em>.</li>
+      <li><strong>x-intercepts (y=0)</strong> — up to 40 values.</li>
+      <li><strong>y-intercepts (x=0)</strong> — up to 5 values.</li>
+    </ul>
+    <p>Values that sit close to a simple multiple of π are printed that way, for example <code>π/2</code> instead of <code>1.570796</code>. A circle or an ellipse reports its topmost point as <em>Max</em> and its bottommost point as <em>Min</em>. <code>x=f(y)</code>, short implicit curves and conics are solved numerically; implicit equations of 60 characters or more, and anything containing <code>random()</code>, deliberately return <em>None</em> because a fresh sample each time would make the answer move.</p>
+  </div>
+
+  <!-- 13 --------------------------------------------------------------- -->
+  <h2 id="en-syntax"><span class="num">13</span>Input syntax</h2>
+  <div class="card">
+    <h3 style="margin-top:0">The four shapes an equation can take</h3>
+    <div class="tw">
+      <table>
+        <thead><tr><th>You type</th><th>The app draws</th></tr></thead>
+        <tbody>
+          <tr><td><code>y=sin(x)</code> or just <code>sin(x)</code></td><td>An explicit curve, y as a function of x.</td></tr>
+          <tr><td><code>x^2+y^2=9</code> · <code>x^2/4+y^2/9=1</code> · <code>x^2-y^2=1</code></td><td>A circle, ellipse or hyperbola, drawn as an implicit curve with clean extreme points.</td></tr>
+          <tr><td><code>x=y^2</code></td><td>An x as a function of y, drawn sideways.</td></tr>
+          <tr><td><code>sin(x)*sin(y)=0.2</code></td><td>A general implicit curve f(x, y) = 0.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>Typing rules the field applies for you</h3>
+    <ul>
+      <li><strong>Superscripts.</strong> <code>x^2</code> shows as x<sup>2</sup>, <code>y^3</code> as y<sup>3</sup>. Letters work too (<code>x^n</code>), and <code>pi</code> turns into π as you type. A negative exponent such as <code>x^-1</code> stays as typed and is still computed correctly.</li>
+      <li><strong>Multiplication you may leave out.</strong> <code>2x</code>, <code>2(x+1)</code>, <code>x(x+1)</code>, <code>(x+1)(x-1)</code>, <code>xy</code>, <code>2sin(x)</code> and <code>(x+1)e</code> all become products.</li>
+      <li><strong>Constants.</strong> <code>pi</code> or <code>π</code>, <code>e</code>, and <code>tau</code>.</li>
+      <li><strong>Powers.</strong> <code>^</code> and <code>**</code> both work; <code>^(1/3)</code> is kept as a group.</li>
+      <li><strong>Case.</strong> Common names such as <code>SIN</code>, <code>COS</code>, <code>TAN</code>, <code>LN</code>, <code>LOG</code>, <code>SQRT</code>, <code>ABS</code> and <code>EXP</code> may be typed in capitals, and <code>X</code> and <code>Y</code> are read as x and y.</li>
+    </ul>
+    <h3>Functions you can call</h3>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Group</th><th>Names</th></tr></thead>
+        <tbody>
+          <tr><td>Trigonometric</td><td><code>sin</code> <code>cos</code> <code>tan</code> <code>sec</code> <code>csc</code> <code>cot</code></td></tr>
+          <tr><td>Inverse trigonometric</td><td><code>asin</code> <code>acos</code> <code>atan</code>, also <code>arcsin</code> <code>arccos</code> <code>arctan</code>, <code>acot</code> <code>asec</code> <code>acsc</code></td></tr>
+          <tr><td>Hyperbolic and inverse</td><td><code>sinh</code> <code>cosh</code> <code>tanh</code> <code>sech</code> <code>csch</code> <code>coth</code> <code>asinh</code> <code>acosh</code> <code>atanh</code> <code>asech</code> <code>acsch</code> <code>acoth</code></td></tr>
+          <tr><td>Logarithms</td><td><code>ln</code> (natural), <code>log</code> (base 10), <code>log10</code>, <code>log2</code>, <code>log3(x)</code> for another base, or <code>log(x, b)</code></td></tr>
+          <tr><td>Rounding and sign</td><td><code>abs</code> <code>sign</code> <code>floor</code> <code>ceil</code> <code>round</code></td></tr>
+          <tr><td>Other</td><td><code>sqrt</code> <code>exp</code> <code>erf</code> <code>pow</code> <code>max</code> <code>min</code> <code>atan2(y,x)</code> <code>random()</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><code>log3(9)</code> is 2; <code>log(x, 2)</code> is base-2 as well. <code>random()</code> returns a fresh number on every redraw, so the app leaves it out of the analysis.</p>
+  </div>
+
+  <!-- 14 --------------------------------------------------------------- -->
+  <h2 id="en-tips"><span class="num">14</span>Tips, limits &amp; troubleshooting</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Nothing is drawn.</strong> Check the equation for an unbalanced bracket and confirm the curve is inside the window. <code>P</code> shows one curve at a time and is the quickest way to find the broken row.</li>
+      <li><strong>A gap in the curve</strong> is a point outside the domain, for example <code>sqrt(x)</code> below zero or <code>ln(x)</code> at zero. Very large values, beyond about 10,000, are clipped on purpose.</li>
+      <li><strong>Too slow on a phone.</strong> Fewer rows, and shorter implicit equations, draw fastest. Long implicit expressions are the heaviest kind of curve.</li>
+      <li><strong>Intersections missing.</strong> Check that both functions are ticked in the picker and that they really meet inside the visible window. Intersection marks are only printed for the curves you chose.</li>
+      <li><strong>Labels crowded.</strong> Lower <em>Text Size</em> in Label, or turn off the labels you do not need. The graph prints at most 40 x-intercepts, 5 y-intercepts, 21 maximum and 21 minimum points, and 21 intersections.</li>
+      <li><strong>Restoring a view.</strong> <strong>10</strong>, <strong>15</strong> or <strong>1:1</strong> set a window outright; <strong>Plot</strong> returns to the last window set in the boxes.</li>
+      <li><strong>Saved functions</strong> live in <code>functions.json</code> on the phone only. Clearing the app's data removes them, so keep any equation you care about in the <strong>JPG</strong> picture or in a note.</li>
+      <li><strong>Copying an equation.</strong> <strong>D</strong> copies before deleting; a long press in another row's equation field pastes it back.</li>
+    </ul>
+  </div>
+
+  <!-- 15 --------------------------------------------------------------- -->
+  <h2 id="en-info"><span class="num">15</span>App information</h2>
+  <div class="card">
+    <div class="tw">
+      <table>
+        <tbody>
+          <tr><th>App</th><td>Gomdori math graph (곰돌이 수학 그래프)</td></tr>
+          <tr><th>Version</th><td>300.0.0</td></tr>
+          <tr><th>Developer</th><td>Sannaeum</td></tr>
+          <tr><th>Contact</th><td><a href="mailto:ugijil@gmail.com">ugijil@gmail.com</a></td></tr>
+          <tr><th>Terms of Service</th><td><a href="terms.html">terms.html</a> — effective 2026-12-15</td></tr>
+          <tr><th>Built-in library</th><td>Built-in Function Library: Gomdori Blossom, Gomdori Heart 15, Gomdori Square 15 and more</td></tr>
+          <tr><th>Data</th><td>No account, no collection. Equations and graphs are calculated on the phone, and saved functions stay on the phone.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-bottom:0"><a class="totop" href="#top">↑ Back to top</a></p>
+  </div>
+</div><!-- /en -->
+
+<!-- ==================================================================== -->
+<!-- KOREAN                                                               -->
+<!-- ==================================================================== -->
+<div class="doc" data-lang="ko" hidden>
+
+  <section class="hero">
+    <h1>곰돌이 수학 그래프 — 설명서</h1>
+    <p>300 버전의 모든 버튼과 팝업, 수식 입력 규칙을 화면에 보이는 순서대로 정리했습니다.</p>
+    <div class="meta">앱 버전 300.0.0 · 설명서 갱신 2026-12-15 · <a href="terms.html" style="color:#fff;text-decoration:underline">이용약관</a></div>
+  </section>
+
+  <details class="toc" open>
+    <summary>목차</summary>
+    <ol>
+      <li><a href="#ko-new">300 버전에서 달라진 점</a></li>
+      <li><a href="#ko-start">빠른 시작</a></li>
+      <li><a href="#ko-layout">화면 구성</a></li>
+      <li><a href="#ko-touch">손가락 조작 — 이동과 확대</a></li>
+      <li><a href="#ko-bar">범위·격자 줄 — 버튼 설명</a></li>
+      <li><a href="#ko-row1">동작 버튼 첫째 줄 — 버튼 설명</a></li>
+      <li><a href="#ko-row2">동작 버튼 둘째 줄 — 버튼 설명</a></li>
+      <li><a href="#ko-fn1">함수 묶음 윗줄 — 버튼 설명</a></li>
+      <li><a href="#ko-fn2">함수 묶음 아랫줄 — 버튼 설명</a></li>
+      <li><a href="#ko-label">그래프 라벨 설정과 교점</a></li>
+      <li><a href="#ko-dialogs">그 밖의 팝업 — 버튼 설명</a></li>
+      <li><a href="#ko-analysis">함수 분석 — 무엇을 보여 주는가</a></li>
+      <li><a href="#ko-syntax">수식 입력 규칙</a></li>
+      <li><a href="#ko-tips">요령·한계·문제 해결</a></li>
+      <li><a href="#ko-info">앱 정보</a></li>
+    </ol>
+  </details>
+
+  <!-- 1 -->
+  <h2 id="ko-new"><span class="num">1</span>300 버전에서 달라진 점</h2>
+  <div class="card">
+    <ul>
+      <li><strong>Area</strong>가 예전 <em>Integrate</em> 버튼을 대신하며, 더 넓은 화면으로 열립니다. 함수 두 개와 라이브러리 단추, 위/아래 방향, 전체/직접 범위, <em>Intersection</em> 단추, 넓이 결과가 한 화면에 있습니다.</li>
+      <li><strong>Label → Intersection</strong>을 누르면 함수를 고르는 팝업이 열립니다. 고른 함수만 남겨 그리고 그 교점을 표시하며, 새로 생긴 <strong>Points</strong> 단추로 고른 모든 쌍의 교점을 목록으로 볼 수 있습니다.</li>
+      <li>내장 함수 라이브러리에 담긴 곡선이 늘었고, 맨 앞이 <em>Gomdori Blossom</em>입니다.</li>
+      <li>한 손가락 이동과 두 손가락 확대가 곧바로 반응하고, 손을 떼는 순간 아래 범위·격자 칸이 깔끔한 숫자로 다시 적힙니다.</li>
+      <li>화면 폭이 <strong>0.02</strong> 이하로 확대되면 바깥 축 숫자를 숨기고, 오른쪽 아래 작은 상자에 범위와 격자 간격을 윗첨자로 적어 줍니다.</li>
+      <li><strong>함수 분석</strong>(<code>Fn N</code> 단추)이 <code>y=f(x)</code>뿐 아니라 원·타원, <code>x=f(y)</code>, 짧은 음함수까지 계산합니다.</li>
+      <li>이 설명서와 이용약관 페이지가 새로 생겼습니다. 앱 밖에 있어 앱을 다시 빌드하지 않고도 고칠 수 있습니다.</li>
+    </ul>
+  </div>
+
+  <!-- 2 -->
+  <h2 id="ko-start"><span class="num">2</span>빠른 시작</h2>
+  <div class="card">
+    <ol>
+      <li>앱을 엽니다. <code>−10 … 10</code> 화면에 곰돌이 곡선이 이미 그려져 있습니다.</li>
+      <li><strong>Fn 1</strong>의 식 칸을 눌러 <code>y=sin(x)</code>나 <code>x^2+y^2=9</code>를 입력합니다. 지수는 치는 동안 윗첨자로 바뀝니다.</li>
+      <li><strong>P</strong>를 누르면 그 함수만, <strong>Plot</strong>을 누르면 목록의 모든 함수를 그립니다.</li>
+      <li>한 손가락으로 끌어 화면을 옮기고, 두 손가락으로 벌려 확대합니다. 아래 범위 네 칸과 격자 두 칸이 함께 따라옵니다.</li>
+      <li><strong>Label</strong>을 눌러 그래프에 어떤 점과 이름을 적을지 고릅니다.</li>
+      <li><strong>JPG</strong>로 그림을 저장하고, <strong>G</strong>로 내장 함수 라이브러리의 곡선을 불러옵니다.</li>
+    </ol>
+  </div>
+
+  <!-- 3 -->
+  <h2 id="ko-layout"><span class="num">3</span>화면 구성</h2>
+  <p class="lead">위에서 아래로:</p>
+  <div class="map">
+    <div class="map-row map-graph"><span class="map-tag">1</span> 그래프 영역 — 그림이 그려지는 곳</div>
+    <div class="map-row"><span class="map-tag">2</span>
+      <span class="map-cell">1:1</span><span class="map-cell">10</span><span class="map-cell">15</span>
+      <span class="map-cell">X min</span><span class="map-cell">X max</span><span class="map-cell">Y min</span><span class="map-cell">Y max</span>
+      <span class="map-cell">X grid</span><span class="map-cell">Y grid</span>
+    </div>
+    <div class="map-row"><span class="map-tag">3</span>
+      <span class="map-cell">Plot</span><span class="map-cell">JPG</span><span class="map-cell">Clear</span>
+      <span class="map-cell">Rotate</span><span class="map-cell">Area</span><span class="map-cell">Tune</span>
+    </div>
+    <div class="map-row"><span class="map-tag">4</span>
+      <span class="map-cell">Help</span><span class="map-cell">+ Add Function</span><span class="map-cell">Label</span>
+    </div>
+    <div class="map-row"><span class="map-tag">5</span>
+      <span class="map-cell">Fn 1 · 식 칸 · P · D</span>
+      <span class="map-cell">X min · X max · Y min · Y max · L · B · S · G · F</span>
+    </div>
+  </div>
+  <div class="card tight">
+    <ol>
+      <li><strong>그래프 영역</strong> — 화면의 절반입니다. 여기서만 끌기와 확대가 되고, 다른 단추에는 영향이 없습니다.</li>
+      <li><strong>범위·격자 줄</strong> — 지금 보고 있는 화면 범위와 격자 간격, 그리고 빠른 설정 세 개.</li>
+      <li><strong>동작 버튼 첫째 줄</strong> — 그래프 전체에 작용하는 여섯 가지.</li>
+      <li><strong>동작 버튼 둘째 줄</strong> — 도움말, 함수 묶음 추가, 라벨 설정.</li>
+      <li><strong>함수 목록</strong> — 함수마다 두 줄짜리 묶음이 하나씩 쌓이고, 많아지면 스크롤됩니다.</li>
+    </ol>
+  </div>
+
+  <!-- 4 -->
+  <h2 id="ko-touch"><span class="num">4</span>손가락 조작 — 이동과 확대</h2>
+  <div class="card">
+    <ul>
+      <li><strong>한 손가락 — 이동.</strong> 손가락이 5&nbsp;px 넘게 움직이면 지도처럼 곡선이 손가락을 따라옵니다. 이동 거리에는 제한이 없어 아래 칸에 적힌 범위를 벗어날 수 있습니다.</li>
+      <li><strong>두 손가락 — 확대.</strong> 두 손가락 사이 가운데 점이 화면의 같은 자리에 머물도록 범위가 바뀝니다. 한 번의 벌리기로 0.05배에서 20배까지, 화면 폭과 높이는 <code>0.001</code>에서 <code>1000</code> 사이로 유지됩니다.</li>
+      <li><strong>움직이는 동안</strong> 화면은 0.12초에 한 번꼴로 다시 그려져 손이 끊기지 않고, 아래 여섯 칸은 건드리지 않습니다.</li>
+      <li><strong>손을 떼면</strong> 범위 두 끝 숫자를 깔끔한 단위로 다듬고(<code>12500.54356</code> → <code>12500.543</code>), 격자 간격을 새 폭에 맞추고, 아래 여섯 칸을 한 번에 다시 적은 뒤 마지막으로 한 번 그립니다.</li>
+      <li><strong>격자는 화면을 따라옵니다.</strong> 1·2·5×10<sup>n</sup> 가운데 화면에 6~20칸이 들어가는 간격을 고르며, 직접 넣은 간격이 이 범위 안에 있으면 그대로 둡니다.</li>
+      <li><strong>아주 높은 배율.</strong> 화면 폭이 <code>0.02</code> 이하가 되면 바깥 축 숫자를 숨기고, 그래프 오른쪽 아래 반투명 상자에 <code>−4×10⁻³ ≤ x ≤ 5×10⁻³</code>, <code>Grid: 2×10⁻⁴</code>처럼 범위와 격자를 적습니다. 아래 칸에는 언제나 정확한 숫자가 남습니다.</li>
+      <li><strong>라벨이 커집니다.</strong> 확대 중에는 0.1배마다 점 라벨 글자가 한 단계씩 커지며, 최대 35를 넘지 않습니다.</li>
+      <li><strong>되돌리기.</strong> <strong>10</strong>·<strong>15</strong>는 정해진 화면으로 돌리고(격자도 함께), <strong>1:1</strong>은 가로세로 비율을 맞추며, <strong>Plot</strong>은 확대 전에 칸에 적혀 있던 범위로 돌아갑니다.</li>
+    </ul>
+  </div>
+
+  <!-- 5 -->
+  <h2 id="ko-bar"><span class="num">5</span>범위·격자 줄 — 버튼 설명</h2>
+  <div class="grid2">
+    <article class="btn" id="ko-b-11">
+      <div class="btn-head"><span class="k k-teal">1:1</span><h4>1:1 — 가로세로 같은 눈금</h4></div>
+      <p>지금의 Y 범위를 그대로 두고, 화면의 가로세로 비율에 맞춰 X 범위를 늘리거나 줄여 한 칸이 가로세로 같은 길이가 되게 합니다. 새 X 두 끝은 손을 뗀 뒤와 같은 규칙으로 다듬습니다. 확대 중에도 눌러 바로 쓸 수 있고, 화면과 아래 칸이 즉시 바뀝니다.</p>
+    </article>
+    <article class="btn" id="ko-b-10">
+      <div class="btn-head"><span class="k k-blue">10</span><h4>10 — −10 … 10으로</h4></div>
+      <p>X와 Y를 <code>−10 … 10</code>, 격자 두 칸을 <code>1.0</code>으로 되돌리고 확대 상태를 풉니다. 확인으로 단추가 잠깐 붉게 변합니다.</p>
+    </article>
+    <article class="btn" id="ko-b-15">
+      <div class="btn-head"><span class="k k-teal">15</span><h4>15 — −15 … 15로</h4></div>
+      <p>X와 Y를 <code>−15 … 15</code>, 격자 두 칸을 <code>1.0</code>으로 되돌리고 확대 상태를 풉니다.</p>
+    </article>
+    <article class="btn" id="ko-b-xmin">
+      <div class="btn-head"><span class="k k-orange">X min</span><h4>X min — 화면 왼쪽 끝</h4></div>
+      <p>숫자를 넣고 <strong>Enter</strong>를 누릅니다. X max보다 작아야 하며, 그렇지 않으면 반영되지 않습니다.</p>
+    </article>
+    <article class="btn" id="ko-b-xmax">
+      <div class="btn-head"><span class="k k-orange">X max</span><h4>X max — 화면 오른쪽 끝</h4></div>
+      <p>숫자를 넣고 <strong>Enter</strong>. X min보다 커야 합니다.</p>
+    </article>
+    <article class="btn" id="ko-b-ymin">
+      <div class="btn-head"><span class="k k-purple">Y min</span><h4>Y min — 화면 아래쪽 끝</h4></div>
+      <p>숫자를 넣고 <strong>Enter</strong>. Y max보다 작아야 합니다.</p>
+    </article>
+    <article class="btn" id="ko-b-ymax">
+      <div class="btn-head"><span class="k k-purple">Y max</span><h4>Y max — 화면 위쪽 끝</h4></div>
+      <p>숫자를 넣고 <strong>Enter</strong>. Y min보다 커야 합니다.</p>
+    </article>
+    <article class="btn" id="ko-b-xgrid">
+      <div class="btn-head"><span class="k k-green">X grid</span><h4>X grid — 세로 점선 사이 간격</h4></div>
+      <p>예를 들어 <code>1.0</code>이면 1마다 세로 점선을 긋습니다. <strong>Enter</strong>로 적용하며 0보다 커야 합니다.</p>
+    </article>
+    <article class="btn" id="ko-b-ygrid">
+      <div class="btn-head"><span class="k k-green">Y grid</span><h4>Y grid — 가로 점선 사이 간격</h4></div>
+      <p>규칙은 X grid와 같습니다. 이동·확대하면 두 칸이 자동으로 다시 적힙니다.</p>
+    </article>
+  </div>
+  <div class="note">X 칸은 살구색, Y 칸은 연보라색, 격자 칸은 연두색으로 칠해져 있어 어느 축의 칸인지 바로 알 수 있습니다.</div>
+
+  <!-- 6 -->
+  <h2 id="ko-row1"><span class="num">6</span>동작 버튼 첫째 줄 — 버튼 설명</h2>
+  <div class="grid2">
+    <article class="btn" id="ko-b-plot">
+      <div class="btn-head"><span class="k k-gray">Plot</span><h4>Plot — 모든 함수 그리기</h4></div>
+      <p>식이 있는 모든 묶음을 제 색으로 그립니다. 이때 <em>plot Graph</em> 라벨 설정을 씁니다. 교점 팝업에서 고른 함수만 그리던 상태도 풀리고, P·Area 모드에서 돌아오며, 확대해 둔 화면은 칸에 적힌 범위로 되돌아갑니다.</p>
+    </article>
+    <article class="btn" id="ko-b-jpg">
+      <div class="btn-head"><span class="k k-gray">JPG</span><h4>JPG — 그림으로 저장</h4></div>
+      <p>그래프를 JPEG(품질 95)로 저장합니다. 안드로이드에서는 저장할 때마다 시스템의 <em>다른 이름으로 저장</em> 창이 열려 폴더와 이름을 직접 고릅니다. 그 창을 열 수 없는 환경이면 <code>Pictures/GomdoriGraph</code>, 그다음 앱 내부 <code>saved_graphs</code>에 저장합니다. 기본 이름은 <code>gomdori_graph_YYYYMMDD_HHMMSS.jpg</code>입니다.</p>
+    </article>
+    <article class="btn" id="ko-b-clear">
+      <div class="btn-head"><span class="k k-red">Clear</span><h4>Clear — 그림만 지우기</h4></div>
+      <p>그래프의 모든 곡선을 지우고 돌아가던 회전 애니메이션을 멈춥니다. 함수 묶음과 그 안의 식은 그대로 남으므로 <strong>Plot</strong>이나 <strong>P</strong>로 다시 그리면 됩니다.</p>
+    </article>
+    <article class="btn" id="ko-b-rotate">
+      <div class="btn-head"><span class="k k-gray">Rotate</span><h4>Rotate — 곡선 돌리기</h4></div>
+      <p>식이 있는 모든 함수로 회전 팝업을 엽니다. 이미 애니메이션이 돌고 있으면 <em>Animation in progress</em>, 식이 하나도 없으면 <em>No functions to rotate</em>를 보여 줍니다.</p>
+    </article>
+    <article class="btn" id="ko-b-area">
+      <div class="btn-head"><span class="k k-gray">Area</span><h4>Area — 두 곡선 사이의 넓이</h4></div>
+      <p>적분 화면을 엽니다. Function 1과 Function 2를 넣고 방향과 x 범위를 고른 뒤 <strong>Calc Area</strong>를 누르면 그 사이를 칠하고 넓이를 보여 줍니다.</p>
+    </article>
+    <article class="btn" id="ko-b-tune">
+      <div class="btn-head"><span class="k k-gray">Tune</span><h4>Tune — 그래프 모양</h4></div>
+      <p>Graph Style을 엽니다. 축과 격자의 굵기·색, 배경을 바꾸며, 같은 팝업에 <strong>Open Source Licenses</strong>와 <strong>Terms of Service</strong>(이용약관)가 있습니다.</p>
+    </article>
+  </div>
+
+  <!-- 7 -->
+  <h2 id="ko-row2"><span class="num">7</span>동작 버튼 둘째 줄 — 버튼 설명</h2>
+  <div class="grid2">
+    <article class="btn" id="ko-b-help">
+      <div class="btn-head"><span class="k k-purple">Help</span><h4>Help — 이 설명서</h4></div>
+      <p>휴대폰 브라우저로 이 설명서를 엽니다. 그래서 언제나 가장 최근 내용을 볼 수 있습니다. 앱에서 인터넷이 필요한 곳은 이 단추뿐입니다.</p>
+    </article>
+    <article class="btn" id="ko-b-add">
+      <div class="btn-head"><span class="k k-blue">+ Add Function</span><h4>+ Add Function — 묶음 하나 더</h4></div>
+      <p>범위 <code>−10 … 10</code>인 함수 묶음을 아래에 하나 붙입니다. 다른 묶음이 쓰지 않은 첫 색을 받고, 목록이 그 묶음까지 스크롤됩니다.</p>
+    </article>
+    <article class="btn" id="ko-b-label">
+      <div class="btn-head"><span class="k k-purple">Label</span><h4>Label — 그래프에 적을 것</h4></div>
+      <p><strong>그래프 라벨 설정</strong>을 엽니다. 글자 크기, 절편, 최고점·최저점, 교점, 함수 이름 표시를 P·Plot·Area 그래프별로 따로 정합니다.</p>
+    </article>
+  </div>
+
+  <!-- 8 -->
+  <h2 id="ko-fn1"><span class="num">8</span>함수 묶음 윗줄 — 버튼 설명</h2>
+  <div class="grid2">
+    <article class="btn" id="ko-b-fn">
+      <div class="btn-head"><span class="k k-teal">Fn N</span><h4>Fn N — 함수 분석</h4></div>
+      <p>왼쪽의 색 배지입니다. 누르면 그 묶음의 식을 분석해 임계점(최고·최저), x절편, y절편을 보여 주고, 원·타원은 가장 높은 점과 낮은 점도 보여 줍니다. 식이 비어 있으면 <em>No function to analyze</em>라고 알립니다. 자세한 내용은 12장에 있습니다.</p>
+    </article>
+    <article class="btn" id="ko-b-eq">
+      <div class="btn-head"><span class="k k-ink">식 칸</span><h4>수식 입력칸</h4></div>
+      <p>가운데의 흰 칸입니다. <code>y=sin(x)</code>처럼, 또는 <code>sin(x)</code>만 써도 되고, 음함수와 <code>x=f(y)</code>도 됩니다. 안내 문구는 <em>Enter function (G:Library, F:Symmetry)</em>입니다. <strong>Enter</strong>를 누르면 반영됩니다. 길게 누르면 <strong>D</strong>로 지운 마지막 식이 붙여집니다.</p>
+    </article>
+    <article class="btn" id="ko-b-p">
+      <div class="btn-head"><span class="k k-blue">P</span><h4>P — 이 함수만 그리기</h4></div>
+      <p>이 묶음 하나만 <em>p Graph</em> 라벨 설정으로 그립니다. 확대 상태는 풀립니다. 다른 함수를 지우지 않고 한 곡선만 보고 싶을 때 쓰고, <strong>Plot</strong>을 누르면 나머지가 돌아옵니다.</p>
+    </article>
+    <article class="btn" id="ko-b-d">
+      <div class="btn-head"><span class="k k-red">D</span><h4>D — 이 묶음 지우기</h4></div>
+      <p>식을 클립보드에 복사한 뒤 묶음을 지웁니다. 남은 묶음은 위에서부터 <code>Fn 1</code>, <code>Fn 2</code> … 로 번호가 다시 매겨지고 색은 그대로 유지됩니다.</p>
+    </article>
+  </div>
+
+  <!-- 9 -->
+  <h2 id="ko-fn2"><span class="num">9</span>함수 묶음 아랫줄 — 버튼 설명</h2>
+  <div class="grid2">
+    <article class="btn" id="ko-b-range">
+      <div class="btn-head"><span class="k k-olive">네 칸</span><h4>X min · X max · Y min · Y max</h4></div>
+      <p>이 함수만의 범위이며 곡선 색으로 칠해져 있습니다. 함수를 저장하거나 불러올 때 함께 따라다니고, 회전할 때 X min과 X max 사이를 표본으로 씁니다. 화면에 보이는 범위는 위쪽 범위 줄이 정합니다.</p>
+    </article>
+    <article class="btn" id="ko-b-l">
+      <div class="btn-head"><span class="k k-red">L</span><h4>L — 선 색과 굵기</h4></div>
+      <p><em>Select Color</em>를 엽니다. 4×6 색 팔레트와 <strong>Line Width:</strong> 칸이 있습니다. 색을 누르면 곧바로 적용되고, 굵기는 숫자를 넣고 <strong>Apply</strong>를 누릅니다. 배지와 범위 칸 색도 함께 바뀝니다.</p>
+    </article>
+    <article class="btn" id="ko-b-b">
+      <div class="btn-head"><span class="k k-olive">B</span><h4>B — 선 둘레 테두리</h4></div>
+      <p><em>Select Outline</em>을 엽니다. 테두리 색과 <strong>Outline Width:</strong>를 정합니다. <code>0</code>이면 테두리가 없고, 굵게 하면 복잡한 배경에서도 곡선이 도드라집니다.</p>
+    </article>
+    <article class="btn" id="ko-b-s">
+      <div class="btn-head"><span class="k k-green">S</span><h4>S — 이 함수 저장</h4></div>
+      <p><em>Save Function</em>을 엽니다. 이름을 넣고 <strong>Save</strong>를 누르면 식·색·굵기·범위가 휴대폰 안(<code>functions.json</code>)에 저장됩니다. 이름을 비우면 <code>UserFunction_YYYYMMDD_HHMMSS</code>가 됩니다. 범위가 잘못되면 저장하지 않고 오류를 알립니다.</p>
+    </article>
+    <article class="btn" id="ko-b-g">
+      <div class="btn-head"><span class="k k-blue">G</span><h4>G — 내장 라이브러리</h4></div>
+      <p><em>Function Library</em>를 엽니다. 내장 곡선이 네 열로 놓이고 위에 검색칸이 있습니다. 맨 앞은 Gomdori Blossom, Galaxy Spiral, Gomdori Square, Gomdori Square 15, Gomdori Heart 15 순입니다. 하나를 누르면 식과 범위가 이 묶음으로 들어오고 그 곡선만 그립니다.</p>
+    </article>
+    <article class="btn" id="ko-b-f">
+      <div class="btn-head"><span class="k k-purple">F</span><h4>F — 대칭</h4></div>
+      <p><em>Symmetry</em>를 엽니다. X축(y→−y), Y축(x→−x), 원점, y=x, y=−x 다섯 가지를 체크할 수 있습니다. 여러 개를 골라 <strong>Apply</strong>를 누르면 고른 것마다 새 묶음이 생기고, 이름 뒤에 대칭 이름이 붙습니다.</p>
+    </article>
+  </div>
+
+  <!-- 10 -->
+  <h2 id="ko-label"><span class="num">10</span>그래프 라벨 설정과 교점</h2>
+  <div class="card">
+    <p><strong>Label</strong> 단추를 누르면 <em>그래프 라벨 설정</em>이 열립니다. 세 가지 그래프마다 설정을 따로 기억하므로, 한 곡선만 볼 때는 많이 켜고 전체 그림에서는 거의 끄는 식으로 쓸 수 있습니다.</p>
+    <div class="tw">
+      <table>
+        <thead><tr><th>항목</th><th>하는 일</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Apply to</strong></td><td><strong>p Graph</strong>, <strong>plot Graph</strong>, <strong>Integral Graph</strong> 중 하나. 고른 종류만 바뀌고 나머지는 각자의 값을 지킵니다.</td></tr>
+          <tr><td><strong>Text Size</strong></td><td><strong>15~35</strong> 슬라이더, 기본값 <strong>25</strong>, 옆에 숫자가 표시됩니다. 확대하면 저절로 커지며 35를 넘지 않습니다.</td></tr>
+          <tr><td><strong>X Intercept</strong></td><td>곡선이 x축과 만나는 곳을 표시합니다.</td></tr>
+          <tr><td><strong>Y Intercept</strong></td><td>y축과 만나는 곳을 표시합니다.</td></tr>
+          <tr><td><strong>Maximum Point</strong> / <strong>Minimum Point</strong></td><td>화면 안에서 찾은 가장 높은 점과 가장 낮은 점을 표시합니다.</td></tr>
+          <tr><td><strong>Intersection</strong></td><td>체크로 교점 표시를 켜고 끕니다. 옆의 <em>Intersection (Fn1~Fn3)</em> 또는 고른 이름을 누르면 함수 선택 팝업이 열립니다.</td></tr>
+          <tr><td><strong>Function Labels</strong></td><td>그래프 오른쪽 위에 각 식을 적습니다.</td></tr>
+          <tr><td><strong>Apply</strong> / <strong>Cancel</strong></td><td>Apply는 저장하고 다시 그리며, Cancel은 바꾸지 않고 닫습니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="muted">처음 값: <em>plot Graph</em>는 Intersection과 Function Labels, <em>p Graph</em>는 다섯 개 모두, <em>Integral Graph</em>는 Function Labels만 켜져 있습니다. P·적분 모드에서는 Intersection 줄이 숨겨집니다.</p>
+  </div>
+
+  <h3 id="ko-intersect">Intersection Functions — 어느 곡선끼리 비교할지 고르기</h3>
+  <div class="grid2">
+    <article class="btn">
+      <div class="btn-head"><span class="k k-ink">목록</span><h4>식 목록</h4></div>
+      <p>식이 있는 묶음마다 <em>Fn 1: 식</em>과 체크박스가 나옵니다. 긴 식은 겹치지 않고 아래로 늘어납니다. 식 글자를 누르면 <code>Fn N</code> 배지와 같은 함수 분석이 열립니다.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-green">Apply</span><h4>Apply — 고른 곡선만 남기기</h4></div>
+      <p>체크 상태를 저장하고, 체크한 함수와 그 사이 교점만 그린 뒤 이 팝업과 라벨 설정을 함께 닫아 그래프로 돌아옵니다. <strong>Plot</strong>을 누르면 전체로 돌아옵니다.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-blue">Points</span><h4>Points — 교점 모두 보기</h4></div>
+      <p>두 개 이상 체크해야 하며, 하나뿐이면 두 개를 고르라는 안내가 잠깐 뜹니다. <em>Intersection Points</em>가 열려 고른 식과 모든 쌍(<em>Fn 1, Fn 2</em> …)의 교점을 쌍마다 21개까지 적고, 만나지 않으면 <em>No</em>라고 적습니다.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-gray">Cancel</span><h4>Cancel — 라벨 설정으로</h4></div>
+      <p>이 팝업만 닫고 이전 선택 그대로 라벨 설정으로 돌아갑니다.</p>
+    </article>
+  </div>
+  <div class="note">교점은 위에서 아래로, 높이가 같으면 왼쪽에서 오른쪽으로 정렬됩니다. 목록은 별도 계산으로 만들어 길어도 화면이 멈추지 않으며, 그동안 <em>Calculating...</em>이 보입니다. 처음 열 때는 Fn 1~Fn 3 가운데 양함수와 원·타원이 미리 체크되어 있어 대개는 그대로 Apply만 누르면 됩니다.</div>
+
+  <!-- 11 -->
+  <h2 id="ko-dialogs"><span class="num">11</span>그 밖의 팝업 — 버튼 설명</h2>
+
+  <h3>Select Color / Select Outline</h3>
+  <div class="card">
+    <p>네 열로 놓인 24가지 색, 그 아래 굵기 칸(<strong>Line Width:</strong> 또는 <strong>Outline Width:</strong>), 그리고 <strong>Apply</strong>와 <strong>Cancel</strong>이 있습니다. 색을 누르면 색과 굵기가 곧바로 적용되고 팝업이 닫힙니다.</p>
+  </div>
+
+  <h3>Function Library</h3>
+  <div class="grid2">
+    <article class="btn">
+      <div class="btn-head"><span class="k k-ink">Search</span><h4>검색칸</h4></div>
+      <p>치는 대로 내장 곡선을 이름으로 걸러 줍니다. 지우면 전체 목록이 돌아옵니다.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-green">곡선</span><h4>곡선 단추</h4></div>
+      <p><strong>G</strong>를 누른 묶음으로 그 식과 권장 범위를 넣고, 그 곡선만 그립니다.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-gray">Close</span><h4>Close</h4></div>
+      <p>아무것도 불러오지 않고 라이브러리를 닫습니다.</p>
+    </article>
+  </div>
+
+  <h3>Save Function / Manage Saved Functions</h3>
+  <div class="grid2">
+    <article class="btn">
+      <div class="btn-head"><span class="k k-green">Save</span><h4>Save</h4></div>
+      <p>넣은 이름으로 식을 저장하고 <em>"이름" saved</em>를 잠깐 보여 줍니다.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-blue">Manage</span><h4>Manage</h4></div>
+      <p><em>Manage Saved Functions</em>가 열립니다. 저장한 이름마다 단추가 하나씩 있고 그 아래에 붉은 <strong>Delete</strong>, 맨 아래에 <strong>Close</strong>가 있습니다. 이름을 누르면 그 함수가 지금 묶음으로 들어와 그려지고, Delete는 <em>Confirm Delete</em>에서 <strong>Delete</strong>와 <strong>Cancel</strong>로 한 번 더 확인합니다.</p>
+    </article>
+    <article class="btn">
+      <div class="btn-head"><span class="k k-gray">Cancel</span><h4>Cancel</h4></div>
+      <p>저장하지 않고 저장 팝업을 닫습니다.</p>
+    </article>
+  </div>
+
+  <h3>Rotation</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>항목</th><th>뜻</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Center X</strong>, <strong>Y</strong></td><td>곡선을 돌릴 중심점. 기본 <code>0</code>, <code>0</code>.</td></tr>
+        <tr><td><strong>Angle</strong></td><td>전체 회전 각도(도). 기본 <code>360</code>.</td></tr>
+        <tr><td><strong>Step</strong></td><td>한 장과 다음 장 사이의 각도. 기본 <code>10</code>°이며 0이나 360 초과는 바로잡습니다.</td></tr>
+        <tr><td><strong>Points</strong></td><td>곡선 한 장의 표본 수. 기본 <code>1000</code>, <code>100 … 5000</code>까지.</td></tr>
+        <tr><td><strong>Show traces</strong></td><td>체크하면 지나간 곡선이 남아 부채꼴 자국을 만들고, 끄면 한 장씩만 보입니다.</td></tr>
+        <tr><td><strong>Apply</strong> / <strong>Cancel</strong></td><td>애니메이션을 시작하거나 닫습니다. 숫자가 아니면 <em>Please enter valid numbers.</em></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note"><code>y=f(x)</code> 곡선은 그 함수의 X min과 X max 사이를 표본으로 삼아 돌리고, 사본마다 새 색을 줍니다. 음함수는 돌리지 않고 각도마다 한 번씩 다시 그립니다. 맨 위 붉은 줄이 양함수만 돌릴 수 있다는 것을 알려 줍니다.</div>
+
+  <h3>Area — 적분 화면</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>항목</th><th>하는 일</th></tr></thead>
+      <tbody>
+        <tr><td><strong>1. Function 1</strong>과 <strong>A</strong>, <strong>Save</strong>, <strong>Manage</strong></td><td>첫 번째 곡선입니다. <em>Above</em>에서는 이 곡선을 칠하는 영역의 위쪽 경계로 봅니다. <strong>A</strong>는 <em>Select Function</em>을 열어 미리 준비된 식을 보여 줍니다. 14자 이하 짧은 식은 세 개씩, 긴 식은 하나씩 놓이고, 이 화면에서 저장한 식도 함께 나옵니다. Save와 Manage는 함수 묶음에서와 같습니다.</td></tr>
+        <tr><td><strong>2. Function 2</strong>와 그 <strong>A</strong>, <strong>Save</strong>, <strong>Manage</strong></td><td>두 번째 곡선입니다. 아래 방향은 이 곡선을 기준으로 정합니다.</td></tr>
+        <tr><td><strong>3. Direction (based on Function 2)</strong></td><td><strong>Above</strong>는 Function 1이 위에 있는 쪽을, <strong>Below</strong>는 반대쪽을 칠합니다.</td></tr>
+        <tr><td><strong>4. Range (x range)</strong></td><td><strong>Full</strong>은 지금 보이는 화면 전체, <strong>Custom</strong>은 x의 시작과 끝을 두 칸에 직접 넣습니다.</td></tr>
+        <tr><td><strong>Intersection</strong></td><td>두 곡선의 교점을 찾아 세 열 격자에 좌표를 보여 줍니다. 칸이 비면 격자를 지웁니다.</td></tr>
+        <tr><td><strong>Function 1</strong> / <strong>Function 2</strong></td><td>그 곡선의 분석을 엽니다. 비어 있으면 <em>Function 1 is empty</em>라고 알립니다.</td></tr>
+        <tr><td><strong>Area Result</strong></td><td>아래 줄 위에 적힙니다. 삼각함수가 들어 있으면 π의 배수로, 지수함수면 e의 거듭제곱으로, 그 밖에는 소수로 보여 줍니다.</td></tr>
+        <tr><td><strong>Calc Area</strong></td><td>넓이를 칠하고 그래프를 적분 라벨 설정으로 바꾼 뒤 팝업을 닫습니다. <em>No area found</em>는 그 범위에서 두 곡선이 영역을 만들지 못했다는 뜻입니다.</td></tr>
+        <tr><td><strong>Settings</strong></td><td><em>Area Interval</em>(기본 <code>0.01</code>), <em>Function Width</em>(<code>2</code>), <em>Reference Width</em>(<code>2</code>), <em>Function Color</em>(빨강), <em>Reference Color</em>(파랑), <em>Area Fill Color</em>(연보라)와 <strong>Apply</strong>, <strong>Cancel</strong>.</td></tr>
+        <tr><td><strong>Cancel</strong></td><td>계산하지 않고 닫습니다.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="warn"><code>x=f(y)</code> 꼴도 받지만 <em>x=f(y) function may produce inaccurate results.</em>라고 알립니다. 정확한 넓이를 원하면 두 곡선 모두 <code>y=f(x)</code> 꼴로 적으십시오.</div>
+
+  <h3>Graph Style (Tune)</h3>
+  <div class="card">
+    <p><strong>X축 굵기</strong>, <strong>Y축 굵기</strong>, <strong>격자 굵기</strong>, <strong>X축 색</strong>, <strong>Y축 색</strong>, <strong>격자 색</strong>, <strong>배경</strong>을 정합니다. 색 단추를 누르면 팔레트가 열립니다. <strong>Apply</strong>는 그대로 두고 닫으며, <strong>Cancel</strong>은 팝업을 열 때의 값으로 되돌립니다. <strong>Open Source Licenses</strong>는 앱이 쓰는 오픈소스 라이브러리의 라이선스 전문을 <strong>Close</strong>와 함께 보여 줍니다. <strong>Terms of Service</strong>는 앱의 이용약관 페이지를 엽니다.</p>
+  </div>
+
+  <h3>함수 분석 결과 창</h3>
+  <div class="card">
+    <p>색이 있는 <code>Fn N</code> 배지를 누르면 <em>Function Analysis</em> 제목의 팝업이 열리고, 스크롤되는 결과와 <strong>Close</strong>가 있습니다. 무엇을 적는지는 다음 장에 있습니다.</p>
+  </div>
+
+  <!-- 12 -->
+  <h2 id="ko-analysis"><span class="num">12</span>함수 분석 — 무엇을 보여 주는가</h2>
+  <div class="card">
+    <p>맨 위에 입력한 식과 계산에 쓴 화면 범위를 그대로 적습니다.</p>
+    <ul>
+      <li><code>Function:</code> 윗첨자를 살린 식.</li>
+      <li><code>Range: X ∈ [ … ], Y ∈ [ … ]</code> — 지금 화면 범위.</li>
+      <li><strong>Critical Points</strong> — 가장 높은 점과 낮은 점을 <em>Max: (x, y)</em>, <em>Min: (x, y)</em>로, 없으면 <em>None</em>.</li>
+      <li><strong>x-intercepts (y=0)</strong> — 최대 40개.</li>
+      <li><strong>y-intercepts (x=0)</strong> — 최대 5개.</li>
+    </ul>
+    <p>π의 간단한 배수에 가까운 값은 <code>1.570796</code> 대신 <code>π/2</code>처럼 적습니다. 원과 타원은 가장 높은 점을 <em>Max</em>, 가장 낮은 점을 <em>Min</em>으로 알려 줍니다. <code>x=f(y)</code>, 짧은 음함수, 원·타원은 수치 계산으로 풀며, 60자 이상인 음함수와 <code>random()</code>이 들어간 식은 값이 매번 달라지므로 일부러 <em>None</em>으로 둡니다.</p>
+  </div>
+
+  <!-- 13 -->
+  <h2 id="ko-syntax"><span class="num">13</span>수식 입력 규칙</h2>
+  <div class="card">
+    <h3 style="margin-top:0">식의 네 가지 꼴</h3>
+    <div class="tw">
+      <table>
+        <thead><tr><th>이렇게 쓰면</th><th>이렇게 그립니다</th></tr></thead>
+        <tbody>
+          <tr><td><code>y=sin(x)</code> 또는 <code>sin(x)</code></td><td>y를 x의 함수로 하는 양함수 곡선.</td></tr>
+          <tr><td><code>x^2+y^2=9</code> · <code>x^2/4+y^2/9=1</code> · <code>x^2-y^2=1</code></td><td>원·타원·쌍곡선. 극값이 깔끔한 음함수로 그립니다.</td></tr>
+          <tr><td><code>x=y^2</code></td><td>x를 y의 함수로 하는, 옆으로 누운 곡선.</td></tr>
+          <tr><td><code>sin(x)*sin(y)=0.2</code></td><td>일반 음함수 f(x, y) = 0.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <h3>입력칸이 대신 해 주는 것</h3>
+    <ul>
+      <li><strong>윗첨자.</strong> <code>x^2</code>는 x<sup>2</sup>, <code>y^3</code>은 y<sup>3</sup>으로 보입니다. 문자도 되고(<code>x^n</code>), <code>pi</code>는 치는 동안 π가 됩니다. <code>x^-1</code>처럼 음수 지수는 쓴 그대로 남지만 계산은 바르게 됩니다.</li>
+      <li><strong>생략할 수 있는 곱셈.</strong> <code>2x</code>, <code>2(x+1)</code>, <code>x(x+1)</code>, <code>(x+1)(x-1)</code>, <code>xy</code>, <code>2sin(x)</code>, <code>(x+1)e</code> 모두 곱으로 읽습니다.</li>
+      <li><strong>상수.</strong> <code>pi</code> 또는 <code>π</code>, <code>e</code>, <code>tau</code>.</li>
+      <li><strong>거듭제곱.</strong> <code>^</code>와 <code>**</code> 모두 되고, <code>^(1/3)</code>처럼 괄호로 묶은 지수도 그대로 씁니다.</li>
+      <li><strong>대소문자.</strong> <code>SIN</code>, <code>COS</code>, <code>TAN</code>, <code>LN</code>, <code>LOG</code>, <code>SQRT</code>, <code>ABS</code>, <code>EXP</code> 같은 흔한 이름은 대문자로 써도 되고, <code>X</code>·<code>Y</code>는 x·y로 읽습니다.</li>
+    </ul>
+    <h3>쓸 수 있는 함수</h3>
+    <div class="tw">
+      <table>
+        <thead><tr><th>묶음</th><th>이름</th></tr></thead>
+        <tbody>
+          <tr><td>삼각함수</td><td><code>sin</code> <code>cos</code> <code>tan</code> <code>sec</code> <code>csc</code> <code>cot</code></td></tr>
+          <tr><td>역삼각함수</td><td><code>asin</code> <code>acos</code> <code>atan</code>, <code>arcsin</code> <code>arccos</code> <code>arctan</code>, <code>acot</code> <code>asec</code> <code>acsc</code></td></tr>
+          <tr><td>쌍곡선과 역쌍곡선</td><td><code>sinh</code> <code>cosh</code> <code>tanh</code> <code>sech</code> <code>csch</code> <code>coth</code> <code>asinh</code> <code>acosh</code> <code>atanh</code> <code>asech</code> <code>acsch</code> <code>acoth</code></td></tr>
+          <tr><td>로그</td><td><code>ln</code>(자연로그), <code>log</code>(상용로그), <code>log10</code>, <code>log2</code>, 다른 밑은 <code>log3(x)</code> 또는 <code>log(x, b)</code></td></tr>
+          <tr><td>올림·내림·부호</td><td><code>abs</code> <code>sign</code> <code>floor</code> <code>ceil</code> <code>round</code></td></tr>
+          <tr><td>그 밖</td><td><code>sqrt</code> <code>exp</code> <code>erf</code> <code>pow</code> <code>max</code> <code>min</code> <code>atan2(y,x)</code> <code>random()</code></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p><code>log3(9)</code>는 2이고 <code>log(x, 2)</code>도 밑이 2인 로그입니다. <code>random()</code>은 다시 그릴 때마다 새 값이 나오므로 분석에서 빼 둡니다.</p>
+  </div>
+
+  <!-- 14 -->
+  <h2 id="ko-tips"><span class="num">14</span>요령·한계·문제 해결</h2>
+  <div class="card">
+    <ul>
+      <li><strong>아무것도 안 그려질 때.</strong> 괄호 짝이 맞는지, 곡선이 화면 안에 있는지 확인하십시오. <strong>P</strong>로 하나씩 그려 보면 문제가 있는 묶음을 가장 빨리 찾습니다.</li>
+      <li><strong>곡선이 끊겨 보이는 곳</strong>은 정의역 밖의 점입니다. <code>sqrt(x)</code>의 0 아래, <code>ln(x)</code>의 0 같은 경우입니다. 약 10,000을 넘는 값은 일부러 잘라 냅니다.</li>
+      <li><strong>휴대폰이 느릴 때.</strong> 묶음 수를 줄이고 음함수 식을 짧게 할수록 빨라집니다. 긴 음함수가 가장 무거운 곡선입니다.</li>
+      <li><strong>교점이 안 보일 때.</strong> 함수 선택 팝업에서 두 함수가 모두 체크되어 있는지, 화면 안에서 실제로 만나는지 확인하십시오. 교점 표시는 고른 곡선에만 나옵니다.</li>
+      <li><strong>라벨이 겹칠 때.</strong> Label에서 <em>Text Size</em>를 낮추거나 필요 없는 표시를 끄십시오. 그래프에는 x절편 40개, y절편 5개, 최고점 21개와 최저점 21개, 교점 21개까지만 적힙니다.</li>
+      <li><strong>화면 되돌리기.</strong> <strong>10</strong>·<strong>15</strong>·<strong>1:1</strong>은 화면을 곧바로 정하고, <strong>Plot</strong>은 칸에 마지막으로 넣은 범위로 돌아갑니다.</li>
+      <li><strong>저장한 함수</strong>는 휴대폰 안 <code>functions.json</code>에만 있습니다. 앱 데이터를 지우면 함께 사라지므로, 남기고 싶은 식은 <strong>JPG</strong> 그림이나 메모로도 남겨 두십시오.</li>
+      <li><strong>식 옮기기.</strong> <strong>D</strong>가 지우기 전에 복사하고, 다른 묶음의 식 칸을 길게 누르면 붙여집니다.</li>
+    </ul>
+  </div>
+
+  <!-- 15 -->
+  <h2 id="ko-info"><span class="num">15</span>앱 정보</h2>
+  <div class="card">
+    <div class="tw">
+      <table>
+        <tbody>
+          <tr><th>앱</th><td>곰돌이 수학 그래프 (Gomdori math graph)</td></tr>
+          <tr><th>버전</th><td>300.0.0</td></tr>
+          <tr><th>개발</th><td>산내음(Sannaeum)</td></tr>
+          <tr><th>문의</th><td><a href="mailto:ugijil@gmail.com">ugijil@gmail.com</a></td></tr>
+          <tr><th>이용약관</th><td><a href="terms.html">terms.html</a> — 시행일 2026-12-15</td></tr>
+          <tr><th>내장 라이브러리</th><td>내장 함수 라이브러리: Gomdori Blossom, Gomdori Heart 15, Gomdori Square 15 등</td></tr>
+          <tr><th>자료 처리</th><td>회원가입 없음, 수집 없음. 수식과 그래프는 휴대폰 안에서 계산하고, 저장한 함수도 휴대폰 안에만 둡니다.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-bottom:0"><a class="totop" href="#top">↑ 맨 위로</a></p>
+  </div>
+</div><!-- /ko -->
+
+</main>
+
+<footer>
+  <div>Gomdori math graph · version 300.0.0 · Developer Sannaeum · <a href="mailto:ugijil@gmail.com">ugijil@gmail.com</a></div>
+  <div>이용약관 · Terms of Service: <a href="terms.html">terms.html</a></div>
+</footer>
+
+<script>
+(function () {
+  function apply(lang) {
+    lang = (lang === 'ko') ? 'ko' : 'en';
+    document.documentElement.lang = lang;
+    var docs = document.querySelectorAll('.doc');
+    for (var i = 0; i < docs.length; i++) {
+      var d = docs[i];
+      if (d.getAttribute('data-lang') === lang) { d.removeAttribute('hidden'); }
+      else { d.setAttribute('hidden', ''); }
+    }
+    var btns = document.querySelectorAll('[data-set-lang]');
+    for (var j = 0; j < btns.length; j++) {
+      var b = btns[j];
+      var on = (b.getAttribute('data-set-lang') === lang);
+      if (on) { b.className = 'on'; } else { b.className = ''; }
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    var links = document.querySelectorAll('a[href]');
+    for (var k = 0; k < links.length; k++) {
+      var a = links[k];
+      var href = a.getAttribute('href') || '';
+      if (href.indexOf('terms.html') === -1) { continue; }
+      a.setAttribute('href', lang === 'ko' ? 'terms.html?lang=ko' : 'terms.html');
+    }
+  }
+  var btns = document.querySelectorAll('[data-set-lang]');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].addEventListener('click', function () {
+      apply(this.getAttribute('data-set-lang'));
+      window.scrollTo(0, 0);
+    });
+  }
+  var asked = '';
+  try {
+    var m = /[?&]lang=([^&]*)/.exec(window.location.search || '');
+    if (m) { asked = decodeURIComponent(m[1]).toLowerCase(); }
+  } catch (e) {}
+  apply(asked === 'ko' ? 'ko' : 'en');
+})();
+</script>
+</body>
+</html>
