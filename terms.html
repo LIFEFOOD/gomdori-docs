@@ -3,24 +3,28 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
 <meta name="description" content="Gomdori math graph — Terms of Service (English / 한국어).">
 <meta name="theme-color" content="#0f766e">
 <title>Gomdori math graph — Terms of Service / 이용약관</title>
 <style>
   :root{
-    --bg:#f4f7f9; --card:#ffffff; --ink:#16202b; --muted:#586673; --line:#e2e8ef;
-    --brand:#0f766e; --brand-2:#4ca1af; --brand-soft:#e6f4f1;
-    --code:#f2f5f8; --shadow:0 1px 2px rgba(16,24,40,.05), 0 10px 26px rgba(16,24,40,.05);
-    --radius:14px;
+    --bg:#f2f6f8; --card:#ffffff; --ink:#14202b; --ink-2:#2f4152; --muted:#58697a; --line:#dce5ec;
+    --brand:#0f766e; --brand-2:#3fa39b; --brand-ink:#0b5a54; --brand-soft:#e3f2ef; --brand-line:#b9ddd7;
+    --code:#f0f4f8; --code-line:#dbe4ec;
+    --shadow:0 1px 2px rgba(16,24,40,.05), 0 10px 28px rgba(16,24,40,.055);
+    --radius:16px;
   }
   @media (prefers-color-scheme: dark){
     :root{
-      --bg:#0e1418; --card:#161d23; --ink:#e7edf2; --muted:#9aa8b4; --line:#26313a;
-      --brand:#63cdc1; --brand-2:#4ca1af; --brand-soft:#16302d;
-      --code:#1c252c; --shadow:none;
+      --bg:#0b1115; --card:#131b21; --ink:#e8eef3; --ink-2:#c2d0db; --muted:#93a4b2; --line:#24313b;
+      --brand:#6fd3c8; --brand-2:#4ca1af; --brand-ink:#8adfd6; --brand-soft:#112d2a; --brand-line:#1e4a45;
+      --code:#182229; --code-line:#26333d;
+      --shadow:none;
     }
   }
   *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
   body{
     margin:0; background:var(--bg); color:var(--ink);
     font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",Arial,sans-serif;
@@ -35,49 +39,61 @@
   .brand span{color:var(--brand); font-weight:700}
   .langsw{display:flex; gap:6px; align-items:center; flex-wrap:wrap}
   .langsw button{
-    font:inherit; font-size:.85rem; font-weight:600; cursor:pointer;
-    padding:5px 12px; border-radius:999px; border:1.5px solid var(--brand);
+    font:inherit; font-size:.85rem; font-weight:650; cursor:pointer;
+    padding:6px 12px; border-radius:999px; border:1.5px solid var(--brand);
     background:transparent; color:var(--brand);
   }
   .langsw button.on{background:var(--brand); color:#fff}
+  @media (prefers-color-scheme: dark){ .langsw button.on{color:#06201d} }
   .langsw a.tlink{
-    font-size:.85rem; font-weight:600; text-decoration:none; color:var(--ink);
-    border:1.5px solid var(--line); padding:5px 12px; border-radius:999px;
+    font-size:.85rem; font-weight:650; text-decoration:none; color:var(--ink);
+    border:1.5px solid var(--line); padding:6px 12px; border-radius:999px;
   }
+  .langsw a.tlink:hover{border-color:var(--brand)}
   .wrap{max-width:900px; margin:0 auto; padding:20px 16px 72px}
   .hero{
-    background:linear-gradient(135deg,#134e4a,#4ca1af); color:#fff;
-    border-radius:var(--radius); padding:26px 20px;
+    background:linear-gradient(135deg,#0e4f4a 0%,#147c74 52%,#4ea9b1 100%); color:#fff;
+    border-radius:20px; padding:28px 22px;
   }
-  .hero h1{margin:0 0 6px; font-size:1.5rem; line-height:1.3; letter-spacing:-.02em}
-  .hero p{margin:0; opacity:.93; font-size:.96rem}
-  .hero .meta{margin-top:12px; font-size:.82rem; opacity:.86}
-  h2{font-size:1.1rem; margin:26px 0 8px; letter-spacing:-.01em; display:flex; gap:9px; align-items:baseline}
+  .hero h1{margin:0 0 6px; font-size:clamp(1.4rem, 1.1rem + 1.4vw, 1.75rem); line-height:1.25; letter-spacing:-.02em}
+  .hero p{margin:0; opacity:.94; font-size:.96rem}
+  .hero .meta{margin-top:12px; font-size:.82rem; opacity:.88; line-height:1.6}
+  h2{font-size:1.1rem; margin:28px 0 9px; letter-spacing:-.01em; display:flex; gap:10px; align-items:center; line-height:1.35}
   h2 .num{
     flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center;
-    min-width:26px; height:26px; padding:0 6px; border-radius:8px;
-    background:var(--brand); color:#fff; font-size:.82rem; font-weight:800;
+    min-width:28px; height:28px; padding:0 6px; border-radius:9px;
+    background:var(--brand); color:#fff; font-size:.84rem; font-weight:800;
   }
+  @media (prefers-color-scheme: dark){ h2 .num{color:#06201d} }
   p{margin:8px 0}
-  ul{margin:8px 0; padding-left:1.2rem}
+  ul{margin:8px 0; padding-left:1.25rem}
   li{margin:5px 0}
-  a{color:var(--brand)}
+  a{color:var(--brand); text-underline-offset:2px}
   code{
-    background:var(--code); border:1px solid var(--line); border-radius:6px;
+    background:var(--code); border:1px solid var(--code-line); border-radius:6px;
     padding:1px 5px; font-size:.9em;
-    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Noto Sans Mono",monospace;
+    overflow-wrap:anywhere;
   }
-  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:18px 20px; margin:12px 0; box-shadow:var(--shadow)}
-  .summary{background:var(--brand-soft); border:1px solid var(--line); border-radius:var(--radius); padding:14px 18px; margin:16px 0}
-  .summary strong{color:var(--brand)}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:17px 20px; margin:12px 0; box-shadow:var(--shadow)}
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .summary{background:var(--brand-soft); border:1px solid var(--brand-line); border-radius:var(--radius); padding:15px 19px; margin:16px 0}
+  .summary strong{color:var(--brand-ink)}
+  .summary p{margin:0 0 4px}
   .muted{color:var(--muted); font-size:.92rem}
-  .rule{border:0; border-top:1px solid var(--line); margin:26px 0 0}
+  .totop{display:inline-block; margin-top:10px; font-weight:650}
   footer{
     max-width:900px; margin:0 auto; padding:24px 16px 56px;
     color:var(--muted); font-size:.86rem; border-top:1px solid var(--line);
   }
-  .totop{display:inline-block; margin-top:10px; font-weight:600}
   @media print{ .topbar{position:static} .card{box-shadow:none} .doc[hidden]{display:none !important} body{background:#fff} }
+  @media (max-width:640px){
+    body{font-size:15.5px}
+    .wrap{padding:16px 12px 64px}
+    .hero{padding:22px 18px; border-radius:16px}
+    .card{padding:14px 15px}
+  }
 </style>
 </head>
 <body>
@@ -101,7 +117,7 @@
   <section class="hero">
     <h1>Terms of Service — Gomdori math graph</h1>
     <p>Provided by Sannaeum</p>
-    <div class="meta">Effective date: 15 December 2026 · Applies to version 300.0.0 and later · <a href="help.html" style="color:#fff;text-decoration:underline">User guide</a></div>
+    <div class="meta">Effective date: 15 December 2026 · Last revised: 23 December 2026 · Applies to version 600.0.0 and later · <a href="help.html" style="color:#fff;text-decoration:underline">User guide</a></div>
   </section>
 
   <div class="summary">
@@ -110,7 +126,7 @@
       <li>The app is a graphing calculator for mathematics. It runs on your own phone.</li>
       <li>There is no account and no sign-up. The app collects no personal data and sends nothing to us.</li>
       <li>The results are computed numerically and may differ from an exact answer. Check anything important yourself before you rely on it.</li>
-      <li>Valid purchase through Google Play grants you a personal, non-transferable license to use the App on your devices (payments and refunds follow Google Play policies).</li>
+      <li>Valid purchase through Google Play grants you a personal, non-transferable licence to use the App on your devices (payments and refunds follow Google Play policies).</li>
     </ul>
   </div>
 
@@ -122,7 +138,7 @@
 
   <h2 id="en-2"><span class="num">2</span>The App and your licence to use it</h2>
   <div class="card">
-    <p>The App draws and analyses mathematical functions on your device: explicit curves <code>y=f(x)</code>, implicit curves <code>f(x,y)=0</code>, relations of the form <code>x=f(y)</code>, circles, ellipses and hyperbolas; it can print intercepts and extreme points, find intersections between chosen functions, fill and measure the area between two curves, animate a rotation, and save a picture of the graph.</p>
+    <p>The App draws and analyses mathematical functions on your device. It handles explicit curves <code>y=f(x)</code>, implicit curves <code>f(x,y)=0</code>, relations of the form <code>x=f(y)</code>, and circles, ellipses and hyperbolas. It can print intercepts and extreme points, find intersections between chosen functions, fill and measure the area between two curves, animate a rotation, add symmetric copies of a curve, mark points through a value set and named variables (K, V, J), move or zoom a curve by rewriting its expression, save a picture of the graph as a JPEG image, and save or load the function list and settings as a text file. It also includes a library of built-in curves.</p>
     <p>Upon valid purchase or authorized installation through Google Play, the Developer grants you a personal, non-exclusive, non-transferable and revocable licence to install and use the App on devices you control. This licence is for use of the App, not a transfer of ownership of it. Payments and refunds are handled according to Google Play policies.</p>
   </div>
 
@@ -130,10 +146,11 @@
   <div class="card">
     <p>All calculations happen on your phone. The App has no account system, no advertising, no analytics and no tracking, and it does not collect, store on our side, or transmit personal data.</p>
     <ul>
-      <li><strong>Equations, saved functions and settings</strong> are kept only in the App's own storage on your device. Removing the App or clearing its data deletes them permanently.</li>
-      <li><strong>Graph pictures</strong> you export with <em>JPG</em> are written to the folder you choose in the system save dialog, or to your device's pictures folder.</li>
-      <li><strong>The one network use.</strong> When you tap <em>Help</em>, the App asks your browser to open this guide on the web. The page is then loaded by your browser from its host, which may receive ordinary request information such as your IP address, as any website does. No content of yours is sent with that request.</li>
-      <li><strong>Permissions.</strong> The App requests internet access for that help page only; it does not use it for anything else.</li>
+      <li><strong>Equations, saved functions and settings</strong> are kept only in the App's own storage on your device (for example saved functions in <code>functions.json</code> and K·V·J presets in <code>kvj_presets.json</code>). Removing the App or clearing its data deletes them permanently.</li>
+      <li><strong>Graph pictures</strong> you export with <em>Save → JPG</em> are written to the folder you choose in the system save dialog, or to your device's <code>Pictures/GomdoriGraph</code> folder, or to the App's own folder if that is not available.</li>
+      <li><strong>Text files</strong> you create with <em>Save Txt</em> or <em>Export</em>, and files you open with <em>Load Txt</em> or <em>Open</em>, are read from and written to the folder you choose in the system file dialog, or to the App's own storage if that dialog is not available. These files hold only your equations and settings.</li>
+      <li><strong>The only network use.</strong> When you tap <em>Help</em> or <em>Terms of Service</em>, the App asks your browser to open this website. The page is then loaded by your browser from its host, which may receive ordinary request information such as your IP address, as any website does. No content of yours is sent with that request.</li>
+      <li><strong>Permissions.</strong> The App requests internet access for these pages only; it does not use it for anything else.</li>
     </ul>
   </div>
 
@@ -151,27 +168,27 @@
   <h2 id="en-5"><span class="num">5</span>Accuracy, warranty and liability</h2>
   <div class="card">
     <p>The App is provided <strong>"as is"</strong> and <strong>"as available"</strong>, without warranties of any kind, express or implied, including fitness for a particular purpose and freedom from error.</p>
-    <p>Mathematical results are produced by numerical methods. Roots, extreme points, intersections and areas are found by sampling and approximation; near a sharp corner, a discontinuity, an asymptote, a very steep curve, or with a very long expression, the printed value may be incomplete or slightly off. The App is a study and visualisation aid, and is <strong>not</strong> a substitute for a textbook, a teacher, an examination authority, or professional engineering, scientific, financial or medical calculation.</p>
+    <p>Mathematical results are produced by numerical methods. Roots, extreme points, intersections and areas are found by sampling and approximation, and points marked by a value set or by rewriting an expression through touch follow the settings and the expression you give. Near a sharp corner, a discontinuity, an asymptote, a very steep curve, or with a very long expression, the printed value may be incomplete or slightly off. The App is a study and visualisation aid, and is <strong>not</strong> a substitute for a textbook, a teacher, an examination authority, or professional engineering, scientific, financial or medical calculation.</p>
     <p>To the fullest extent permitted by law, the Developer is <strong>not liable</strong> for any direct or indirect loss, damage, lost marks, lost profit or other harm arising from your use of the App or from reliance on a result it printed, including any decision you make for mathematical, educational, academic, professional or financial purposes. Where liability cannot be excluded by law, it is limited to the amount you paid for the App.</p>
   </div>
 
   <h2 id="en-6"><span class="num">6</span>Intellectual property and open-source components</h2>
   <div class="card">
     <p>The App's own code, screen design and the arrangement of its built-in curve library belong to the Developer. You may not copy, modify or redistribute them except as these Terms or the applicable law allow.</p>
-    <p>The App uses open-source libraries, including Kivy, NumPy, Matplotlib and Pillow. Each is used under its own licence, and the licence texts are shown inside the App under <em>Tune → Open Source Licenses</em>. Those licences govern your use of those components.</p>
-    <p>Equations you type and graph pictures you export remain yours.</p>
+    <p>The App uses open-source components, including Kivy, NumPy, Pillow, Matplotlib, Contourpy, Python and the DejaVu fonts. Each is used under its own licence, and the licence texts are shown inside the App under <em>Tune → Open Source Licenses</em>. Those licences govern your use of those components.</p>
+    <p>Equations you type, graph pictures you export and text files you save remain yours.</p>
   </div>
 
   <h2 id="en-7"><span class="num">7</span>Changes, updates and availability</h2>
   <div class="card">
     <p>The Developer may improve, change or remove features, and may release updates. An update may be needed for the App to keep working with a new version of the operating system. The Developer does not guarantee uninterrupted or error-free operation, or that every mathematical expression will be drawable.</p>
-    <p>These Terms may be revised. The revised version takes effect when it is published on this page, and the effective date above is updated. If a change materially reduces your rights, it applies from the date of publication and you may stop using the App if you do not accept it. Continued use after a revision means you accept the revised Terms.</p>
+    <p>These Terms may be revised. The revised version takes effect when it is published on this page, and the effective date and the revision date above are updated. If a change materially reduces your rights, it applies from the date of publication and you may stop using the App if you do not accept it. Continued use after a revision means you accept the revised Terms.</p>
   </div>
 
   <h2 id="en-8"><span class="num">8</span>Contact</h2>
   <div class="card">
     <p>Questions about these Terms, or about the App in general, are welcome at <a href="mailto:ugijil@gmail.com">ugijil@gmail.com</a>.</p>
-    <p class="muted">Developer: Sannaeum · App: Gomdori math graph (곰돌이 수학 그래프) · Effective 2026-12-15</p>
+    <p class="muted">Developer: Sannaeum · App: Gomdori math graph (곰돌이 수학 그래프) · Effective 2026-12-15 · Last revised 2026-12-23</p>
     <p style="margin-bottom:0"><a class="totop" href="#top">↑ Back to top</a> · <a href="help.html">User guide / 설명서</a></p>
   </div>
 </div>
@@ -182,7 +199,7 @@
   <section class="hero">
     <h1>이용약관 — 곰돌이 수학 그래프</h1>
     <p>제공: 산내음(Sannaeum)</p>
-    <div class="meta">시행일: 2026년 12월 15일 · 300.0.0 버전 이후에 적용 · <a href="help.html" style="color:#fff;text-decoration:underline">설명서</a></div>
+    <div class="meta">시행일: 2026년 12월 15일 · 개정일: 2026년 12월 23일 · 600.0.0 버전 이후에 적용 · <a href="help.html" style="color:#fff;text-decoration:underline">설명서</a></div>
   </section>
 
   <div class="summary">
@@ -203,7 +220,7 @@
 
   <h2 id="ko-2"><span class="num">2</span>앱의 기능과 이용 허락</h2>
   <div class="card">
-    <p>앱은 기기 안에서 수학 함수를 그리고 분석합니다. 양함수 <code>y=f(x)</code>, 음함수 <code>f(x,y)=0</code>, <code>x=f(y)</code> 꼴의 관계, 원·타원·쌍곡선을 다루고, 절편과 극값 표시, 고른 함수 사이의 교점 찾기, 두 곡선 사이 넓이 계산과 칠하기, 회전 애니메이션, 그래프 그림 저장을 제공합니다.</p>
+    <p>앱은 기기 안에서 수학 함수를 그리고 분석합니다. 양함수 <code>y=f(x)</code>, 음함수 <code>f(x,y)=0</code>, <code>x=f(y)</code> 꼴의 관계식, 원·타원·쌍곡선을 다루며, 절편과 극값 표시, 고른 함수 사이의 교점 찾기, 두 곡선 사이 넓이 계산과 칠하기, 회전 애니메이션, 곡선의 대칭 사본 만들기, 값 세트(Value Set)와 이름 붙인 변수(K·V·J)로 점 표시하기, 손가락으로 곡선을 옮기거나 확대해 식을 바꾸기, 그래프 그림의 JPEG 저장, 함수 목록과 설정의 텍스트 파일 저장·불러오기를 제공합니다. 내장 곡선 라이브러리도 들어 있습니다.</p>
     <p>개발자는 Google Play를 통해 정식으로 구매하거나 적법하게 설치한 이용자에게, 직접 관리하는 기기에서 앱을 설치하고 사용할 수 있는 개인적·비독점적·양도 불가능한 이용 권리를 허락합니다. 이 허락은 앱을 사용하기 위한 것이며, 앱의 소유권을 넘기는 것이 아닙니다. 결제 및 환불은 Google Play의 정책에 따릅니다.</p>
   </div>
 
@@ -211,10 +228,11 @@
   <div class="card">
     <p>모든 계산은 사용자의 휴대폰 안에서 이루어집니다. 앱에는 회원 체계, 광고, 분석 도구, 추적 기능이 없으며, 개인정보를 수집하거나 개발자 쪽에 저장하거나 외부로 전송하지 않습니다.</p>
     <ul>
-      <li><strong>수식, 저장한 함수, 설정</strong>은 기기 안 앱 전용 저장 공간에만 남습니다. 앱을 지우거나 앱 데이터를 지우면 함께 사라집니다.</li>
-      <li><strong>그래프 그림</strong>은 <em>JPG</em>로 저장할 때 시스템 저장 창에서 고른 폴더나 기기의 사진 폴더에 기록됩니다.</li>
-      <li><strong>인터넷을 쓰는 곳은 한 군데</strong>입니다. <em>Help</em>를 누르면 브라우저로 이 설명서 페이지를 엽니다. 이때 페이지는 브라우저가 그 호스트에서 받아 오며, 다른 웹사이트와 마찬가지로 접속 IP 같은 통상적인 요청 정보가 호스트에 전달될 수 있습니다. 사용자의 내용이 함께 전송되지는 않습니다.</li>
-      <li><strong>권한.</strong> 앱이 요청하는 인터넷 접근 권한은 이 도움말 페이지를 여는 데만 쓰이며 다른 용도로 쓰지 않습니다.</li>
+      <li><strong>수식, 저장한 함수, 설정</strong>은 기기 안 앱 전용 저장 공간에만 남습니다(예: 저장 함수는 <code>functions.json</code>, K·V·J 프리셋은 <code>kvj_presets.json</code>). 앱을 지우거나 앱 데이터를 지우면 함께 사라집니다.</li>
+      <li><strong>그래프 그림</strong>은 <em>Save → JPG</em>로 저장할 때 시스템 저장 창에서 고른 폴더, 또는 기기의 <code>Pictures/GomdoriGraph</code> 폴더, 그것이 어려우면 앱 전용 폴더에 기록됩니다.</li>
+      <li><strong>텍스트 파일</strong>은 <em>Save Txt</em>·<em>Export</em>로 만들거나 <em>Load Txt</em>·<em>Open</em>으로 열 때 시스템 파일 창에서 고른 폴더(창을 쓸 수 없으면 앱 전용 저장 공간)에서 읽고 씁니다. 이 파일에는 사용자의 수식과 설정만 들어갑니다.</li>
+      <li><strong>인터넷을 쓰는 곳.</strong> <em>Help</em> 또는 <em>Terms of Service</em>를 누르면 브라우저로 이 웹사이트를 엽니다. 이때 페이지는 브라우저가 그 호스트에서 받아 오며, 다른 웹사이트와 마찬가지로 접속 IP 같은 통상적인 요청 정보가 호스트에 전달될 수 있습니다. 사용자의 내용이 함께 전송되지는 않습니다.</li>
+      <li><strong>권한.</strong> 앱이 요청하는 인터넷 접근 권한은 이 페이지들을 여는 데만 쓰이며 다른 용도로 쓰지 않습니다.</li>
     </ul>
   </div>
 
@@ -232,27 +250,27 @@
   <h2 id="ko-5"><span class="num">5</span>정확성, 보증, 책임</h2>
   <div class="card">
     <p>앱은 <strong>있는 그대로</strong>, <strong>이용 가능한 상태로</strong> 제공되며, 특정 목적에의 적합성과 오류가 없음을 포함하여 명시적·묵시적 보증을 하지 않습니다.</p>
-    <p>수학적 결과는 수치 계산으로 얻습니다. 절편, 극값, 교점, 넓이는 표본과 근사로 구하므로, 뾰족한 점·불연속점·점근선 근처나 매우 가파른 곡선, 아주 긴 식에서는 값이 일부 빠지거나 조금 어긋날 수 있습니다. 앱은 학습과 시각화를 돕는 도구이며, 교재·교사·출제 기관이나 전문적인 공학·과학·금융·의료 계산을 대신하지 <strong>않습니다</strong>.</p>
+    <p>수학적 결과는 수치 계산으로 얻습니다. 절편, 극값, 교점, 넓이는 표본과 근사로 구하며, 값 세트가 표시하는 점과 손가락으로 식을 바꾸어 얻은 곡선은 사용자가 정한 설정과 식을 따릅니다. 뾰족한 점·불연속점·점근선 근처나 매우 가파른 곡선, 아주 긴 식에서는 값이 일부 빠지거나 조금 어긋날 수 있습니다. 앱은 학습과 시각화를 돕는 도구이며, 교재·교사·출제 기관이나 전문적인 공학·과학·금융·의료 계산을 대신하지 <strong>않습니다</strong>.</p>
     <p>법이 허용하는 범위에서, 개발자는 앱의 사용이나 앱이 표시한 값에 의존해 생긴 직접·간접의 손실, 손해, 성적·평가상의 불이익, 이익 상실, 그 밖의 불이익에 대하여 <strong>책임을 지지 않습니다</strong>. 수학·교육·학술·업무·재무 목적의 결정을 포함합니다. 법상 책임을 배제할 수 없는 경우에는 그 책임은 사용자가 앱에 지급한 금액을 한도로 합니다.</p>
   </div>
 
   <h2 id="ko-6"><span class="num">6</span>지식재산권과 오픈소스 구성 요소</h2>
   <div class="card">
     <p>앱의 자체 코드, 화면 디자인, 내장 곡선 라이브러리의 구성에 관한 권리는 개발자에게 있습니다. 본 약관이나 관계 법령이 허용하는 경우를 넘어 복제·수정·재배포할 수 없습니다.</p>
-    <p>앱은 Kivy, NumPy, Matplotlib, Pillow 등 오픈소스 라이브러리를 사용합니다. 각각은 자기 라이선스에 따라 쓰이며, 그 전문은 앱 안의 <em>Tune → Open Source Licenses</em>에서 볼 수 있습니다. 그 구성 요소의 사용에는 해당 라이선스가 적용됩니다.</p>
-    <p>사용자가 입력한 식과 내보낸 그래프 그림에 대한 권리는 사용자에게 있습니다.</p>
+    <p>앱은 Kivy, NumPy, Pillow, Matplotlib, Contourpy, Python, DejaVu 글꼴 등의 오픈소스 구성 요소를 사용합니다. 각각은 자기 라이선스에 따라 쓰이며, 그 전문은 앱 안의 <em>Tune → Open Source Licenses</em>에서 볼 수 있습니다. 그 구성 요소의 사용에는 해당 라이선스가 적용됩니다.</p>
+    <p>사용자가 입력한 식, 내보낸 그래프 그림, 저장한 텍스트 파일에 대한 권리는 사용자에게 있습니다.</p>
   </div>
 
   <h2 id="ko-7"><span class="num">7</span>변경, 업데이트, 제공 상태</h2>
   <div class="card">
     <p>개발자는 기능을 개선하거나 바꾸거나 없앨 수 있고, 업데이트를 배포할 수 있습니다. 운영체제의 새 버전에서 계속 동작하려면 업데이트가 필요할 수 있습니다. 개발자는 앱이 끊김 없이 또는 오류 없이 동작한다는 것, 모든 수식이 그려진다는 것을 보증하지 않습니다.</p>
-    <p>본 약관은 개정될 수 있습니다. 개정된 약관은 이 페이지에 게시된 때부터 효력이 있으며, 위의 시행일도 함께 고칩니다. 사용자의 권리를 중대하게 줄이는 변경은 게시일부터 적용되며, 받아들이지 않으시면 앱 사용을 중단하실 수 있습니다. 개정 후에도 앱을 계속 사용하시면 개정 약관에 동의하신 것으로 봅니다.</p>
+    <p>본 약관은 개정될 수 있습니다. 개정된 약관은 이 페이지에 게시된 때부터 효력이 있으며, 위의 시행일과 개정일도 함께 고칩니다. 사용자의 권리를 중대하게 줄이는 변경은 게시일부터 적용되며, 받아들이지 않으시면 앱 사용을 중단하실 수 있습니다. 개정 후에도 앱을 계속 사용하시면 개정 약관에 동의하신 것으로 봅니다.</p>
   </div>
 
   <h2 id="ko-8"><span class="num">8</span>문의</h2>
   <div class="card">
     <p>본 약관이나 앱에 대한 문의는 <a href="mailto:ugijil@gmail.com">ugijil@gmail.com</a>으로 보내 주십시오.</p>
-    <p class="muted">개발: 산내음(Sannaeum) · 앱: 곰돌이 수학 그래프 (Gomdori math graph) · 시행일 2026-12-15</p>
+    <p class="muted">개발: 산내음(Sannaeum) · 앱: 곰돌이 수학 그래프 (Gomdori math graph) · 시행일 2026-12-15 · 개정일 2026-12-23</p>
     <p style="margin-bottom:0"><a class="totop" href="#top">↑ 맨 위로</a> · <a href="help.html">설명서 / User guide</a></p>
   </div>
 </div>
