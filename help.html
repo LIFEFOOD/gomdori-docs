@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="Gomdori math graph — complete help and button-by-button reference guide for version 600 (English / 한국어).">
+<meta name="robots" content="noindex, nofollow, noarchive">
 <meta name="theme-color" content="#0f766e">
 <title>Gomdori math graph — Help / 설명서</title>
 <style>
@@ -297,16 +298,11 @@
     .toTop{right:12px; bottom:14px}
   }
 
+  body{ -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; }
+  #q{ -webkit-user-select:text; user-select:text; -webkit-touch-callout:default; }
+
   @media print{
-    .topbar,.toTop,.search-status,.secmenu,.secmenu-backdrop{display:none !important}
-    body{background:#fff; font-size:11pt}
-    .card,.btn,.map,.toc{box-shadow:none}
-    .doc[hidden]{display:none !important}
-    .seg.seg-hide{display:block !important}
-    .seg{break-inside:auto}
-    .btn,.card{break-inside:avoid}
-    h2{break-after:avoid}
-    a{color:inherit}
+    html, body{ display:none !important; }
   }
 </style>
 </head>
@@ -385,17 +381,17 @@
     <p class="lead">Version 600.0.0 is a large step beyond the 300 series. The graph itself became editable, every function can carry its own settings, and functions can be stored, edited and exchanged as text.</p>
     <ul>
       <li><strong>Save menu.</strong> The toolbar button is now <strong>Save</strong>. It opens name fields and three actions: <strong>JPG</strong> (the old picture button), <strong>Save Txt</strong> (the whole function list, label settings and window to a <code>.txt</code> file) and <strong>Load Txt</strong>.</li>
-      <li><strong>Manager (S).</strong> The <strong>S</strong> button opens the Saved Functions Manager: a three-column list (one tap selects, two taps load), <code>Add</code>, <code>Edit</code>, <code>Delete</code>, file <code>Open</code> / <code>Import</code> / <code>Replace</code>, <code>View All</code>, <code>Export</code>. A saved function is one line of 15 semicolon-separated fields; <code>Edit / Delete</code> has a <strong>Simple</strong> and a <strong>Full</strong> editor, and <code>Import</code> / <code>View All</code> share three views (<strong>Expr</strong>, <strong>Range</strong>, <strong>Full</strong>).</li>
+      <li><strong>Manager (S).</strong> The <strong>S</strong> button opens the Saved Functions Manager: a three-column list (one tap selects, two taps load), <code>Add</code>, <code>Edit</code>, <code>Delete</code>, file <code>Open</code> / <code>Import</code> / <code>Replace</code>, <code>View All</code>, <code>Export</code>. <code>Edit / Delete</code> offers a <strong>Simple</strong> form and a <strong>Full</strong> text view, and <code>Import</code> / <code>View All</code> share three views (<strong>Expr</strong>, <strong>Range</strong>, <strong>Full</strong>).</li>
       <li><strong>Moving and zooming curves.</strong> A one-finger drag or a two-finger pinch on a curve rewrites its equation (for example <code>y=sin(x)</code> → <code>y=sin(x−π/2)</code>, <code>y=x<sup>2</sup></code> → <code>y/4=(x/4)<sup>2</sup></code>); the window can still be moved and zoomed as before. The <strong>graph</strong> popup sets the step, zoom centre and limits, and accepts π / e expressions.</li>
       <li><strong>Label redesigned.</strong> <em>Graph Label Settings</em> has tabs <code>p Graph</code> / <code>Plot Graph</code> / <code>Integral Graph</code>, Text Size, <code>Value Set ›</code>, <code>Touch</code> rows (<code>[ graph | Axis ]</code> and <code>Set ›</code>), <code>Range · Grid</code> (Range Auto, Grid Auto), <code>Range Limits</code> (X / Y Min / Max) and <code>Display Labels</code>. Each mode keeps its own values.</li>
       <li><strong>B is the function's own label window.</strong> <em>Fn1 · Label Settings</em> offers <code>None (Main Label)</code> (follow the main Label) or <code>Apply</code> (the function's own label checks, text size, axis limits, touch targets and graph options). <code>Intersection</code> stays with the main Label.</li>
       <li><strong>L is one window for line and outline.</strong> Line and outline colour (24 swatches or a hex value), width steppers, and a live preview.</li>
       <li><strong>Value Settings: K·V·J, Value Set, rows.</strong> <code>Value Set ›</code> (in Label or in B) opens <em>Value Settings</em>. K, V and J are named variables (numbers or functions of x, with Save / Load presets). <em>Value Set</em> marks points on rows of <code>Center + k·Step</code> whose y is nearest a <code>Target y</code> value, as X-int, Y-int, Max or Min, with eight number formats per axis. Priority: <strong>1 Fn B → 2 Label Value Set → 3 Display Labels</strong>.</li>
       <li><strong>Seven constant display modes.</strong> <code>Auto · Dec · p/q · π · q+π · e · q+e</code> can be chosen in the Function Analysis popup and in the Area popup; the choice made for a function is remembered for its P labels.</li>
-      <li><strong>Richer Function Analysis.</strong> Up to 100 maxima and 100 minima (refined by golden-section search when there are at most 200 candidates), up to 100 x-intercepts and 100 y-intercepts. False extrema at the asymptotes of <code>tan</code>, <code>sec</code> and <code>csc</code> are removed, and x-intercepts where an explicit curve only touches the axis (tangency) are now found.</li>
-      <li><strong>Restoring the original function.</strong> Long-press <strong>P</strong> or <strong>Plot</strong> (0.55 s), or double-tap inside the bottom-left quarter of the graph, to restore the original expression after moving or zooming a curve.</li>
+      <li><strong>Richer Function Analysis.</strong> Up to 100 maxima and 100 minima, up to 100 x-intercepts and 100 y-intercepts. False extrema at the asymptotes of <code>tan</code>, <code>sec</code> and <code>csc</code> are removed, and x-intercepts where an explicit curve only touches the axis (tangency) are now found.</li>
+      <li><strong>Restoring the original function.</strong> Long-press <strong>P</strong> or <strong>Plot</strong>, or double-tap in the bottom-left corner area of the graph, to restore the original expression after moving or zooming a curve.</li>
       <li><strong>Symmetry — 12 kinds (F).</strong> Five basic symmetries, three line / point symmetries using <code>a</code> and <code>b</code> (<code>x=a</code>, <code>y=b</code>, <code>(a,b)</code>), and four absolute-value forms.</li>
-      <li><strong>Numbers and grid.</strong> Grid steps follow the 30-cell rule (<code>1, 2, 5 × 10<sup>n</sup></code> with width ≤ 30 steps); range-width limits are gone; very large ranges print in the corner box as well. Range ends are simplified after every gesture.</li>
+      <li><strong>Numbers and grid.</strong> Grid steps are chosen automatically from <code>1, 2, 5 × 10<sup>n</sup></code> to fit the window; range-width limits are gone; very large ranges print in the corner box as well. Range ends are tidied up after every gesture.</li>
       <li><strong>Typing.</strong> <code>x2</code> becomes x<sup>2</sup>, <code>)2</code> becomes )<sup>2</sup>, <code>log3(x)</code> shows as log<sub>3</sub>(x); <code>j</code>, <code>k</code>, <code>v</code> join implicit products and superscripts; π, e and those letters turn into superscripts.</li>
       <li><strong>Function Library.</strong> 402 built-in curves in three columns with search; your saved functions are listed after them.</li>
     </ul>
@@ -415,7 +411,7 @@
       <li>Tap <strong>Label</strong> to choose which points and labels are printed, then <strong>Apply</strong>.</li>
       <li>Tap <strong>Fn N</strong> (the coloured badge) to analyse the function: maxima and minima, x-intercepts and y-intercepts.</li>
       <li>Tap <strong>Save → JPG</strong> to save a picture, or <strong>G</strong> in a row to load one of the 402 built-in curves.</li>
-      <li>To undo a moved or zoomed curve, long-press <strong>P</strong> (or <strong>Plot</strong> for all rows), or double-tap inside the bottom-left quarter of the graph.</li>
+      <li>To undo a moved or zoomed curve, long-press <strong>P</strong> (or <strong>Plot</strong> for all rows), or double-tap in the bottom-left corner area of the graph.</li>
     </ol>
   </div>
   </section>
@@ -469,25 +465,25 @@
       <li>Defaults: both rows are <strong>graph</strong> in <code>p Graph</code> and <code>Plot Graph</code>. <code>Integral Graph</code> is fixed to <strong>Axis</strong> (graph is greyed out).</li>
       <li>The setting is kept separately for <code>p Graph</code> and <code>Plot Graph</code>, and separately for a function whose <strong>B → Apply</strong> is on (section 12).</li>
       <li>What a gesture does is decided by where it starts: on a curve whose target is <em>graph</em>, it transforms that curve; on a curve whose target is <em>Axis</em>, it moves the axes; on empty space it moves the axes if the mode's target is <em>Axis</em>, and does nothing if the target is <em>graph</em>.</li>
-      <li>In <code>Plot Graph</code> the <code>Target</code> part of the graph popup decides which curves react: <code>Plot specific</code> (default) only the curve nearest the touch point (within 38 dp), <code>Plot all</code> every visible curve, <code>Plot none</code> none. In <code>P</code> mode the <code>P</code> toggle (default on) lets the same graph options apply there too.</li>
+      <li>In <code>Plot Graph</code> the <code>Target</code> part of the graph popup decides which curves react: <code>Plot specific</code> (default) only the curve nearest the touch point, <code>Plot all</code> every visible curve, <code>Plot none</code> none. In <code>P</code> mode the <code>P</code> toggle (default on) lets the same graph options apply there too.</li>
     </ul>
   </div>
 
   <h3 id="en-touch-axis">4.2 Moving and zooming the window (Axis)</h3>
   <div class="card">
     <ul>
-      <li><strong>One finger — move.</strong> The view starts following your finger after a 5&nbsp;px move, like a map. Travel is unlimited; while your finger is down the window may leave the range written in the boxes.</li>
-      <li><strong>Two fingers — zoom.</strong> The point halfway between your fingers stays fixed while the scale changes. One pinch spans 0.05× to 20×; there is no upper or lower limit on the window width or height.</li>
-      <li><strong>While you move</strong>, the picture refreshes about every 0.12&nbsp;s so the phone stays responsive; the boxes below are not touched until you lift your finger.</li>
-      <li><strong>Labels grow.</strong> While the view is narrower than the range the Label was set for, point labels (intercepts, Max, Min, intersections) grow by one step for every 0.1× of magnification, up to 35. Function name labels and the corner box keep their set size.</li>
+      <li><strong>One finger — move.</strong> The view starts following your finger as soon as it moves, like a map. Travel is unlimited; while your finger is down the window may leave the range written in the boxes.</li>
+      <li><strong>Two fingers — zoom.</strong> The point halfway between your fingers stays fixed while the scale changes. There is no upper or lower limit on the window width or height.</li>
+      <li><strong>While you move</strong>, the picture is redrawn continuously so it follows your fingers smoothly; the boxes below are not touched until you lift your finger.</li>
+      <li><strong>Labels grow.</strong> While the view is narrower than the range the Label was set for, point labels (intercepts, Max, Min, intersections) grow step by step as you zoom in, up to the largest text size. Function name labels and the corner box keep their set size.</li>
     </ul>
   </div>
 
   <h3 id="en-touch-release">4.3 When you lift your finger</h3>
   <div class="card">
     <ul>
-      <li>Both range ends are rounded <em>outward</em> to a clean step taken from the width: a width <code>w</code> gives the step <code>z = 10^(floor(log<sub>10</sub> w) − 1)</code>, and each end moves to the next multiple of <code>z</code>. For example, a 0.043-wide window whose left end reads <code>12500.54356</code> is written <code>12500.542</code>.</li>
-      <li>When the width is over 15, whole-number ends are written without decimals (<code>-13</code>, <code>13</code>); grid values of 10 or more are written as whole numbers (<code>10</code>, <code>20</code>).</li>
+      <li>Both range ends are rounded <em>outward</em> to clean numbers based on the width, so the boxes always read neatly (for example <code>12500.542</code>).</li>
+      <li>When the window is wide, whole-number ends and grid values are written without decimals (<code>-13</code>, <code>13</code>, <code>10</code>, <code>20</code>).</li>
       <li>With <code>Grid Auto</code> on, the grid step is refitted to the new width.</li>
       <li>The four range boxes and two grid boxes are rewritten with exact numbers (no superscripts) and the graph is drawn once more.</li>
     </ul>
@@ -496,18 +492,18 @@
   <h3 id="en-touch-grid">4.4 Grid</h3>
   <div class="card">
     <ul>
-      <li><strong>Grid Auto (default on).</strong> The step is the smallest of <code>1, 2, 5 × 10<sup>n</sup></code> for which the width is at most 30 steps: 6 &lt; width ≤ 15 → 0.5; 15 &lt; width ≤ 30 → 1; 30 &lt; width ≤ 60 → 2; 60 &lt; width ≤ 150 → 5; and so on. It never goes below 10<sup>−9</sup>.</li>
+      <li><strong>Grid Auto (default on).</strong> The step is picked from <code>1, 2, 5 × 10<sup>n</sup></code> so the grid is neither too dense nor too sparse for the window.</li>
       <li>Every grid line sits at a whole multiple of the step counted from 0, so the grid never drifts when you move or zoom.</li>
       <li><strong>Grid Auto off</strong>: the step you typed (or the current step) is kept when you zoom.</li>
-      <li>Typing a grid value while <code>Range Auto</code> is on fits that axis to <code>−10 × grid … +10 × grid</code>. Typing a range while <code>Grid Auto</code> is on refits the grid to the 30-cell rule.</li>
+      <li>Typing a grid value while <code>Range Auto</code> is on fits that axis to <code>−10 × grid … +10 × grid</code>. Typing a range while <code>Grid Auto</code> is on refits the grid to the window.</li>
     </ul>
   </div>
 
   <h3 id="en-touch-extremes">4.5 Very high magnification and very large ranges</h3>
   <div class="card">
     <ul>
-      <li><strong>High magnification.</strong> When the window is <code>0.02</code> wide or narrower on an axis, that axis's outer tick numbers are hidden (grid and axes stay) and a translucent box at the bottom right of the graph prints the range and grid, for example <code>−4×10<sup>−3</sup> ≤ x ≤ 5×10<sup>−3</sup></code> and <code>Grid: 2×10<sup>−4</sup></code>.</li>
-      <li><strong>Large range.</strong> When a span is over 1 and an end lies beyond ±1001 on an axis, that axis's tick numbers are hidden and the same box prints both axes in scientific form, for example <code>1.2×10<sup>3</sup> ≤ x ≤ 5.0×10<sup>3</sup></code>, and <code>Grid: x 2×10<sup>2</sup>, y 1×10<sup>0</sup></code> when the steps differ.</li>
+      <li><strong>High magnification.</strong> When the window becomes very narrow on an axis, that axis's outer tick numbers are hidden (grid and axes stay) and a translucent box at the bottom right of the graph prints the range and grid, for example <code>−4×10<sup>−3</sup> ≤ x ≤ 5×10<sup>−3</sup></code> and <code>Grid: 2×10<sup>−4</sup></code>.</li>
+      <li><strong>Large range.</strong> When the window becomes very large, that axis's tick numbers are hidden and the same box prints both axes in scientific form, for example <code>1.2×10<sup>3</sup> ≤ x ≤ 5.0×10<sup>3</sup></code>, and <code>Grid: x 2×10<sup>2</sup>, y 1×10<sup>0</sup></code> when the steps differ.</li>
       <li>The boxes below the graph always keep the exact numbers.</li>
     </ul>
   </div>
@@ -515,8 +511,8 @@
   <h3 id="en-touch-graph">4.6 Moving and zooming a curve (graph)</h3>
   <div class="card">
     <ul>
-      <li>With <code>Touch → graph</code>, a one-finger drag on a curve shifts it in the direction of your finger, and a two-finger pinch scales it around the zoom centre. The window is not changed. The screen refreshes about every 0.12&nbsp;s while you move.</li>
-      <li>When you lift your finger the equation field is rewritten to the new expression, and Function Analysis and labels use that same expression. The original expression is kept internally; editing the equation field by hand discards that record.</li>
+      <li>With <code>Touch → graph</code>, a one-finger drag on a curve shifts it in the direction of your finger, and a two-finger pinch scales it around the zoom centre. The window is not changed. The screen keeps redrawing as you move.</li>
+      <li>When you lift your finger the equation field is rewritten to the new expression, and Function Analysis and labels use that same expression. The app remembers the original expression; editing the equation field by hand discards that record.</li>
       <li><strong>Move settings</strong> (<code>Set › → Move</code>):
         <ul>
           <li><code>Integer Move</code> (default on): the shift is a whole multiple of <code>Step</code> (±1a, ±2a, …). Off: two decimal places.</li>
@@ -546,9 +542,9 @@
   <h3 id="en-touch-restore">4.7 Restoring the original function</h3>
   <div class="card">
     <ul>
-      <li><strong>P long press</strong> (0.55&nbsp;s): restore this row to its original function, then draw it with P.</li>
-      <li><strong>Plot long press</strong> (0.55&nbsp;s): restore every row to its original function and plot all.</li>
-      <li><strong>Corner double-tap.</strong> Inside the bottom-left quarter (1/4 × 1/4) of the graph, tap twice quickly: each tap lasts at most 0.30&nbsp;s and moves at most 14&nbsp;dp; the second tap must start 0.20–0.50&nbsp;s after the first and within 40&nbsp;dp. In Plot mode every transformed function is restored and the graph is plotted; in P mode only the function on screen. Integral mode ignores it, and if no function was transformed nothing happens.</li>
+      <li><strong>P long press</strong>: restore this row to its original function, then draw it with P.</li>
+      <li><strong>Plot long press</strong>: restore every row to its original function and plot all.</li>
+      <li><strong>Corner double-tap.</strong> Tap twice quickly in the bottom-left corner area of the graph. In Plot mode every transformed function is restored and the graph is plotted; in P mode only the function on screen. Integral mode ignores it, and if no function was transformed nothing happens.</li>
     </ul>
   </div>
   </section>
@@ -559,7 +555,7 @@
   <div class="grid2">
     <article class="btn" id="en-b-11">
       <div class="btn-head"><span class="k k-teal">1:1</span><h4>1:1 — equal scale on both axes</h4></div>
-      <p>Keeps the current Y range and the centre of X, and widens or narrows X to the shape of the drawn plot area, so one unit on X looks as long as one unit on Y. The two new X ends are rounded to 5 significant digits only when that changes the width by less than 0.05%. The X grid step is refitted. Works while zoomed; the view and all six boxes change immediately, and the button flashes red for a moment.</p>
+      <p>Keeps the current Y range and the centre of X, and widens or narrows X to the shape of the drawn plot area, so one unit on X looks as long as one unit on Y. The X grid step is refitted. Works while zoomed; the view and all six boxes change immediately, and the button flashes red for a moment.</p>
     </article>
     <article class="btn" id="en-b-10">
       <div class="btn-head"><span class="k k-blue">10</span><h4>10 — the −10 … 10 preset</h4></div>
@@ -604,7 +600,7 @@
     <article class="btn" id="en-b-plot">
       <div class="btn-head"><span class="k k-gray">Plot</span><h4>Plot — draw every function</h4></div>
       <p>Draws every row that holds an equation, each in its own colour, using the <em>Plot Graph</em> label settings. It releases the "only the ticked functions" state set by the intersection picker, leaves P and Area mode, stops a running rotation, and brings a zoomed window back to the range set in the boxes.</p>
-      <p><strong>Long press (0.55 s):</strong> restore every row to its original function (undo graph move / zoom) and then plot all.</p>
+      <p><strong>Long press:</strong> restore every row to its original function (undo graph move / zoom) and then plot all.</p>
     </article>
     <article class="btn" id="en-b-save">
       <div class="btn-head"><span class="k k-gray">Save</span><h4>Save — picture and text files</h4></div>
@@ -633,9 +629,9 @@
     <table>
       <thead><tr><th>Control</th><th>What it does</th></tr></thead>
       <tbody>
-        <tr><td><code>graph1.jpg</code> → <strong>JPG</strong></td><td>Saves the graph as a JPEG (quality 95) at the graph area's pixel size, with the title <em>Gomdori Math Function Graph</em>. On Android the system's <em>Save as</em> dialog opens so you choose the folder and name; if that window cannot open, the file goes to <code>Pictures/GomdoriGraph</code> and then to the app's own <code>saved_graphs</code> folder. On a computer it is written to <code>saved_graphs</code>.</td></tr>
-        <tr><td><code>graph1.txt</code> → <strong>Save Txt</strong></td><td>Saves the current state as UTF-8 text: header and <code>version</code>, <code>window.*</code> lines, <code>[graph_p]</code> / <code>[graph_plot]</code> / <code>[graph_integral]</code>, <code>[axis_p]</code> / <code>[axis_plot]</code> / <code>[axis_integral]</code>, <code>[kvj]</code>, <code>[value_set]</code>, <code>[functions]</code> (one block per row: <code>function</code>, <code>display</code>, <code>transform</code>, ranges, colour, <code>b_label</code>, <code>kvj</code>, <code>value_set</code>, <code>graph_options</code>, <code>axis_settings</code>) and <code>[label]</code>. On Android the system save dialog opens; otherwise it is written to the app's <code>saved_states</code> folder.</td></tr>
-        <tr><td><strong>Load Txt</strong></td><td>Opens the Android file picker, reads a saved <code>.txt</code> and restores the rows, equations, ranges, colours, label settings, window, grid, graph options, axis settings, K·V·J and Value Set. (On a computer the most recent <code>.txt</code> in <code>saved_states</code> is loaded.)</td></tr>
+        <tr><td><code>graph1.jpg</code> → <strong>JPG</strong></td><td>Saves the graph as a JPEG at the graph area's pixel size, with the title <em>Gomdori Math Function Graph</em>. On Android the system's <em>Save as</em> dialog opens so you choose the folder and name; if that window cannot open, the file goes to the app's storage.</td></tr>
+        <tr><td><code>graph1.txt</code> → <strong>Save Txt</strong></td><td>Saves the current state as a text file: the window and grid, the label settings of every mode, K·V·J, Value Set and all function rows. On Android the system save dialog opens; otherwise it is written to the app's storage. To load it again, use <strong>Load Txt</strong> or Manager's <code>Open</code>.</td></tr>
+        <tr><td><strong>Load Txt</strong></td><td>Opens the file picker, reads a <code>.txt</code> saved by the app and restores the rows, equations, ranges, colours, label settings, window, grid, graph options, axis settings, K·V·J and Value Set. Use files exported by the app.</td></tr>
         <tr><td><strong>Cancel</strong></td><td>Closes the popup.</td></tr>
       </tbody>
     </table>
@@ -679,7 +675,7 @@
           <tr><td><strong>Text Size</strong></td><td>Slider from <strong>15 to 35</strong>, default <strong>25</strong>, with the number beside it. While you zoom in, point labels grow up to 35 by themselves.</td></tr>
           <tr><td><strong>Value Set ›</strong></td><td>Opens <em>Value Settings</em> for this mode (section 13). The button reads <code>Value Set ON ›</code> in blue when Value Set is enabled; grey and inactive in Integral Graph.</td></tr>
           <tr><td><strong>Touch</strong></td><td>Two rows, <code>Move</code> (one-finger drag) and <code>Zoom</code> (two-finger pinch). Each row has <code>[ graph | Axis ]</code> and <code>Set ›</code> (the <em>graph</em> popup, section 11). In Integral Graph, Axis is fixed.</td></tr>
-          <tr><td><strong>Range · Grid</strong></td><td><code>Range Auto</code> (default <strong>off</strong>): a grid value typed for an axis sets its range to ±10 × grid. <code>Grid Auto</code> (default <strong>on</strong>): frames and gestures refit the grid step to the 30-cell rule; with it off, your typed step is kept.</td></tr>
+          <tr><td><strong>Range · Grid</strong></td><td><code>Range Auto</code> (default <strong>off</strong>): a grid value typed for an axis sets its range to ±10 × grid. <code>Grid Auto</code> (default <strong>on</strong>): frames and gestures refit the grid step to the window; with it off, your typed step is kept.</td></tr>
           <tr><td><strong>Range Limits</strong></td><td><code>X Min</code>, <code>X Max</code>, <code>Y Min</code>, <code>Y Max</code> (default <strong>all on</strong> in p and Plot). Checked: the function is drawn and analysed only inside that boundary of the row's own range. Unchecked: that boundary uses the edge of the graph window. Not used in Integral Graph.</td></tr>
           <tr><td><strong>Display Labels</strong></td><td>A 2 × 3 grid: <code>X Intercept</code>, <code>Y Intercept</code>, <code>Maximum Point</code>, <code>Minimum Point</code>, <code>Intersection</code> and <code>Function Labels</code>.</td></tr>
           <tr><td><strong>Intersection</strong></td><td>The tick switches intersection marks on and off. The small text next to it — <code>Fn1~Fn3 ›</code> until you choose, then the chosen names — opens the picker. Plot Graph only; in the other tabs it is shown disabled with <em>Plot only</em>.</td></tr>
@@ -725,7 +721,7 @@
       <p>Closes only the picker and returns to Graph Label Settings with the previous selection untouched.</p>
     </article>
   </div>
-  <div class="note">The first time (no stored choice) the picker ticks explicit functions and circles or ellipses among the top three rows <code>Fn1</code>–<code>Fn3</code> whose expression is shorter than 60 characters — the same set the graph uses by default. The graph prints at most 21 intersection points at a time.</div>
+  <div class="note">The first time (no stored choice) the picker ticks the explicit functions and circles or ellipses among the top three rows <code>Fn1</code>–<code>Fn3</code> — the same set the graph uses by default. The graph prints at most 21 intersection points at a time.</div>
   </section>
 
   <!-- 9 ---------------------------------------------------------------- -->
@@ -743,7 +739,7 @@
     <article class="btn" id="en-b-p">
       <div class="btn-head"><span class="k k-blue">P</span><h4>P — draw only this function</h4></div>
       <p>The graph shows this row alone, using the <em>p Graph</em> label settings, and leaves zoom. Use it to study one curve without deleting the others; <strong>Plot</strong> brings the rest back.</p>
-      <p><strong>Long press (0.55 s):</strong> restore this row's original function (undo its graph move / zoom) and draw it with P.</p>
+      <p><strong>Long press:</strong> restore this row's original function (undo its graph move / zoom) and draw it with P.</p>
     </article>
     <article class="btn" id="en-b-d">
       <div class="btn-head"><span class="k k-red">D</span><h4>D — delete this row</h4></div>
@@ -758,7 +754,7 @@
   <div class="grid2">
     <article class="btn" id="en-b-range">
       <div class="btn-head"><span class="k k-olive">4 boxes</span><h4>X min · X max · Y min · Y max</h4></div>
-      <p>This function's own range, tinted with the colour of its curve. It is the boundary the Range Limits checks apply to; rotation samples the curve between X min and X max; it travels with the function when you save or load it (15-field record) and is used by the Function Analysis popup for checked boundaries. What you see is still set by the bar above the graph.</p>
+      <p>This function's own range, tinted with the colour of its curve. It is the boundary the Range Limits checks apply to; rotation samples the curve between X min and X max; it is stored with the function when you save or load it and is used by the Function Analysis popup for checked boundaries. What you see is still set by the bar above the graph.</p>
     </article>
     <article class="btn" id="en-b-l">
       <div class="btn-head"><span class="k k-red">L</span><h4>L — line and outline</h4></div>
@@ -802,7 +798,7 @@
         <tr><td><strong>Center x</strong>, <strong>Center y</strong></td><td>The point that stays fixed while the curve scales, default <code>0</code>, <code>0</code>; accepts π / e expressions. The note reads <em>center stays fixed</em>.</td></tr>
         <tr><td><strong>Zoom example</strong></td><td><em>e.g. y = x<sup>2</sup> → y / 4 = (x / 4)<sup>2</sup></em> for 4× magnification.</td></tr>
         <tr><td><strong>Target</strong> — <code>P</code></td><td>Label popup only. Default <strong>on</strong>. The mode's graph options also apply when the function is drawn with <strong>P</strong>.</td></tr>
-        <tr><td><strong>Plot none</strong> / <strong>Plot specific</strong> / <strong>Plot all</strong></td><td>In <code>Plot</code> mode: no curve reacts, only the curve nearest the touch point (within 38 dp; default), or every visible curve. Note: <em>P = also in P mode · Plot specific = nearest curve only</em>.</td></tr>
+        <tr><td><strong>Plot none</strong> / <strong>Plot specific</strong> / <strong>Plot all</strong></td><td>In <code>Plot</code> mode: no curve reacts, only the curve nearest the touch point (default), or every visible curve. Note: <em>P = also in P mode · Plot specific = nearest curve only</em>.</td></tr>
         <tr><td><strong>Apply</strong> / <strong>Axis</strong> / <strong>Cancel</strong></td><td>From Label: Apply applies the graph options and the working Label settings, sets that row's touch target to <code>graph</code> and returns to the main graph; Axis does the same and sets the target to <code>Axis</code>; Cancel discards only the graph changes and returns to Label. From B: <strong>Apply</strong> / <strong>Cancel</strong>.</td></tr>
       </tbody>
     </table>
@@ -850,7 +846,7 @@
       <li>Three named variables: <code>K</code>, <code>V</code>, <code>J</code> (case-insensitive: k / K, v / V, j / J). Each row has an expression field (hint <em>expr or f(x)</em>), <code>π</code> and <code>e</code> insert keys, and <strong>Set</strong> / <strong>None</strong> buttons. Default: <strong>None</strong> (off). The note reads <em>case-insensitive · None default · f(x) OK</em>.</li>
       <li>Wherever <code>k</code>, <code>v</code> or <code>j</code> appears in an equation, the variable's expression is substituted only for calculation; the equation field, labels and analysis title keep the letter. A definition can be a number or a formula in x, such as <code>sin(x)</code> or <code>π/2</code>; a definition may also refer to another of the three variables.</li>
       <li>A variable that is None, blank, circular or not valid syntax is left as a letter, so the equation may not draw.</li>
-      <li><strong>Save</strong> stores the three definitions as a named preset; <strong>Load</strong> brings one back. The status chip shows <em>Saved</em>, <em>Failed</em> or <em>Loaded</em>. Presets live in <code>kvj_presets.json</code> in the app's <code>saved_states</code> folder on the device.</li>
+      <li><strong>Save</strong> stores the three definitions as a named preset; <strong>Load</strong> brings one back. The status chip shows <em>Saved</em>, <em>Failed</em> or <em>Loaded</em>. Presets are kept in the app's storage on the device.</li>
       <li>The active K / V / J are also available to the graph popup's <code>Step</code> and <code>Center</code> expressions (a definition that uses x cannot be used there).</li>
       <li>Which definitions apply: for a row with <strong>B → Apply</strong>, its own K·V·J come first; otherwise the main K·V·J of the current mode (<code>P</code> or <code>Plot</code>) are used.</li>
     </ul>
@@ -871,8 +867,8 @@
       <li><code>+ Add</code> adds a row (no limit; the list scrolls) and <code>Delete</code> removes the active row (a single row resets to the default). The note reads <em>Shared by P &amp; Plot · default 1 row · + Add → row 2, 3, 4 … (no limit)</em>.</li>
       <li>Each row card has two lines: <code>#1</code> (tick and row number; tapping it switches the row on / off and makes it active — ✓ and blue means on), <code>Center</code>, <code>Step</code> with <code>π</code> / <code>e</code> keys, then <code>Target y</code>, <code>X: Auto</code> and <code>Y: Auto</code> format buttons.</li>
       <li><strong>Default row:</strong> Center <code>0</code>, Step <code>1</code>, Target y <code>0, 1, -1</code>, X and Y format <code>Auto</code>.</li>
-      <li><strong>How a row works.</strong> On the grid <code>x = Center + k · Step</code> (all whole k inside the drawing range; at most 2000 points per row) the app evaluates <code>f(x)</code> and keeps the point whose y is nearest to one of the <code>Target y</code> values. If that chosen target is 0 → <em>x-intercept</em>; if x = 0 → <em>y-intercept</em>; the largest non-zero target → <em>Max</em>; the smallest (when there are two or more non-zero targets) → <em>Min</em>.</li>
-      <li>A point is used only if its category (X-int, Y-int, Max, Min) is ticked. The same x is used once (the lower-numbered row wins), and a function shows at most 40 x-intercepts, 5 y-intercepts, 21 maxima and 21 minima from Value Set.</li>
+      <li><strong>How a row works.</strong> On the grid <code>x = Center + k · Step</code> (whole k inside the drawing range) the app evaluates <code>f(x)</code> and keeps the point whose y is nearest to one of the <code>Target y</code> values. If that chosen target is 0 → <em>x-intercept</em>; if x = 0 → <em>y-intercept</em>; the largest non-zero target → <em>Max</em>; the smallest (when there are two or more non-zero targets) → <em>Min</em>.</li>
+      <li>A point is used only if its category (X-int, Y-int, Max, Min) is ticked. The same x is used once (the lower-numbered row wins), and each category shows only a limited number of points from Value Set.</li>
       <li><strong>Target y</strong> may be a comma-separated list with π / e expressions, e.g. <code>0, 1, -1</code>.</li>
       <li><strong>X fmt / Y fmt</strong> open a small <em>X format</em> / <em>Y format</em> popup with eight choices in two columns: <code>None · Auto · Dec · p/q · π · q+π · e · q+e</code> (and <em>Close</em>). <code>None</code> prints the raw calculated number; the others format that axis's coordinates.</li>
       <li><strong>Apply</strong> stores the Value Settings and returns to the graph (from Label, the Label settings are stored together). <strong>Cancel</strong> discards.</li>
@@ -920,7 +916,7 @@
       </tbody>
     </table>
   </div>
-  <div class="note">Rotating <code>y=f(x)</code> samples the curve between its own X min and X max; each copy takes the next colour. Copies appear one every 0.05&nbsp;s. Implicit curves are not turned — they are redrawn once for each angle. Clear or the end of the animation stops it, and <strong>Rotate</strong> during an animation reports <em>Animation in progress</em>.</div>
+  <div class="note">Rotating <code>y=f(x)</code> turns the curve over its own X min to X max; each copy takes the next colour. Copies appear one after another. Implicit curves are not turned — they are redrawn once for each angle. Clear or the end of the animation stops it, and <strong>Rotate</strong> during an animation reports <em>Animation in progress</em>.</div>
 
   <h3 id="en-area">Area — the Integration screen</h3>
   <div class="tw">
@@ -928,7 +924,7 @@
       <thead><tr><th>Control</th><th>What it does</th></tr></thead>
       <tbody>
         <tr><td><strong>Constant display bar</strong></td><td>The seven modes <code>Auto · Dec · p/q · π · q+π · e · q+e</code> at the top. The Area result uses the selected mode; it starts with this function's Fn1 mode.</td></tr>
-        <tr><td><strong>1. Function 1</strong> and its <strong>A</strong>, <strong>Save</strong>, <strong>Manage</strong></td><td>The first curve (hint <em>Enter function</em>). With <em>Above</em> it is the upper edge of the filled region. <strong>A</strong> opens <em>Select Function</em> with ready-made formulas: short ones (≤ 14 characters) three per row, long ones one per row, plus formulas saved here. <strong>Save</strong> stores the typed formula in the integration list (<em>Function saved</em>; a duplicate or invalid one gives <em>Function already exists or invalid</em>; an empty one gives <em>No function to save</em>). <strong>Manage</strong> opens <em>Manage Functions</em>: the saved formulas (first 40 characters), a red <strong>Del</strong> under each, a <strong>Save</strong> field and <strong>Close</strong>; a delete reports <em>Deleted — Function deleted</em>.</td></tr>
+        <tr><td><strong>1. Function 1</strong> and its <strong>A</strong>, <strong>Save</strong>, <strong>Manage</strong></td><td>The first curve (hint <em>Enter function</em>). With <em>Above</em> it is the upper edge of the filled region. <strong>A</strong> opens <em>Select Function</em> with ready-made formulas: short ones several per row, long ones one per row, plus formulas saved here. <strong>Save</strong> stores the typed formula in the integration list (<em>Function saved</em>; a duplicate or invalid one gives <em>Function already exists or invalid</em>; an empty one gives <em>No function to save</em>). <strong>Manage</strong> opens <em>Manage Functions</em>: the saved formulas, a red <strong>Del</strong> under each, a <strong>Save</strong> field and <strong>Close</strong>; a delete reports <em>Deleted — Function deleted</em>.</td></tr>
         <tr><td><strong>2. Function 2</strong> and its <strong>A</strong>, <strong>Save</strong>, <strong>Manage</strong></td><td>The second curve; it works as above. The direction below is measured against this one.</td></tr>
         <tr><td><strong>3. Direction (based on Function 2)</strong></td><td><strong>Above</strong>: fills between Function 2 and Function 1 where Function 1 is higher. <strong>Below</strong>: the other side.</td></tr>
         <tr><td><strong>4. Range (x range)</strong></td><td><strong>Full</strong>: the whole visible window. <strong>Custom:</strong>: two boxes take the start and end of x.</td></tr>
@@ -956,8 +952,8 @@
     <p><strong>S</strong> opens the <em>Manager</em> directly (subtitle <em>Saved Functions · 3 cols</em>). The hint bar reads <em>1 tap: Select · 2 taps: Load</em>. Your saved functions are listed as name buttons in three columns under <code>Saved (n)</code> (<em>3 cols · scroll</em>); with none saved it reads <em>No saved functions.</em></p>
     <ul>
       <li><strong>One tap</strong> selects a name (it shows <code>✓ name</code> in blue). Tapping the selected name again removes the selection.</li>
-      <li><strong>Two quick taps</strong> (within 0.5&nbsp;s) load that function into the row you pressed <strong>S</strong> on, restore all 15 fields and draw it alone with P mode, then close the Manager.</li>
-      <li>Saved functions are kept in <code>functions.json</code> in the app's storage on the phone. Clearing the app's data removes them; use <code>Export</code> or <code>Save Txt</code> to keep a file outside the app.</li>
+      <li><strong>Two quick taps</strong> load that function into the row you pressed <strong>S</strong> on, restore all its settings and draw it alone with P mode, then close the Manager.</li>
+      <li>Saved functions are kept in the app's storage on the phone. Clearing the app's data removes them; use <code>Export</code> or <code>Save Txt</code> to keep a file outside the app.</li>
     </ul>
   </div>
 
@@ -974,10 +970,10 @@
 
   <h3 id="en-mgr-add">Add Function</h3>
   <div class="card">
-    <p>Title <em>Add Function</em> (<em>Add / Save</em>). Top switch: <code>● Sync Fn</code> / <code>○ New</code>. <strong>Sync Fn</strong> fills the form from the row you pressed S on (<em>Fn1 expr · 4 ranges · 15 fields filled</em>); <strong>New</strong> clears everything (<em>All fields cleared · enter manually</em>).</p>
+    <p>Title <em>Add Function</em> (<em>Add / Save</em>). Top switch: <code>● Sync Fn</code> / <code>○ New</code>. <strong>Sync Fn</strong> fills the form from the row you pressed S on (expression, four ranges and settings); <strong>New</strong> clears everything (<em>All fields cleared · enter manually</em>).</p>
     <ul>
       <li><strong>Name</strong> (<em>Max 15 chars</em>; hint <em>Enter name</em>) and <strong>Expression</strong> (e.g. <code>y = x<sup>2</sup> + 2x - 3</code>). If the name is blank, the expression itself is used when it is 15 characters or shorter; otherwise you are asked <em>Enter a name.</em></li>
-      <li><strong>X Min · X Max · Y Min · Y Max</strong>: blank means the default <code>-48;48;-48;48</code>. X Min must be less than X Max and Y Min less than Y Max, otherwise <em>Format error</em> says which value is wrong. Note: <em>Blank = default (-48;48;-48;48) · Orig = self</em>.</li>
+      <li><strong>X Min · X Max · Y Min · Y Max</strong>: blank means the default <code>-48;48;-48;48</code>. X Min must be less than X Max and Y Min less than Y Max, otherwise <em>Format error</em> says which value is wrong. Note: <em>Blank = default (-48;48;-48;48)</em>.</li>
       <li>An empty expression gives <em>Enter an expression. — Expression field is empty.</em> If the name already exists, a confirmation asks <em>Name already exists — "…" already exists. Replace?</em></li>
       <li><strong>Save</strong> stores the record; <strong>Cancel</strong> closes without saving.</li>
     </ul>
@@ -985,51 +981,34 @@
 
   <h3 id="en-mgr-edit">Edit / Delete — Simple and Full</h3>
   <div class="card">
-    <p>Title <em>Edit / Delete</em> (<em>Edit / Delete Function</em>). The top switch <code>● Simple</code> / <code>○ Full</code> chooses between a friendly form and the raw 15-field line; both edit the same record, and switching checks the values first (an error shows for 2&nbsp;s and keeps you where you are).</p>
+    <p>Title <em>Edit / Delete</em> (<em>Edit / Delete Function</em>). The top switch <code>● Simple</code> / <code>○ Full</code> chooses between a friendly form and the saved text line; both edit the same record, and switching checks the values first (an error is shown and keeps you where you are).</p>
     <ul>
-      <li><strong>Simple</strong> — <code>Name</code> (Max 15 chars), <code>Expression</code>, and the four range boxes with the same blank-equals-default note. Changing only the name or ranges keeps fields 7–15 (original, transform, colour, width, B Label, K·V·J, Value Set, B graph, B Axis). Changing the expression sets <code>Orig</code> to the new expression and clears <code>Trans</code>.</li>
-      <li><strong>Full</strong> — one <code>;</code>-separated line with a 1–15 legend: <code>1. Name · 2. Expr · 3. Xmin · 4. Xmax · 5. Ymin · 6. Ymax · 7. Orig · 8. Trans · 9. Color · 10. Width · 11. B Label · 12. K·V·J · 13. Value Set · 14. B graph · 15. B Axis</code>. Note: <em>Trailing fields optional · defaults auto-filled · errors warn 2s then return</em>.</li>
+      <li><strong>Simple</strong> — <code>Name</code> (max 15 characters), <code>Expression</code>, and the four range boxes with the same blank-equals-default note. Changing only the name or the ranges keeps all the other settings (original expression, move / zoom record, colour, width, B settings, K·V·J and Value Set). Changing the expression makes it the new original and clears the recorded move / zoom.</li>
+      <li><strong>Full</strong> — the saved record shown as a single text line for advanced editing. Leave the line as the app wrote it unless you know what you are changing; a wrong value is reported and you stay in the editor.</li>
       <li><strong>Apply</strong> stores the change (renaming to a name that already exists gives <em>Name (…) already exists.</em>); <strong>Delete</strong> removes the saved function at once (the Manager list is refreshed; nothing on the graph is removed); <strong>Cancel</strong> closes.</li>
     </ul>
   </div>
 
-  <h3 id="en-mgr-format">The 15-field line</h3>
-  <div class="tw">
-    <table>
-      <thead><tr><th>#</th><th>Field</th><th>Holds</th></tr></thead>
-      <tbody>
-        <tr><td>1</td><td>Name</td><td>Saved name.</td></tr>
-        <tr><td>2</td><td>Expr</td><td>The equation.</td></tr>
-        <tr><td>3–6</td><td>Xmin, Xmax, Ymin, Ymax</td><td>Ranges; blank = −48, 48, −48, 48; Xmin &lt; Xmax, Ymin &lt; Ymax.</td></tr>
-        <tr><td>7</td><td>Orig</td><td>The original expression before graph move / zoom; blank = same as Expr.</td></tr>
-        <tr><td>8</td><td>Trans</td><td>Recorded move / zoom: <code>px,py,ax,ay,px_sym,py_sym</code> (blank or <code>0,0,1,1,,</code> = none).</td></tr>
-        <tr><td>9</td><td>Color</td><td><code>#RRGGBB</code>; blank = <code>#D0342C</code>.</td></tr>
-        <tr><td>10</td><td>Width</td><td>Line width, a whole number of 1 or more; blank = 3.</td></tr>
-        <tr><td>11</td><td>B Label</td><td>The function's own B Label settings (None / Apply, format mode, text size, checks…).</td></tr>
-        <tr><td>12</td><td>K·V·J</td><td>The function's own K, V, J definitions.</td></tr>
-        <tr><td>13</td><td>Value Set</td><td>The function's own Value Set settings.</td></tr>
-        <tr><td>14</td><td>B graph</td><td>The function's graph options, used when B is Apply.</td></tr>
-        <tr><td>15</td><td>B Axis</td><td>The function's Range · Grid and Range Limits, used when B is Apply.</td></tr>
-      </tbody>
-    </table>
+  <h3 id="en-mgr-format">Saved text format</h3>
+  <div class="card">
+    <p>Saved functions, exported <code>.txt</code> files and the Full editors use the app's own text format. Names in one file must be different. The safest way to keep or move functions is to use the files the app itself exports — for example <strong>Save Txt</strong> or <strong>Export</strong> — and to load them with <strong>Load Txt</strong>, <code>Open</code> or <code>Import</code>.</p>
   </div>
-  <div class="note">Fields are separated by <code>;</code>. <code>name;expr</code> is enough — trailing fields may be left out and defaults fill them. Inside a field, <code>%</code> is written <code>%25</code>, <code>;</code> is written <code>%3B</code>, and line breaks <code>%0D</code> / <code>%0A</code>. An error names the line and the reason, for example <em>Line 3: xMin(9) must be less than xMax(3).</em> Names in one file must be different (<em>Duplicate name (…).</em>). Lines are read as UTF-8 first, then CP949; saving always writes UTF-8. Blank lines are skipped; there is one function per line.</div>
 
   <h3 id="en-mgr-import">Import · .txt — the three-view editor</h3>
   <div class="card">
-    <p>Opened by <code>File → Open</code> (or after a format error in <code>Import</code> / <code>Replace</code>). Title <em>Import · .txt</em> (<em>Open text · edit · save</em>) with three badges: file name (<code>TXT · name</code>), encoding (<code>UTF-8</code> or the detected one) and the number of lines. Notes: <em>; separated · name;expr is enough · default -48;48;-48;48</em> and <em>Orig = self · UTF-8 first, CP949 fallback · saved as UTF-8</em>.</p>
-    <p>The editor has a fixed <code>Name</code> label and three view buttons, <code>Expr</code>, <code>Range</code> and <code>Full</code>. All three edit the same records; moving between them commits and checks the typed values first, so fields 7–15 are never lost.</p>
+    <p>Opened by <code>File → Open</code> (or after a format error in <code>Import</code> / <code>Replace</code>). Title <em>Import · .txt</em> (<em>Open text · edit · save</em>) with three badges: the file name, the text encoding and the number of lines. Files should be ones the app exported; there is one function per line, and blank lines are skipped.</p>
+    <p>The editor has a fixed <code>Name</code> label and three view buttons, <code>Expr</code>, <code>Range</code> and <code>Full</code>. All three edit the same records; moving between them commits and checks the typed values first, so no settings are lost.</p>
     <ul>
       <li><strong>Expr</strong> — rows of <em>number | name | expression</em> (a scroll list).</li>
       <li><strong>Range</strong> — rows of <em>number | name | Xmin | Xmax | Ymin | Ymax</em>.</li>
-      <li><strong>Full</strong> — the raw <code>;</code> lines with a line-number gutter. If the text has a format error when opened, the editor starts in Full so you can repair it.</li>
-      <li>Buttons: <strong>Save</strong> (writes the editor text to the <code>.txt</code> file; UTF-8), <strong>Replace</strong> (parses and asks <em>Replace all? — Replace N saved with M from this file?</em>, then replaces the saved list), <strong>Append</strong> (parses and adds to the saved list; a duplicate name becomes <code>Name (2)</code>, <code>Name (3)</code> …), <strong>Cancel</strong>.</li>
+      <li><strong>Full</strong> — the text lines as saved, with a line-number gutter. If the text has a format error when opened, the editor starts in Full so you can repair it.</li>
+      <li>Buttons: <strong>Save</strong> (writes the editor text back to the <code>.txt</code> file), <strong>Replace</strong> (checks the text and asks <em>Replace all? — Replace N saved with M from this file?</em>, then replaces the saved list), <strong>Append</strong> (checks the text and adds it to the saved list; a duplicate name becomes <code>Name (2)</code>, <code>Name (3)</code> …), <strong>Cancel</strong>.</li>
     </ul>
   </div>
 
   <h3 id="en-mgr-viewall">View All</h3>
   <div class="card">
-    <p>Title <em>View All</em> (<em>All Saved Functions</em>) with <code>Saved (n)</code> and <em>1 line = 1 fn · scroll</em>. The same three-view editor (Name fixed, <code>Expr</code> / <code>Range</code> / <code>Full</code>) opens with every saved function. <strong>Apply</strong> checks every line and replaces the saved list with the edited lines (<em>1 line = 1 fn · blank fields use defaults · Apply checks line no. and reason</em>); <strong>Cancel</strong> closes without changes.</p>
+    <p>Title <em>View All</em> (<em>All Saved Functions</em>) with <code>Saved (n)</code> and <em>1 line = 1 fn · scroll</em>. The same three-view editor (Name fixed, <code>Expr</code> / <code>Range</code> / <code>Full</code>) opens with every saved function. <strong>Apply</strong> checks every line and replaces the saved list with the edited lines, reporting the line number and reason if something is wrong; <strong>Cancel</strong> closes without changes.</p>
   </div>
   </section>
 
@@ -1092,7 +1071,7 @@
     <ul>
       <li><code>Function:</code> your equation as typed, with superscripts intact. K, V, J are shown as you typed them but are substituted for the calculation.</li>
       <li><code>Range: X ∈ [ … ], Y ∈ [ … ]</code> — the window used for the search. With Range Limits on, a checked boundary takes the row's own value and an unchecked boundary takes the graph window (so the range may be wider than the window).</li>
-      <li><strong>Critical Points:</strong> maxima and minima as <code>- Max: (x, y)</code> or <code>- Min: (x, y)</code>, up to <strong>100 maxima and 100 minima</strong>; <code>- None</code> when there are none. Maxima and minima are refined by golden-section search (28 iterations) when there are at most 200 candidates; beyond that the grid values are reported.</li>
+      <li><strong>Critical Points:</strong> maxima and minima as <code>- Max: (x, y)</code> or <code>- Min: (x, y)</code>, up to <strong>100 maxima and 100 minima</strong>; <code>- None</code> when there are none. Maxima and minima are calculated precisely.</li>
       <li><strong>x-intercepts (y=0):</strong> up to <strong>100</strong> values, as <code>- x = …</code>, or <code>- None</code>. For explicit curves, points where the curve only touches the x-axis (tangency) are included.</li>
       <li><strong>y-intercepts (x=0):</strong> up to <strong>100</strong> values, or <code>- None</code>.</li>
       <li><code>Errors:</code> appears only when a calculation error occurred.</li>
@@ -1103,7 +1082,7 @@
       <thead><tr><th>Constant mode</th><th>How a value is written</th></tr></thead>
       <tbody>
         <tr><td><code>Auto</code></td><td>Default. Uses π and e forms or a simple fraction when the value is convincingly close (checked against the equation), otherwise a decimal.</td></tr>
-        <tr><td><code>Dec</code></td><td>Decimal. A value within 1.5×10<sup>−5</sup> of a whole number is written as that integer.</td></tr>
+        <tr><td><code>Dec</code></td><td>Decimal. A value very close to a whole number is written as that integer.</td></tr>
         <tr><td><code>p/q</code></td><td>Simple fraction.</td></tr>
         <tr><td><code>π</code></td><td>Multiple of π, for example π/2.</td></tr>
         <tr><td><code>q+π</code></td><td>A rational number plus a multiple of π.</td></tr>
@@ -1115,8 +1094,8 @@
   <div class="card">
     <ul>
       <li><strong>Circles and ellipses</strong> (conics) report the topmost point as <em>Max</em> and the bottommost as <em>Min</em>, with their intercepts.</li>
-      <li><code>x = f(y)</code> and short implicit curves (shorter than 60 characters) are solved numerically: for <code>x = f(y)</code> the x-intercept is <code>f(0)</code> and the y-intercepts are the roots of <code>f(y) = 0</code>.</li>
-      <li>Implicit equations of <strong>60 characters or more</strong>, and any equation containing <code>random(</code>, deliberately return <em>None</em> (a fresh sample each time would make the answer move).</li>
+      <li><code>x = f(y)</code> and ordinary implicit curves are solved numerically for their intercepts and extreme points: for <code>x = f(y)</code> the x-intercept is <code>f(0)</code> and the y-intercepts are the roots of <code>f(y) = 0</code>.</li>
+      <li>Very long implicit equations, and any equation containing <code>random(</code>, deliberately return <em>None</em> (a fresh sample each time would make the answer move).</li>
       <li><strong>tan / sec / csc.</strong> The false maxima and minima produced where <code>tan</code>, <code>1/cos</code> or <code>1/sin</code> runs off to infinity at an asymptote are discarded, so only true extrema remain.</li>
       <li><strong>Value Set priority.</strong> If the function's own B (Apply) or the mode's Label Value Set has X-int, Y-int, Max or Min switched on, and the function is an ordinary explicit <code>y = f(x)</code>, the Value Set points replace those categories in the result. For a curve that has been moved or zoomed, the ordinary analysis is shown.</li>
     </ul>
@@ -1155,7 +1134,7 @@
         <thead><tr><th>Group</th><th>Names</th></tr></thead>
         <tbody>
           <tr><td>Trigonometric</td><td><code>sin</code> <code>cos</code> <code>tan</code> <code>sec</code> <code>csc</code> <code>cot</code></td></tr>
-          <tr><td>Inverse trigonometric</td><td><code>asin</code> <code>acos</code> <code>atan</code>, also <code>arcsin</code> <code>arccos</code> <code>arctan</code>, <code>acot</code> <code>asec</code> <code>acsc</code>, <code>atan2(y,x)</code></td></tr>
+          <tr><td>Inverse trigonometric</td><td><code>asin</code> <code>acos</code> <code>atan</code>, also <code>arcsin</code> <code>arccos</code> <code>arctan</code>, <code>acot</code> <code>asec</code> <code>acsc</code></td></tr>
           <tr><td>Hyperbolic and inverse</td><td><code>sinh</code> <code>cosh</code> <code>tanh</code> <code>sech</code> <code>csch</code> <code>coth</code> <code>asinh</code> <code>acosh</code> <code>atanh</code> <code>asech</code> <code>acsch</code> <code>acoth</code></td></tr>
           <tr><td>Logarithms</td><td><code>ln</code> (natural), <code>log</code> (base 10), <code>log10</code>, <code>log2</code>, <code>log3(x)</code> … <code>logN(x)</code> for another base, or <code>log(x, b)</code></td></tr>
           <tr><td>Rounding and sign</td><td><code>abs</code> <code>sign</code> <code>floor</code> <code>ceil</code> <code>round</code></td></tr>
@@ -1173,13 +1152,13 @@
   <div class="card">
     <ul>
       <li><strong>Nothing is drawn.</strong> Check the equation for an unbalanced bracket, check that Range Limits do not cut the curve away, and confirm the curve is inside the window. <strong>P</strong> shows one curve at a time and is the quickest way to find the broken row. If the equation uses k, v or j, check that the variable is set and valid in Value Settings.</li>
-      <li><strong>A gap in the curve</strong> is a point outside the domain, for example <code>sqrt(x)</code> below zero or <code>ln(x)</code> at zero. On explicit curves, values beyond ±10,000 are clipped on purpose; <code>tan</code> curves are drawn in separate pieces at their asymptotes. Explicit curves are sampled at up to 10,000 points; implicit curves are drawn as a contour on a 500 × 500 grid (800 × 800 when the equation contains <code>atan2</code>).</li>
-      <li><strong>Too slow on a phone.</strong> Fewer rows and shorter implicit equations draw fastest. Long implicit expressions are the heaviest kind of curve (an <code>atan2</code> curve uses a finer grid). Use <strong>P</strong> to look at one curve, and keep the window from being extremely wide.</li>
+      <li><strong>A gap in the curve</strong> is a point outside the domain, for example <code>sqrt(x)</code> below zero or <code>ln(x)</code> at zero. On explicit curves, extremely large values are clipped on purpose; <code>tan</code> curves are drawn in separate pieces at their asymptotes. For a very wide window or a complex expression, the curve may be drawn with slightly less precision.</li>
+      <li><strong>Too slow on a phone.</strong> Fewer rows and shorter implicit equations draw fastest. Long implicit expressions are the heaviest kind of curve. Use <strong>P</strong> to look at one curve, and keep the window from being extremely wide.</li>
       <li><strong>Intersections missing.</strong> Check that both functions are ticked in the picker and that they really meet inside the visible window and within Range Limits. Intersection marks are printed only for the curves you chose, at most 21 at a time.</li>
       <li><strong>Labels crowded.</strong> Lower <em>Text Size</em> in Label, or turn off the labels you do not need. In P and Plot the graph prints at most <strong>100</strong> marks of each kind per explicit curve and <strong>20</strong> per implicit curve (x-intercepts, y-intercepts, Max, Min), at most <strong>21</strong> intersections, and at most <strong>10</strong> function name labels.</li>
-      <li><strong>Analysis says None.</strong> Implicit equations of 60 characters or more and equations containing <code>random(</code> are deliberately left empty. When there are more than 200 extrema candidates the values are grid values, not refined ones. With Value Set switched on for a category, that category comes from Value Set.</li>
-      <li><strong>Restoring a view.</strong> <strong>10</strong>, <strong>15</strong> or <strong>1:1</strong> set the window outright; <strong>Plot</strong> returns to the range written in the boxes. To undo a moved or zoomed curve, long-press <strong>P</strong> / <strong>Plot</strong> or double-tap in the bottom-left quarter of the graph.</li>
-      <li><strong>Saved functions</strong> live in <code>functions.json</code> on the phone only; saved states (<code>.txt</code>) and K·V·J presets (<code>kvj_presets.json</code>) stay in the app's own folder unless you choose another folder in Android's file dialog. Clearing the app's data removes them, so keep anything you care about with <strong>Save → Save Txt</strong>, <strong>Export</strong>, or a <strong>JPG</strong> picture.</li>
+      <li><strong>Analysis says None.</strong> Very long implicit equations and equations containing <code>random(</code> are deliberately left empty. With Value Set switched on for a category, that category comes from Value Set.</li>
+      <li><strong>Restoring a view.</strong> <strong>10</strong>, <strong>15</strong> or <strong>1:1</strong> set the window outright; <strong>Plot</strong> returns to the range written in the boxes. To undo a moved or zoomed curve, long-press <strong>P</strong> / <strong>Plot</strong> or double-tap in the bottom-left corner area of the graph.</li>
+      <li><strong>Saved functions</strong> stay on the phone only, in the app's storage; saved states (<code>.txt</code>) and K·V·J presets also stay in the app's storage unless you choose another folder in Android's file dialog. Clearing the app's data removes them, so keep anything you care about with <strong>Save → Save Txt</strong>, <strong>Export</strong>, or a <strong>JPG</strong> picture.</li>
       <li><strong>Copying an equation.</strong> <strong>D</strong> copies before deleting; a long press in another row's equation field pastes it back.</li>
       <li><strong>The first two seconds.</strong> On launch the Gomdori curve is shown with white axes of width 4 for two seconds; then the axes return to black and grey.</li>
     </ul>
@@ -1260,17 +1239,17 @@
     <p class="lead">600.0.0은 300번대보다 크게 달라졌습니다. 그래프 자체를 손가락으로 편집할 수 있게 되었고, 함수마다 저마다의 설정을 가질 수 있으며, 함수를 텍스트로 저장·편집·교환할 수 있습니다.</p>
     <ul>
       <li><strong>Save 메뉴.</strong> 도구 막대 버튼이 <strong>Save</strong>로 바뀌었습니다. 파일 이름 입력칸과 함께 <strong>JPG</strong>(예전 그림 저장), <strong>Save Txt</strong>(함수 목록·라벨 설정·화면 범위를 <code>.txt</code> 파일로 저장), <strong>Load Txt</strong>를 엽니다.</li>
-      <li><strong>관리자(Manager), S.</strong> <strong>S</strong>를 누르면 저장 함수 관리자가 바로 열립니다. 세 열 목록(한 번 누르면 선택, 두 번 누르면 불러오기), <code>Add</code>·<code>Edit</code>·<code>Delete</code>, 파일 <code>Open</code>·<code>Import</code>·<code>Replace</code>, <code>View All</code>, <code>Export</code>를 갖추었습니다. 저장 함수 하나는 세미콜론으로 구분한 15항목 한 줄이며, <code>Edit / Delete</code>에는 <strong>Simple</strong>과 <strong>Full</strong> 편집기가 있고 <code>Import</code>와 <code>View All</code>은 세 보기(<strong>Expr</strong>·<strong>Range</strong>·<strong>Full</strong>)를 함께 씁니다.</li>
+      <li><strong>관리자(Manager), S.</strong> <strong>S</strong>를 누르면 저장 함수 관리자가 바로 열립니다. 세 열 목록(한 번 누르면 선택, 두 번 누르면 불러오기), <code>Add</code>·<code>Edit</code>·<code>Delete</code>, 파일 <code>Open</code>·<code>Import</code>·<code>Replace</code>, <code>View All</code>, <code>Export</code>를 갖추었습니다. <code>Edit / Delete</code>에는 쉬운 양식 <strong>Simple</strong>과 저장된 줄을 직접 고치는 <strong>Full</strong> 보기가 있고, <code>Import</code>와 <code>View All</code>은 세 보기(<strong>Expr</strong>·<strong>Range</strong>·<strong>Full</strong>)를 함께 씁니다.</li>
       <li><strong>곡선 이동·확대.</strong> 곡선 위를 한 손가락으로 끌거나 두 손가락으로 벌리면 식이 바뀝니다(예: <code>y=sin(x)</code> → <code>y=sin(x−π/2)</code>, <code>y=x<sup>2</sup></code> → <code>y/4=(x/4)<sup>2</sup></code>). 화면 범위 이동·확대는 예전처럼 그대로 쓸 수 있습니다. <strong>graph</strong> 팝업에서 이동 간격, 확대 기준점, 대상을 정하며 π·e 수식을 받습니다.</li>
       <li><strong>Label 개편.</strong> <em>그래프 라벨 설정</em>은 <code>p Graph</code>·<code>Plot Graph</code>·<code>Integral Graph</code> 탭, 글자 크기, <code>Value Set ›</code>, <code>Touch</code> 줄(<code>[ graph | Axis ]</code>와 <code>Set ›</code>), <code>Range · Grid</code>(범위 자동·격자 자동), <code>Range Limits</code>(X·Y 최솟값/최댓값), <code>Display Labels</code>로 구성되며, 모드마다 값을 따로 기억합니다.</li>
       <li><strong>B는 함수 전용 라벨 창.</strong> <em>Fn1 · Label Settings</em>는 <code>None (Main Label)</code>(메인 Label을 따름)와 <code>Apply</code>(이 함수만의 라벨 표시·글자 크기·축 제한·터치 대상·graph 옵션) 중에서 고릅니다. <code>Intersection</code>만 메인 Label에 남습니다.</li>
       <li><strong>L은 선과 외곽선 통합 창.</strong> 선과 외곽선의 색(24색 견본 또는 16진수 값), 굵기 조절 단추, 실시간 미리보기를 제공합니다.</li>
       <li><strong>값 설정 — K·V·J, 값 세트, 행.</strong> Label이나 B의 <code>Value Set ›</code>로 <em>Value Settings</em>를 엽니다. K·V·J는 이름 붙인 변수(수나 x의 함수, Save/Load 프리셋)입니다. <em>Value Set</em>은 <code>Center + k·Step</code> 격자 위에서 <code>Target y</code> 목록에 가장 가까운 점을 x절편·y절편·극댓값·극솟값으로 표시하며, 축마다 8종 숫자 표기를 고릅니다. 우선순위는 <strong>1 함수 B → 2 Label Value Set → 3 Display Labels</strong>입니다.</li>
       <li><strong>상수 표기 7종.</strong> <code>Auto · Dec · p/q · π · q+π · e · q+e</code>를 함수 분석 팝업과 적분(Area) 팝업에서 고를 수 있으며, 함수에서 고른 모드는 그 함수의 P 라벨에도 쓰입니다.</li>
-      <li><strong>함수 분석 강화.</strong> 극댓값·극솟값은 각각 최대 100개(후보가 200개 이하이면 황금분할 탐색으로 정밀화), x절편·y절편도 각각 최대 100개까지 보여 줍니다. <code>tan</code>·<code>sec</code>·<code>csc</code>의 점근선에서 생기던 허위 극값을 걷어 내고, 양함수가 x축에 접하기만 하는 점(접점)도 절편으로 찾아 줍니다.</li>
-      <li><strong>원함수 복원.</strong> 곡선을 옮기거나 확대한 뒤 <strong>P</strong>·<strong>Plot</strong>을 길게 누르거나(0.55초) 그래프 왼쪽 아래 1/4 구역을 두 번 누르면 원래 식으로 되돌립니다.</li>
+      <li><strong>함수 분석 강화.</strong> 극댓값·극솟값은 각각 최대 100개, x절편·y절편도 각각 최대 100개까지 보여 줍니다. <code>tan</code>·<code>sec</code>·<code>csc</code>의 점근선에서 생기던 허위 극값을 걷어 내고, 양함수가 x축에 접하기만 하는 점(접점)도 절편으로 찾아 줍니다.</li>
+      <li><strong>원함수 복원.</strong> 곡선을 옮기거나 확대한 뒤 <strong>P</strong>·<strong>Plot</strong>을 길게 누르거나 그래프 왼쪽 아래 모서리 구역을 두 번 누르면 원래 식으로 되돌립니다.</li>
       <li><strong>대칭 12종(F).</strong> 기본 대칭 5종, <code>a</code>·<code>b</code>를 쓰는 직선·점 대칭 3종(<code>x=a</code>, <code>y=b</code>, <code>(a,b)</code>), 절댓값 대칭 4종입니다.</li>
-      <li><strong>숫자와 격자.</strong> 격자 간격은 30칸 규칙(<code>1, 2, 5 × 10<sup>n</sup></code> 가운데 폭이 30칸 이하가 되는 가장 작은 간격)을 따르며, 범위 폭의 상·하한은 없앴습니다. 아주 큰 범위도 오른쪽 아래 상자에 적습니다. 손을 뗄 때마다 범위 두 끝을 깔끔하게 다듬습니다.</li>
+      <li><strong>숫자와 격자.</strong> 격자 간격은 화면 폭에 맞춰 <code>1, 2, 5 × 10<sup>n</sup></code> 가운데 알맞은 값으로 자동으로 정해지며, 범위 폭의 상·하한은 없앴습니다. 아주 큰 범위도 오른쪽 아래 상자에 적습니다. 손을 뗄 때마다 범위 두 끝을 깔끔하게 다듬습니다.</li>
       <li><strong>입력.</strong> <code>x2</code>는 x<sup>2</sup>, <code>)2</code>는 )<sup>2</sup>, <code>log3(x)</code>는 log<sub>3</sub>(x)로 보입니다. <code>j</code>·<code>k</code>·<code>v</code>도 묵시적 곱셈과 윗첨자에 들어가며, π·e와 그 글자들이 윗첨자로 바뀝니다.</li>
       <li><strong>함수 라이브러리.</strong> 내장 곡선 402종을 세 열에 검색칸과 함께 보여 주고, 저장한 함수가 그 뒤에 이어집니다.</li>
     </ul>
@@ -1290,7 +1269,7 @@
       <li><strong>Label</strong>을 눌러 그래프에 어떤 점과 이름을 적을지 고르고 <strong>Apply</strong>를 누릅니다.</li>
       <li><strong>Fn N</strong>(색 배지)을 누르면 그 함수를 분석합니다. 극댓값·극솟값, x절편, y절편을 보여 줍니다.</li>
       <li><strong>Save → JPG</strong>로 그림을 저장하거나, 묶음의 <strong>G</strong>로 내장 곡선 402종 가운데 하나를 불러옵니다.</li>
-      <li>옮기거나 확대한 곡선을 되돌리려면 <strong>P</strong>(모든 묶음은 <strong>Plot</strong>)를 길게 누르거나 그래프 왼쪽 아래 1/4 구역을 두 번 누릅니다.</li>
+      <li>옮기거나 확대한 곡선을 되돌리려면 <strong>P</strong>(모든 묶음은 <strong>Plot</strong>)를 길게 누르거나 그래프 왼쪽 아래 모서리 구역을 두 번 누릅니다.</li>
     </ol>
   </div>
   </section>
@@ -1344,25 +1323,25 @@
       <li>기본값: <code>p Graph</code>와 <code>Plot Graph</code> 모두 두 줄이 <strong>graph</strong>입니다. <code>Integral Graph</code>는 <strong>Axis</strong>로 고정되어 graph가 비활성(회색)입니다.</li>
       <li>이 값은 <code>p Graph</code>와 <code>Plot Graph</code>가 따로 저장하며, <strong>B → Apply</strong>인 함수는 그 함수만의 값을 따로 가집니다(12장).</li>
       <li>제스처가 무엇을 하는지는 손가락이 시작한 자리가 정합니다. 터치 대상이 <em>graph</em>인 곡선 위에서 시작하면 그 곡선을 변환하고, <em>Axis</em>인 곡선 위이거나 빈 곳에서 시작하면 창을 옮깁니다(모드의 터치 대상이 <em>graph</em>인데 빈 곳을 누르면 아무 일도 없습니다).</li>
-      <li><code>Plot Graph</code>에서는 graph 팝업의 <code>Target</code>이 반응할 곡선을 정합니다. <code>Plot specific</code>(기본)은 손가락에서 가장 가까운 곡선 하나(38 dp 이내), <code>Plot all</code>은 보이는 모든 곡선, <code>Plot none</code>은 어느 곡선도 반응하지 않습니다. <code>P</code> 모드에서는 <code>P</code> 스위치(기본 켜짐)를 켜면 같은 graph 옵션이 P에서도 적용됩니다.</li>
+      <li><code>Plot Graph</code>에서는 graph 팝업의 <code>Target</code>이 반응할 곡선을 정합니다. <code>Plot specific</code>(기본)은 손가락에서 가장 가까운 곡선 하나, <code>Plot all</code>은 보이는 모든 곡선, <code>Plot none</code>은 어느 곡선도 반응하지 않습니다. <code>P</code> 모드에서는 <code>P</code> 스위치(기본 켜짐)를 켜면 같은 graph 옵션이 P에서도 적용됩니다.</li>
     </ul>
   </div>
 
   <h3 id="ko-touch-axis">4.2 축 이동·확대 (Axis)</h3>
   <div class="card">
     <ul>
-      <li><strong>한 손가락 — 이동.</strong> 손가락이 5&nbsp;px 넘게 움직이면 지도처럼 곡선이 손가락을 따라옵니다. 이동 거리에는 제한이 없어, 누르고 있는 동안 화면은 아래 칸에 적힌 범위 밖으로 나갈 수 있습니다.</li>
-      <li><strong>두 손가락 — 확대.</strong> 두 손가락 사이의 가운데 점이 같은 수학 좌표에 머물도록 범위가 바뀝니다. 한 번의 벌리기로 0.05배에서 20배까지이며, 화면 폭과 높이에는 상·하한이 없습니다.</li>
-      <li><strong>움직이는 동안</strong> 화면은 약 0.12초에 한 번꼴로 다시 그려져 손이 끊기지 않습니다. 아래 여섯 칸은 손을 뗄 때까지 건드리지 않습니다.</li>
-      <li><strong>라벨이 커집니다.</strong> 지금 화면이 Label을 정할 때의 범위보다 좁으면 점 라벨(x절편·Max·Min·교점)의 글자가 확대 배율 0.1배마다 한 단계씩 커지며, 35를 넘지 않습니다. 함수 이름 라벨과 구석의 범위 상자는 커지지 않습니다.</li>
+      <li><strong>한 손가락 — 이동.</strong> 손가락이 조금 움직이면 지도처럼 곡선이 손가락을 따라옵니다. 이동 거리에는 제한이 없어, 누르고 있는 동안 화면은 아래 칸에 적힌 범위 밖으로 나갈 수 있습니다.</li>
+      <li><strong>두 손가락 — 확대.</strong> 두 손가락 사이의 가운데 점이 같은 수학 좌표에 머물도록 범위가 바뀝니다. 화면 폭과 높이에는 상·하한이 없습니다.</li>
+      <li><strong>움직이는 동안</strong> 화면은 손가락을 따라 끊기지 않게 계속 다시 그려집니다. 아래 여섯 칸은 손을 뗄 때까지 건드리지 않습니다.</li>
+      <li><strong>라벨이 커집니다.</strong> 지금 화면이 Label을 정할 때의 범위보다 좁으면 점 라벨(x절편·Max·Min·교점)의 글자가 확대할수록 한 단계씩 커지며, 가장 큰 글자 크기를 넘지 않습니다. 함수 이름 라벨과 구석의 범위 상자는 커지지 않습니다.</li>
     </ul>
   </div>
 
   <h3 id="ko-touch-release">4.3 손을 떼면</h3>
   <div class="card">
     <ul>
-      <li>범위 두 끝을 폭에서 정한 단위에 맞춰 <em>바깥쪽으로</em> 반올림합니다. 폭이 <code>w</code>이면 단위 <code>z = 10^(floor(log<sub>10</sub> w) − 1)</code>를 잡고, 각 끝을 <code>z</code>의 다음 배수로 옮깁니다. 예를 들어 폭 0.043인 화면의 왼쪽 끝 <code>12500.54356</code>은 <code>12500.542</code>로 적힙니다.</li>
-      <li>폭이 15를 넘을 때 정수인 끝은 소수점 없이(<code>-13</code>, <code>13</code>), 10 이상인 격자 값도 소수점 없이(<code>10</code>, <code>20</code>) 적습니다.</li>
+      <li>범위 두 끝을 폭에 맞는 깔끔한 숫자로 <em>바깥쪽으로</em> 다듬어, 칸에 늘 보기 좋은 숫자가 적히게 합니다(예: <code>12500.542</code>).</li>
+      <li>화면이 넓을 때 정수인 끝과 격자 값은 소수점 없이(<code>-13</code>, <code>13</code>, <code>10</code>, <code>20</code>) 적습니다.</li>
       <li><code>Grid Auto</code>가 켜져 있으면 격자 간격을 새 폭에 맞춰 다시 고릅니다.</li>
       <li>아래 범위 네 칸과 격자 두 칸을 정확한 숫자(윗첨자 없이)로 다시 적고, 그래프를 한 번 더 그립니다.</li>
     </ul>
@@ -1371,18 +1350,18 @@
   <h3 id="ko-touch-grid">4.4 격자</h3>
   <div class="card">
     <ul>
-      <li><strong>Grid Auto(기본 켜짐).</strong> <code>1, 2, 5 × 10<sup>n</sup></code> 가운데 폭이 30칸 이하가 되는 가장 작은 간격을 고릅니다. 예: 6 &lt; 폭 ≤ 15 → 0.5; 15 &lt; 폭 ≤ 30 → 1; 30 &lt; 폭 ≤ 60 → 2; 60 &lt; 폭 ≤ 150 → 5. 간격은 10<sup>−9</sup>보다 작아지지 않습니다.</li>
+      <li><strong>Grid Auto(기본 켜짐).</strong> 화면 폭에 맞춰 <code>1, 2, 5 × 10<sup>n</sup></code> 가운데 격자가 너무 촘촘하지도 성기지도 않은 간격을 고릅니다.</li>
       <li>모든 격자선은 0을 기준으로 한 간격의 정수배 자리에만 놓이므로, 이동하거나 확대해도 격자가 밀리지 않습니다.</li>
       <li><strong>Grid Auto 끔</strong>: 직접 넣은(또는 지금 쓰고 있는) 간격을 확대할 때도 그대로 지킵니다.</li>
-      <li><code>Range Auto</code>가 켜진 상태에서 격자 값을 넣으면 그 축의 범위가 <code>−10 × 격자 … +10 × 격자</code>로 맞춰집니다. <code>Grid Auto</code>가 켜진 상태에서 범위를 넣으면 격자를 30칸 규칙으로 다시 고릅니다.</li>
+      <li><code>Range Auto</code>가 켜진 상태에서 격자 값을 넣으면 그 축의 범위가 <code>−10 × 격자 … +10 × 격자</code>로 맞춰집니다. <code>Grid Auto</code>가 켜진 상태에서 범위를 넣으면 격자를 화면 폭에 맞춰 다시 고릅니다.</li>
     </ul>
   </div>
 
   <h3 id="ko-touch-extremes">4.5 아주 높은 배율과 아주 큰 범위</h3>
   <div class="card">
     <ul>
-      <li><strong>높은 배율.</strong> 축의 화면 폭이 <code>0.02</code> 이하가 되면 그 축 바깥 눈금 숫자를 숨기고(격자와 축선은 그대로), 그래프 오른쪽 아래 반투명 상자에 범위와 격자를 적습니다. 예: <code>−4×10<sup>−3</sup> ≤ x ≤ 5×10<sup>−3</sup></code>, <code>Grid: 2×10<sup>−4</sup></code>.</li>
-      <li><strong>큰 범위.</strong> 폭이 1을 넘고 한 끝이 ±1001을 벗어나면 그 축의 눈금 숫자를 숨기고 같은 상자에 두 축을 과학 표기로 적습니다. 예: <code>1.2×10<sup>3</sup> ≤ x ≤ 5.0×10<sup>3</sup></code>, 간격이 다르면 <code>Grid: x 2×10<sup>2</sup>, y 1×10<sup>0</sup></code>.</li>
+      <li><strong>높은 배율.</strong> 한 축의 화면 폭이 아주 좁아지면 그 축 바깥 눈금 숫자를 숨기고(격자와 축선은 그대로), 그래프 오른쪽 아래 반투명 상자에 범위와 격자를 적습니다. 예: <code>−4×10<sup>−3</sup> ≤ x ≤ 5×10<sup>−3</sup></code>, <code>Grid: 2×10<sup>−4</sup></code>.</li>
+      <li><strong>큰 범위.</strong> 화면이 아주 커지면 그 축의 눈금 숫자를 숨기고 같은 상자에 두 축을 과학 표기로 적습니다. 예: <code>1.2×10<sup>3</sup> ≤ x ≤ 5.0×10<sup>3</sup></code>, 간격이 다르면 <code>Grid: x 2×10<sup>2</sup>, y 1×10<sup>0</sup></code>.</li>
       <li>아래 칸에는 언제나 정확한 숫자가 남습니다.</li>
     </ul>
   </div>
@@ -1390,7 +1369,7 @@
   <h3 id="ko-touch-graph">4.6 곡선 이동·확대 (graph)</h3>
   <div class="card">
     <ul>
-      <li><code>Touch → graph</code>이면 곡선 위를 한 손가락으로 끌 때 곡선이 손가락 방향으로 움직이고, 두 손가락으로 벌리면 확대 기준점을 중심으로 배율이 바뀝니다. 화면 범위는 바뀌지 않습니다. 움직이는 동안 약 0.12초마다 다시 그립니다.</li>
+      <li><code>Touch → graph</code>이면 곡선 위를 한 손가락으로 끌 때 곡선이 손가락 방향으로 움직이고, 두 손가락으로 벌리면 확대 기준점을 중심으로 배율이 바뀝니다. 화면 범위는 바뀌지 않습니다. 움직이는 동안 화면은 계속 다시 그려집니다.</li>
       <li>손을 떼면 식 칸이 바뀐 식으로 다시 적히고, 함수 분석과 라벨도 그 식을 씁니다. 원래 식은 앱 안에 보존되며, 식 칸을 직접 고치면 그 기록은 버려집니다.</li>
       <li><strong>Move 설정</strong>(<code>Set › → Move</code>):
         <ul>
@@ -1421,9 +1400,9 @@
   <h3 id="ko-touch-restore">4.7 원함수 복원</h3>
   <div class="card">
     <ul>
-      <li><strong>P 길게 누르기</strong>(0.55초): 이 묶음만 원함수로 되돌린 뒤 P로 그립니다.</li>
-      <li><strong>Plot 길게 누르기</strong>(0.55초): 모든 묶음을 각자의 원함수로 되돌리고 전체를 그립니다.</li>
-      <li><strong>구석 두 번 누르기.</strong> 그래프 왼쪽 아래 1/4 × 1/4 구역 안에서 빠르게 두 번 누릅니다. 한 번 누를 때마다 0.30초 이내에 14&nbsp;dp 넘게 움직이지 않아야 하고, 두 번째 누르기는 첫 번째 누르기 시작에서 0.20~0.50초 뒤에 40&nbsp;dp 이내에서 시작해야 합니다. Plot 모드에서는 변환된 모든 함수를 되돌리고 다시 그리고, P 모드에서는 보고 있는 함수 하나만 되돌립니다. Integral 모드에서는 무시하며, 변환된 함수가 없으면 아무 일도 없습니다.</li>
+      <li><strong>P 길게 누르기</strong>: 이 묶음만 원함수로 되돌린 뒤 P로 그립니다.</li>
+      <li><strong>Plot 길게 누르기</strong>: 모든 묶음을 각자의 원함수로 되돌리고 전체를 그립니다.</li>
+      <li><strong>구석 두 번 누르기.</strong> 그래프 왼쪽 아래 모서리 구역 안에서 빠르게 두 번 누릅니다. Plot 모드에서는 변환된 모든 함수를 되돌리고 다시 그리고, P 모드에서는 보고 있는 함수 하나만 되돌립니다. Integral 모드에서는 무시하며, 변환된 함수가 없으면 아무 일도 없습니다.</li>
     </ul>
   </div>
   </section>
@@ -1434,7 +1413,7 @@
   <div class="grid2">
     <article class="btn" id="ko-b-11">
       <div class="btn-head"><span class="k k-teal">1:1</span><h4>1:1 — 가로세로 같은 눈금</h4></div>
-      <p>지금의 Y 범위와 X의 중심은 그대로 두고, 실제로 그려지는 축 영역의 가로세로 비율에 맞춰 X 범위를 늘리거나 줄여 x의 한 단위와 y의 한 단위가 같은 길이가 되게 합니다. 새 X 두 끝은 폭이 0.05% 넘게 달라지지 않을 때만 유효숫자 5자리로 다듬습니다. X 격자 간격도 새 폭에 맞춰 다시 고릅니다. 확대 중에도 누를 수 있고 화면과 여섯 칸이 바로 바뀌며, 단추가 잠깐 붉게 변합니다.</p>
+      <p>지금의 Y 범위와 X의 중심은 그대로 두고, 실제로 그려지는 축 영역의 가로세로 비율에 맞춰 X 범위를 늘리거나 줄여 x의 한 단위와 y의 한 단위가 같은 길이가 되게 합니다. X 격자 간격도 새 폭에 맞춰 다시 고릅니다. 확대 중에도 누를 수 있고 화면과 여섯 칸이 바로 바뀌며, 단추가 잠깐 붉게 변합니다.</p>
     </article>
     <article class="btn" id="ko-b-10">
       <div class="btn-head"><span class="k k-blue">10</span><h4>10 — −10 … 10으로</h4></div>
@@ -1479,7 +1458,7 @@
     <article class="btn" id="ko-b-plot">
       <div class="btn-head"><span class="k k-gray">Plot</span><h4>Plot — 모든 함수 그리기</h4></div>
       <p>식이 있는 모든 묶음을 제 색으로 그립니다. 이때 <em>Plot Graph</em> 라벨 설정을 씁니다. 교점 선택에서 고른 함수만 그리던 상태를 풀고, P·Area 모드에서 돌아오며, 돌고 있던 회전을 멈추고, 확대해 둔 화면을 칸에 적힌 범위로 되돌립니다.</p>
-      <p><strong>길게 누르기(0.55초):</strong> 모든 묶음을 각자의 원함수로 되돌린 다음(곡선 이동·확대 취소) 전체를 그립니다.</p>
+      <p><strong>길게 누르기:</strong> 모든 묶음을 각자의 원함수로 되돌린 다음(곡선 이동·확대 취소) 전체를 그립니다.</p>
     </article>
     <article class="btn" id="ko-b-save">
       <div class="btn-head"><span class="k k-gray">Save</span><h4>Save — 그림과 텍스트 파일</h4></div>
@@ -1508,9 +1487,9 @@
     <table>
       <thead><tr><th>항목</th><th>하는 일</th></tr></thead>
       <tbody>
-        <tr><td><code>graph1.jpg</code> → <strong>JPG</strong></td><td>그래프를 그래프 영역의 픽셀 크기로 JPEG(품질 95)로 저장하며, 그림 위에 <em>Gomdori Math Function Graph</em> 제목이 들어갑니다. 안드로이드에서는 시스템의 <em>다른 이름으로 저장</em> 창이 열려 폴더와 이름을 고릅니다. 그 창을 열 수 없으면 <code>Pictures/GomdoriGraph</code>, 그다음으로 앱 안의 <code>saved_graphs</code>에 저장합니다. 컴퓨터에서는 <code>saved_graphs</code>에 씁니다.</td></tr>
-        <tr><td><code>graph1.txt</code> → <strong>Save Txt</strong></td><td>지금 상태를 UTF-8 텍스트로 저장합니다. 머리말과 <code>version</code>, <code>window.*</code> 줄, <code>[graph_p]</code>·<code>[graph_plot]</code>·<code>[graph_integral]</code>, <code>[axis_p]</code>·<code>[axis_plot]</code>·<code>[axis_integral]</code>, <code>[kvj]</code>, <code>[value_set]</code>, <code>[functions]</code>(묶음마다 <code>function</code>·<code>display</code>·<code>transform</code>·범위·<code>color</code>·<code>b_label</code>·<code>kvj</code>·<code>value_set</code>·<code>graph_options</code>·<code>axis_settings</code>)와 <code>[label]</code>이 들어갑니다. 안드로이드에서는 시스템 저장 창이 열리고, 그 밖에는 앱의 <code>saved_states</code> 폴더에 씁니다.</td></tr>
-        <tr><td><strong>Load Txt</strong></td><td>안드로이드 파일 선택 창을 열어 저장해 둔 <code>.txt</code>를 읽고 묶음 수, 식, 범위, 색, 라벨 설정, 화면 범위, 격자, graph 옵션, Axis 설정, K·V·J, Value Set을 되살립니다. (컴퓨터에서는 <code>saved_states</code> 폴더에서 가장 최근 <code>.txt</code>를 읽습니다.)</td></tr>
+        <tr><td><code>graph1.jpg</code> → <strong>JPG</strong></td><td>그래프를 그래프 영역의 픽셀 크기로 JPEG로 저장하며, 그림 위에 <em>Gomdori Math Function Graph</em> 제목이 들어갑니다. 안드로이드에서는 시스템의 <em>다른 이름으로 저장</em> 창이 열려 폴더와 이름을 고릅니다. 그 창을 열 수 없으면 앱 저장 공간에 저장합니다.</td></tr>
+        <tr><td><code>graph1.txt</code> → <strong>Save Txt</strong></td><td>지금 상태를 텍스트 파일로 저장합니다. 화면 범위와 격자, 모드별 라벨 설정, K·V·J, Value Set, 모든 함수 묶음이 들어갑니다. 안드로이드에서는 시스템 저장 창이 열리고, 그 밖에는 앱 저장 공간에 씁니다. 다시 불러올 때는 <strong>Load Txt</strong>나 관리자의 <code>Open</code>을 씁니다.</td></tr>
+        <tr><td><strong>Load Txt</strong></td><td>파일 선택 창을 열어 앱이 저장한 <code>.txt</code>를 읽고 묶음 수, 식, 범위, 색, 라벨 설정, 화면 범위, 격자, graph 옵션, Axis 설정, K·V·J, Value Set을 되살립니다. 앱에서 내보낸 파일을 쓰십시오.</td></tr>
         <tr><td><strong>Cancel</strong></td><td>팝업을 닫습니다.</td></tr>
       </tbody>
     </table>
@@ -1554,7 +1533,7 @@
           <tr><td><strong>Text Size</strong></td><td><strong>15~35</strong> 슬라이더, 기본값 <strong>25</strong>, 옆에 숫자가 표시됩니다. 확대하면 점 라벨의 글자가 저절로 커지며 35를 넘지 않습니다.</td></tr>
           <tr><td><strong>Value Set ›</strong></td><td>이 모드의 <em>Value Settings</em>를 엽니다(13장). Value Set이 켜져 있으면 <code>Value Set ON ›</code>로 파랗게 표시되고, Integral Graph에서는 회색으로 비활성입니다.</td></tr>
           <tr><td><strong>Touch</strong></td><td><code>Move</code>(한 손가락 끌기)와 <code>Zoom</code>(두 손가락 벌리기) 두 줄. 줄마다 <code>[ graph | Axis ]</code>와 <code>Set ›</code>(<em>graph</em> 팝업, 11장)가 있습니다. Integral Graph에서는 Axis로 고정됩니다.</td></tr>
-          <tr><td><strong>Range · Grid</strong></td><td><code>Range Auto</code>(기본 <strong>끔</strong>): 한 축의 격자 값을 넣으면 그 축의 범위가 ±10 × 격자로 맞춰집니다. <code>Grid Auto</code>(기본 <strong>켜짐</strong>): 화면을 잡거나 제스처할 때 격자 간격을 30칸 규칙에 맞춰 다시 고릅니다. 끄면 직접 넣은 간격을 지킵니다.</td></tr>
+          <tr><td><strong>Range · Grid</strong></td><td><code>Range Auto</code>(기본 <strong>끔</strong>): 한 축의 격자 값을 넣으면 그 축의 범위가 ±10 × 격자로 맞춰집니다. <code>Grid Auto</code>(기본 <strong>켜짐</strong>): 화면을 잡거나 제스처할 때 격자 간격을 화면 폭에 맞춰 다시 고릅니다. 끄면 직접 넣은 간격을 지킵니다.</td></tr>
           <tr><td><strong>Range Limits</strong></td><td><code>X Min</code>·<code>X Max</code>·<code>Y Min</code>·<code>Y Max</code>(p·Plot 기본 <strong>모두 켜짐</strong>). 켜면 그 경계(함수 묶음의 범위) 안에서만 곡선을 그리고 분석합니다. 끄면 그 경계는 그래프 창의 끝을 씁니다. Integral Graph에서는 쓰지 않습니다.</td></tr>
           <tr><td><strong>Display Labels</strong></td><td>2 × 3 배치: <code>X Intercept</code>, <code>Y Intercept</code>, <code>Maximum Point</code>, <code>Minimum Point</code>, <code>Intersection</code>, <code>Function Labels</code>.</td></tr>
           <tr><td><strong>Intersection</strong></td><td>체크로 교점 표시를 켜고 끕니다. 옆의 작은 글씨 — 고르기 전에는 <code>Fn1~Fn3 ›</code>, 고른 뒤에는 고른 이름 — 를 누르면 함수 선택 팝업이 열립니다. Plot Graph 전용이며 다른 탭에서는 <em>Plot only</em> 표시와 함께 비활성입니다.</td></tr>
@@ -1600,7 +1579,7 @@
       <p>이 팝업만 닫고 이전 선택 그대로 라벨 설정으로 돌아갑니다.</p>
     </article>
   </div>
-  <div class="note">고른 적이 없는 처음에는 맨 위 세 묶음 <code>Fn1</code>~<code>Fn3</code> 가운데 양함수와 원·타원이면서 식이 60자 미만인 함수가 미리 체크되어 있습니다 — 그래프가 기본으로 교점을 계산하는 대상과 같은 규칙입니다. 그래프에는 한 번에 최대 21개의 교점이 적힙니다.</div>
+  <div class="note">고른 적이 없는 처음에는 맨 위 세 묶음 <code>Fn1</code>~<code>Fn3</code> 가운데 양함수와 원·타원이 미리 체크되어 있습니다 — 그래프가 기본으로 교점을 계산하는 대상과 같은 규칙입니다. 그래프에는 한 번에 최대 21개의 교점이 적힙니다.</div>
   </section>
 
   <!-- 9 -->
@@ -1618,7 +1597,7 @@
     <article class="btn" id="ko-b-p">
       <div class="btn-head"><span class="k k-blue">P</span><h4>P — 이 함수만 그리기</h4></div>
       <p>이 묶음 하나만 <em>p Graph</em> 라벨 설정으로 그리고 확대 상태를 풉니다. 다른 함수를 지우지 않고 한 곡선만 보고 싶을 때 쓰며, <strong>Plot</strong>을 누르면 나머지가 돌아옵니다.</p>
-      <p><strong>길게 누르기(0.55초):</strong> 이 묶음의 원함수로 되돌리고(곡선 이동·확대 취소) P로 그립니다.</p>
+      <p><strong>길게 누르기:</strong> 이 묶음의 원함수로 되돌리고(곡선 이동·확대 취소) P로 그립니다.</p>
     </article>
     <article class="btn" id="ko-b-d">
       <div class="btn-head"><span class="k k-red">D</span><h4>D — 이 묶음 지우기</h4></div>
@@ -1633,7 +1612,7 @@
   <div class="grid2">
     <article class="btn" id="ko-b-range">
       <div class="btn-head"><span class="k k-olive">네 칸</span><h4>X min · X max · Y min · Y max</h4></div>
-      <p>이 함수만의 범위이며 곡선 색으로 칠해져 있습니다. Range Limits가 켜진 경계의 기준값이고, 회전할 때 X min과 X max 사이를 표본으로 쓰며, 함수를 저장하거나 불러올 때 15항목 기록에 함께 따라다니고, 함수 분석 팝업이 켜진 경계에 이 값을 씁니다. 화면에 보이는 범위는 위쪽 범위 줄이 정합니다.</p>
+      <p>이 함수만의 범위이며 곡선 색으로 칠해져 있습니다. Range Limits가 켜진 경계의 기준값이고, 회전할 때 X min과 X max 사이를 표본으로 쓰며, 함수를 저장하거나 불러올 때 설정과 함께 저장되고, 함수 분석 팝업이 켜진 경계에 이 값을 씁니다. 화면에 보이는 범위는 위쪽 범위 줄이 정합니다.</p>
     </article>
     <article class="btn" id="ko-b-l">
       <div class="btn-head"><span class="k k-red">L</span><h4>L — 선과 외곽선</h4></div>
@@ -1677,7 +1656,7 @@
         <tr><td><strong>Center x</strong>, <strong>Center y</strong></td><td>곡선이 배율을 바꿀 때 제자리에 머무는 점, 기본 <code>0</code>, <code>0</code>; π·e 수식을 받습니다. 안내: <em>center stays fixed</em>.</td></tr>
         <tr><td><strong>Zoom 예</strong></td><td><em>e.g. y = x<sup>2</sup> → y / 4 = (x / 4)<sup>2</sup></em> — 4배 확대의 결과입니다.</td></tr>
         <tr><td><strong>Target</strong> — <code>P</code></td><td>Label 팝업에서만 보입니다. 기본 <strong>켜짐</strong>. 이 모드의 graph 옵션을 <strong>P</strong>로 그릴 때도 적용합니다.</td></tr>
-        <tr><td><strong>Plot none</strong> / <strong>Plot specific</strong> / <strong>Plot all</strong></td><td><code>Plot</code> 모드에서: 반응하지 않음 / 손가락에서 가장 가까운 곡선 하나만(38 dp 이내, 기본) / 보이는 모든 곡선. 안내: <em>P = also in P mode · Plot specific = nearest curve only</em>.</td></tr>
+        <tr><td><strong>Plot none</strong> / <strong>Plot specific</strong> / <strong>Plot all</strong></td><td><code>Plot</code> 모드에서: 반응하지 않음 / 손가락에서 가장 가까운 곡선 하나만(기본) / 보이는 모든 곡선. 안내: <em>P = also in P mode · Plot specific = nearest curve only</em>.</td></tr>
         <tr><td><strong>Apply</strong> / <strong>Axis</strong> / <strong>Cancel</strong></td><td>Label에서 열었을 때: Apply는 graph 옵션과 작업 중인 Label 설정을 적용하고 그 줄의 터치 대상을 <code>graph</code>로 정해 메인 화면으로 돌아갑니다. Axis는 같은 일을 하고 대상을 <code>Axis</code>로 정합니다. Cancel은 graph 변경만 버리고 Label로 돌아갑니다. B에서 열었을 때는 <strong>Apply</strong> / <strong>Cancel</strong>입니다.</td></tr>
       </tbody>
     </table>
@@ -1725,7 +1704,7 @@
       <li>이름 붙은 변수 세 개 <code>K</code>, <code>V</code>, <code>J</code>입니다(대소문자 구분 없음: k/K, v/V, j/J). 줄마다 식 칸(안내 <em>expr or f(x)</em>), <code>π</code>·<code>e</code> 넣기 단추, <strong>Set</strong>·<strong>None</strong> 단추가 있습니다. 기본은 <strong>None</strong>(꺼짐)이며 안내는 <em>case-insensitive · None default · f(x) OK</em>입니다.</li>
       <li>식에 <code>k</code>·<code>v</code>·<code>j</code>가 나오면 계산할 때만 변수의 식으로 바꾸어 넣습니다. 식 칸, 라벨, 분석 제목에는 적은 글자 그대로 남습니다. 정의는 수나 x의 식(예: <code>sin(x)</code>, <code>π/2</code>)이며 다른 K·V·J를 가리킬 수도 있습니다.</li>
       <li>None이거나 비어 있거나 순환하거나 문법이 틀린 변수는 글자 그대로 남으므로, 식이 그려지지 않을 수 있습니다.</li>
-      <li><strong>Save</strong>는 세 정의를 이름 붙인 프리셋으로 저장하고 <strong>Load</strong>가 불러옵니다. 상태 칩에 <em>Saved</em>·<em>Failed</em>·<em>Loaded</em>가 보입니다. 프리셋은 기기의 앱 <code>saved_states</code> 폴더 안 <code>kvj_presets.json</code>에 남습니다.</li>
+      <li><strong>Save</strong>는 세 정의를 이름 붙인 프리셋으로 저장하고 <strong>Load</strong>가 불러옵니다. 상태 칩에 <em>Saved</em>·<em>Failed</em>·<em>Loaded</em>가 보입니다. 프리셋은 기기의 앱 저장 공간에 남습니다.</li>
       <li>켜진 K·V·J는 graph 팝업의 <code>Step</code>·<code>Center</code> 식에서도 쓸 수 있습니다(x를 쓰는 정의는 그곳에 쓸 수 없음).</li>
       <li>적용 순서: <strong>B → Apply</strong>인 묶음은 그 함수의 K·V·J가 먼저이고, 그 밖에는 지금 모드(<code>P</code> 또는 <code>Plot</code>)의 메인 K·V·J를 씁니다.</li>
     </ul>
@@ -1746,8 +1725,8 @@
       <li><code>+ Add</code>는 행을 하나 더 붙이고(제한 없음, 목록은 스크롤) <code>Delete</code>는 지금 고른 행을 지웁니다(행이 하나뿐이면 기본값으로 돌아감). 안내는 <em>Shared by P &amp; Plot · default 1 row · + Add → row 2, 3, 4 … (no limit)</em>입니다.</li>
       <li>행 카드마다 두 줄이 있습니다. <code>#1</code>(체크와 행 번호; 누르면 행을 켜고 끄며 지금 행으로 고름 — ✓와 파랑은 켜짐), <code>Center</code>, <code>π</code>·<code>e</code> 단추가 달린 <code>Step</code>, 그리고 <code>Target y</code>, <code>X: Auto</code>·<code>Y: Auto</code> 표기 단추입니다.</li>
       <li><strong>기본 행:</strong> Center <code>0</code>, Step <code>1</code>, Target y <code>0, 1, -1</code>, X·Y 표기 <code>Auto</code>.</li>
-      <li><strong>행의 동작.</strong> 그리기 범위 안의 <code>x = Center + k · Step</code> 격자(정수 k 전체, 행마다 최대 2000점)에서 <code>f(x)</code>를 계산해, y가 <code>Target y</code> 값 가운데 하나에 가장 가까운 점을 고릅니다. 고른 목표가 0이면 <em>x절편</em>, x = 0이면 <em>y절편</em>, 0이 아닌 목표 가운데 가장 큰 값이면 <em>Max</em>, 가장 작은 값(0 아닌 목표가 둘 이상일 때)이면 <em>Min</em>입니다.</li>
-      <li>점은 그 갈래(X-int·Y-int·Max·Min)가 켜져 있을 때만 쓰입니다. 같은 x는 한 번만 쓰며(번호가 작은 행이 이김), 함수 하나에서 Value Set이 보여 주는 점은 x절편 40개, y절편 5개, 극댓값 21개, 극솟값 21개까지입니다.</li>
+      <li><strong>행의 동작.</strong> 그리기 범위 안의 <code>x = Center + k · Step</code> 격자(정수 k 전체)에서 <code>f(x)</code>를 계산해, y가 <code>Target y</code> 값 가운데 하나에 가장 가까운 점을 고릅니다. 고른 목표가 0이면 <em>x절편</em>, x = 0이면 <em>y절편</em>, 0이 아닌 목표 가운데 가장 큰 값이면 <em>Max</em>, 가장 작은 값(0 아닌 목표가 둘 이상일 때)이면 <em>Min</em>입니다.</li>
+      <li>점은 그 갈래(X-int·Y-int·Max·Min)가 켜져 있을 때만 쓰입니다. 같은 x는 한 번만 쓰며(번호가 작은 행이 이김), 갈래마다 Value Set이 보여 주는 점의 수에는 상한이 있습니다.</li>
       <li><strong>Target y</strong>는 쉼표로 구분한 목록이며 π·e 수식을 넣을 수 있습니다(예: <code>0, 1, -1</code>).</li>
       <li><strong>X fmt / Y fmt</strong>를 누르면 <em>X format</em>·<em>Y format</em> 작은 팝업이 열려 두 열로 여덟 가지 <code>None · Auto · Dec · p/q · π · q+π · e · q+e</code>를 고릅니다(<em>Close</em>로 닫음). <code>None</code>은 계산된 숫자를 그대로, 나머지는 그 축의 좌표를 해당 모양으로 적습니다.</li>
       <li><strong>Apply</strong>는 값 설정을 저장하고 그래프로 돌아갑니다(Label에서 열었으면 Label 설정도 함께 저장). <strong>Cancel</strong>은 버립니다.</li>
@@ -1795,7 +1774,7 @@
       </tbody>
     </table>
   </div>
-  <div class="note"><code>y=f(x)</code> 곡선은 그 함수의 X min과 X max 사이를 표본으로 삼아 돌리고, 사본마다 다음 색을 줍니다. 사본은 0.05초에 한 장씩 나타납니다. 음함수는 돌리지 않고 각도마다 한 번씩 다시 그립니다. Clear를 누르거나 애니메이션이 끝나면 멈추며, 도는 중에 <strong>Rotate</strong>를 누르면 <em>Animation in progress</em>라고 알립니다.</div>
+  <div class="note"><code>y=f(x)</code> 곡선은 그 함수의 X min과 X max 사이를 범위로 삼아 돌리고, 사본마다 다음 색을 줍니다. 사본은 한 장씩 차례로 나타납니다. 음함수는 돌리지 않고 각도마다 한 번씩 다시 그립니다. Clear를 누르거나 애니메이션이 끝나면 멈추며, 도는 중에 <strong>Rotate</strong>를 누르면 <em>Animation in progress</em>라고 알립니다.</div>
 
   <h3 id="ko-area">Area — 적분 화면</h3>
   <div class="tw">
@@ -1803,7 +1782,7 @@
       <thead><tr><th>항목</th><th>하는 일</th></tr></thead>
       <tbody>
         <tr><td><strong>상수 표기 줄</strong></td><td>맨 위의 일곱 모드 <code>Auto · Dec · p/q · π · q+π · e · q+e</code>. Area 결과가 고른 모드를 따르며, 처음에는 이 함수의 Fn1 모드에서 시작합니다.</td></tr>
-        <tr><td><strong>1. Function 1</strong>과 <strong>A</strong>, <strong>Save</strong>, <strong>Manage</strong></td><td>첫 번째 곡선(안내 <em>Enter function</em>). <em>Above</em>에서는 이 곡선을 칠하는 영역의 위쪽 경계로 봅니다. <strong>A</strong>는 <em>Select Function</em>을 열어 미리 준비된 식을 보여 줍니다. 14자 이하 짧은 식은 세 개씩, 긴 식은 하나씩 놓이고, 이 화면에서 저장한 식도 함께 나옵니다. <strong>Save</strong>는 적은 식을 적분 목록에 저장합니다(<em>Function saved</em>; 중복이거나 틀리면 <em>Function already exists or invalid</em>; 비면 <em>No function to save</em>). <strong>Manage</strong>는 <em>Manage Functions</em>를 열어 저장한 식(앞 40자), 그 아래 붉은 <strong>Del</strong>, <strong>Save</strong> 칸과 <strong>Close</strong>를 보여 줍니다. 지우면 <em>Deleted — Function deleted</em>.</td></tr>
+        <tr><td><strong>1. Function 1</strong>과 <strong>A</strong>, <strong>Save</strong>, <strong>Manage</strong></td><td>첫 번째 곡선(안내 <em>Enter function</em>). <em>Above</em>에서는 이 곡선을 칠하는 영역의 위쪽 경계로 봅니다. <strong>A</strong>는 <em>Select Function</em>을 열어 미리 준비된 식을 보여 줍니다. 짧은 식은 여러 개씩, 긴 식은 하나씩 놓이고, 이 화면에서 저장한 식도 함께 나옵니다. <strong>Save</strong>는 적은 식을 적분 목록에 저장합니다(<em>Function saved</em>; 중복이거나 틀리면 <em>Function already exists or invalid</em>; 비면 <em>No function to save</em>). <strong>Manage</strong>는 <em>Manage Functions</em>를 열어 저장한 식, 그 아래 붉은 <strong>Del</strong>, <strong>Save</strong> 칸과 <strong>Close</strong>를 보여 줍니다. 지우면 <em>Deleted — Function deleted</em>.</td></tr>
         <tr><td><strong>2. Function 2</strong>와 그 <strong>A</strong>, <strong>Save</strong>, <strong>Manage</strong></td><td>두 번째 곡선이며 위와 같습니다. 아래 방향은 이 곡선을 기준으로 정합니다.</td></tr>
         <tr><td><strong>3. Direction (based on Function 2)</strong></td><td><strong>Above</strong>: Function 1이 위에 있는 쪽을 칠합니다. <strong>Below</strong>: 반대쪽.</td></tr>
         <tr><td><strong>4. Range (x range)</strong></td><td><strong>Full</strong>: 지금 보이는 화면 전체. <strong>Custom:</strong> x의 시작과 끝을 두 칸에 직접 넣습니다.</td></tr>
@@ -1831,8 +1810,8 @@
     <p><strong>S</strong>를 누르면 <em>Manager</em>가 바로 열립니다(부제 <em>Saved Functions · 3 cols</em>). 안내 띠에는 <em>1 tap: Select · 2 taps: Load</em>라고 적혀 있습니다. 저장한 함수는 <code>Saved (n)</code>(<em>3 cols · scroll</em>) 아래 세 열의 이름 단추로 놓이며, 하나도 없으면 <em>No saved functions.</em>라고 보입니다.</p>
     <ul>
       <li><strong>한 번 누르면</strong> 이름을 고릅니다(파란 <code>✓ 이름</code>). 고른 이름을 다시 누르면 선택이 풀립니다.</li>
-      <li><strong>빠르게 두 번</strong>(0.5초 안에) 누르면 그 함수가 <strong>S</strong>를 누른 묶음으로 들어와 15항목이 모두 되살아나고 P 모드로 그 곡선만 그린 뒤 관리자가 닫힙니다.</li>
-      <li>저장 함수는 기기의 앱 저장 공간 안 <code>functions.json</code>에 남습니다. 앱 데이터를 지우면 함께 사라지므로, 앱 밖에 남기려면 <code>Export</code>나 <strong>Save Txt</strong>를 쓰십시오.</li>
+      <li><strong>빠르게 두 번</strong> 누르면 그 함수가 <strong>S</strong>를 누른 묶음으로 들어와 설정이 모두 되살아나고 P 모드로 그 곡선만 그린 뒤 관리자가 닫힙니다.</li>
+      <li>저장 함수는 기기의 앱 저장 공간에 남습니다. 앱 데이터를 지우면 함께 사라지므로, 앱 밖에 남기려면 <code>Export</code>나 <strong>Save Txt</strong>를 쓰십시오.</li>
     </ul>
   </div>
 
@@ -1849,10 +1828,10 @@
 
   <h3 id="ko-mgr-add">Add Function</h3>
   <div class="card">
-    <p>제목 <em>Add Function</em>(<em>Add / Save</em>). 맨 위 스위치는 <code>● Sync Fn</code> / <code>○ New</code>. <strong>Sync Fn</strong>은 S를 누른 묶음에서 양식을 채우고(<em>Fn1 expr · 4 ranges · 15 fields filled</em>), <strong>New</strong>는 모든 칸을 비웁니다(<em>All fields cleared · enter manually</em>).</p>
+    <p>제목 <em>Add Function</em>(<em>Add / Save</em>). 맨 위 스위치는 <code>● Sync Fn</code> / <code>○ New</code>. <strong>Sync Fn</strong>은 S를 누른 묶음에서 식·범위 네 개·설정을 채우고, <strong>New</strong>는 모든 칸을 비웁니다(<em>All fields cleared · enter manually</em>).</p>
     <ul>
       <li><strong>Name</strong>(<em>Max 15 chars</em>, 안내 <em>Enter name</em>)과 <strong>Expression</strong>(예: <code>y = x<sup>2</sup> + 2x - 3</code>). 이름을 비우면 식이 15자 이하일 때 식 자체를 이름으로 쓰고, 더 길면 <em>Enter a name.</em>라고 알립니다.</li>
-      <li><strong>X Min · X Max · Y Min · Y Max</strong>: 비우면 기본값 <code>-48;48;-48;48</code>입니다. X Min < X Max, Y Min < Y Max를 지켜야 하고, 아니면 <em>Format error</em>가 어느 값이 틀렸는지 알려 줍니다. 안내: <em>Blank = default (-48;48;-48;48) · Orig = self</em>.</li>
+      <li><strong>X Min · X Max · Y Min · Y Max</strong>: 비우면 기본값 <code>-48;48;-48;48</code>입니다. X Min < X Max, Y Min < Y Max를 지켜야 하고, 아니면 <em>Format error</em>가 어느 값이 틀렸는지 알려 줍니다. 안내: <em>Blank = default (-48;48;-48;48)</em>.</li>
       <li>식이 비면 <em>Enter an expression. — Expression field is empty.</em>. 이름이 이미 있으면 <em>Name already exists — "…" already exists. Replace?</em>로 한 번 묻습니다.</li>
       <li><strong>Save</strong>는 기록을 저장하고, <strong>Cancel</strong>은 저장하지 않고 닫습니다.</li>
     </ul>
@@ -1860,51 +1839,34 @@
 
   <h3 id="ko-mgr-edit">Edit / Delete — Simple과 Full</h3>
   <div class="card">
-    <p>제목 <em>Edit / Delete</em>(<em>Edit / Delete Function</em>). 맨 위 스위치 <code>● Simple</code> / <code>○ Full</code>이 쉬운 양식과 15항목 원문 줄 사이를 고릅니다. 둘은 같은 기록을 편집하며, 전환할 때 먼저 값을 검사합니다(틀리면 2초 경고를 보여 주고 그 자리를 지킵니다).</p>
+    <p>제목 <em>Edit / Delete</em>(<em>Edit / Delete Function</em>). 맨 위 스위치 <code>● Simple</code> / <code>○ Full</code>이 쉬운 양식과 저장된 원문 줄 사이를 고릅니다. 둘은 같은 기록을 편집하며, 전환할 때 먼저 값을 검사합니다(틀리면 경고를 보여 주고 그 자리를 지킵니다).</p>
     <ul>
-      <li><strong>Simple</strong> — <code>Name</code>(최대 15자), <code>Expression</code>, 그리고 빈 칸이 기본값이라는 안내가 붙은 범위 네 칸. 이름이나 범위만 바꾸면 7~15번 항목(원함수·변환·색·굵기·B Label·K·V·J·Value Set·B graph·B Axis)은 그대로 남습니다. 식을 바꾸면 <code>Orig</code>가 새 식이 되고 <code>Trans</code>는 지워집니다.</li>
-      <li><strong>Full</strong> — <code>;</code>로 구분한 한 줄과 1~15 범례: <code>1. Name · 2. Expr · 3. Xmin · 4. Xmax · 5. Ymin · 6. Ymax · 7. Orig · 8. Trans · 9. Color · 10. Width · 11. B Label · 12. K·V·J · 13. Value Set · 14. B graph · 15. B Axis</code>. 안내: <em>Trailing fields optional · defaults auto-filled · errors warn 2s then return</em>.</li>
+      <li><strong>Simple</strong> — <code>Name</code>(최대 15자), <code>Expression</code>, 그리고 빈 칸이 기본값이라는 안내가 붙은 범위 네 칸. 이름이나 범위만 바꾸면 나머지 설정(원함수·이동·확대 기록·색·굵기·B 설정·K·V·J·Value Set)은 그대로 남습니다. 식을 바꾸면 새 식이 원함수가 되고 기록된 이동·확대는 지워집니다.</li>
+      <li><strong>Full</strong> — 저장된 기록을 한 줄 텍스트로 보여 주는 고급 편집용 보기입니다. 무엇을 바꾸는지 알지 못하면 앱이 적은 줄을 그대로 두십시오. 잘못된 값은 안내를 보여 주고 편집기 안에 머뭅니다.</li>
       <li><strong>Apply</strong>는 변경을 저장합니다(이미 있는 이름으로 바꾸려 하면 <em>Name (…) already exists.</em>). <strong>Delete</strong>는 저장 함수를 바로 지웁니다(관리자 목록만 새로 고치며, 그래프의 묶음은 지우지 않습니다). <strong>Cancel</strong>은 닫습니다.</li>
     </ul>
   </div>
 
-  <h3 id="ko-mgr-format">15항목 한 줄</h3>
-  <div class="tw">
-    <table>
-      <thead><tr><th>번호</th><th>항목</th><th>담는 것</th></tr></thead>
-      <tbody>
-        <tr><td>1</td><td>Name</td><td>저장 이름.</td></tr>
-        <tr><td>2</td><td>Expr</td><td>함수식.</td></tr>
-        <tr><td>3–6</td><td>Xmin, Xmax, Ymin, Ymax</td><td>범위. 비면 −48, 48, −48, 48. Xmin < Xmax, Ymin < Ymax.</td></tr>
-        <tr><td>7</td><td>Orig</td><td>곡선 이동·확대 전의 원래 식. 비면 Expr과 같음.</td></tr>
-        <tr><td>8</td><td>Trans</td><td>기록된 이동·확대: <code>px,py,ax,ay,px_sym,py_sym</code>(비었거나 <code>0,0,1,1,,</code>이면 없음).</td></tr>
-        <tr><td>9</td><td>Color</td><td><code>#RRGGBB</code>. 비면 <code>#D0342C</code>.</td></tr>
-        <tr><td>10</td><td>Width</td><td>선 굵기, 1 이상의 정수. 비면 3.</td></tr>
-        <tr><td>11</td><td>B Label</td><td>이 함수만의 B Label 설정(None / Apply, 표기 모드, 글자 크기, 체크…).</td></tr>
-        <tr><td>12</td><td>K·V·J</td><td>이 함수만의 K·V·J 정의.</td></tr>
-        <tr><td>13</td><td>Value Set</td><td>이 함수만의 Value Set 설정.</td></tr>
-        <tr><td>14</td><td>B graph</td><td>B가 Apply일 때 쓰는 이 함수의 graph 옵션.</td></tr>
-        <tr><td>15</td><td>B Axis</td><td>B가 Apply일 때 쓰는 이 함수의 Range·Grid·Range Limits.</td></tr>
-      </tbody>
-    </table>
+  <h3 id="ko-mgr-format">저장 텍스트 형식</h3>
+  <div class="card">
+    <p>저장 함수와 내보낸 <code>.txt</code> 파일, Full 편집기는 앱이 쓰는 텍스트 형식을 씁니다. 한 파일 안의 이름은 서로 달라야 합니다. 함수를 보관하거나 옮길 때는 <strong>Save Txt</strong>나 <strong>Export</strong>처럼 앱이 내보낸 파일을 쓰고, <strong>Load Txt</strong>·<code>Open</code>·<code>Import</code>로 불러오는 것이 가장 안전합니다.</p>
   </div>
-  <div class="note">항목은 <code>;</code>로 나눕니다. <code>name;expr</code>만으로 충분하며 뒤의 항목은 생략할 수 있고 빠진 것은 기본값으로 채워집니다. 항목 안에서 <code>%</code>는 <code>%25</code>, <code>;</code>는 <code>%3B</code>, 줄바꿈은 <code>%0D</code>·<code>%0A</code>로 적습니다. 오류는 줄 번호와 이유를 알려 줍니다(예: <em>Line 3: xMin(9) must be less than xMax(3).</em>). 한 파일 안의 이름은 서로 달라야 합니다(<em>Duplicate name (…).</em>). 읽을 때 UTF-8을 먼저 보고 안 되면 CP949로 읽으며, 저장은 언제나 UTF-8입니다. 빈 줄은 건너뛰고 한 줄에 함수 하나입니다.</div>
 
   <h3 id="ko-mgr-import">Import · .txt — 세 보기 편집기</h3>
   <div class="card">
-    <p><code>File → Open</code>으로 열립니다(<code>Import</code>·<code>Replace</code>에서 형식 오류가 나면 그 파일로 이어서 열림). 제목 <em>Import · .txt</em>(<em>Open text · edit · save</em>), 배지 세 개(파일 이름 <code>TXT · 이름</code>, 인코딩 <code>UTF-8</code> 또는 판별된 인코딩, 줄 수), 안내 <em>; separated · name;expr is enough · default -48;48;-48;48</em>와 <em>Orig = self · UTF-8 first, CP949 fallback · saved as UTF-8</em>가 있습니다.</p>
-    <p>편집기에는 고정된 <code>Name</code> 라벨과 <code>Expr</code>·<code>Range</code>·<code>Full</code> 세 보기 단추가 있습니다. 셋은 같은 기록을 고치며, 보기를 바꿀 때 적은 값을 먼저 검사해 반영하므로 7~15번 항목이 사라지지 않습니다.</p>
+    <p><code>File → Open</code>으로 열립니다(<code>Import</code>·<code>Replace</code>에서 형식 오류가 나면 그 파일로 이어서 열림). 제목 <em>Import · .txt</em>(<em>Open text · edit · save</em>), 배지 세 개(파일 이름, 텍스트 인코딩, 줄 수)가 있습니다. 앱에서 내보낸 파일을 쓰는 것이 좋으며, 한 줄에 함수 하나씩이고 빈 줄은 건너뜁니다.</p>
+    <p>편집기에는 고정된 <code>Name</code> 라벨과 <code>Expr</code>·<code>Range</code>·<code>Full</code> 세 보기 단추가 있습니다. 셋은 같은 기록을 고치며, 보기를 바꿀 때 적은 값을 먼저 검사해 반영하므로 설정이 사라지지 않습니다.</p>
     <ul>
       <li><strong>Expr</strong> — <em>번호 | 이름 | 식</em> 줄 목록(스크롤).</li>
       <li><strong>Range</strong> — <em>번호 | 이름 | Xmin | Xmax | Ymin | Ymax</em> 줄 목록.</li>
-      <li><strong>Full</strong> — 줄 번호 난이 붙은 <code>;</code> 원문 편집칸. 열 때 형식 오류가 있으면 Full로 시작해 고칠 수 있게 합니다.</li>
-      <li>단추: <strong>Save</strong>(편집기 글을 <code>.txt</code> 파일로 씀, UTF-8), <strong>Replace</strong>(읽어서 <em>Replace all? — Replace N saved with M from this file?</em>로 확인한 뒤 저장 목록을 바꿈), <strong>Append</strong>(읽어서 저장 목록에 추가; 이름이 겹치면 <code>이름 (2)</code>·<code>이름 (3)</code> …으로 바꿔 붙임), <strong>Cancel</strong>.</li>
+      <li><strong>Full</strong> — 줄 번호 난이 붙은 저장 원문 편집칸. 열 때 형식 오류가 있으면 Full로 시작해 고칠 수 있게 합니다.</li>
+      <li>단추: <strong>Save</strong>(편집기 글을 <code>.txt</code> 파일로 다시 씀), <strong>Replace</strong>(글을 검사한 뒤 <em>Replace all? — Replace N saved with M from this file?</em>로 확인해 저장 목록을 바꿈), <strong>Append</strong>(글을 검사해 저장 목록에 추가; 이름이 겹치면 <code>이름 (2)</code>·<code>이름 (3)</code> …으로 바꿔 붙임), <strong>Cancel</strong>.</li>
     </ul>
   </div>
 
   <h3 id="ko-mgr-viewall">View All</h3>
   <div class="card">
-    <p>제목 <em>View All</em>(<em>All Saved Functions</em>)에 <code>Saved (n)</code>과 <em>1 line = 1 fn · scroll</em>이 보입니다. 같은 세 보기 편집기(Name 고정, <code>Expr</code>·<code>Range</code>·<code>Full</code>)가 저장한 모든 함수를 보여 줍니다. <strong>Apply</strong>는 모든 줄을 검사해 편집한 줄로 저장 목록을 바꿉니다(<em>1 line = 1 fn · blank fields use defaults · Apply checks line no. and reason</em>). <strong>Cancel</strong>은 바꾸지 않고 닫습니다.</p>
+    <p>제목 <em>View All</em>(<em>All Saved Functions</em>)에 <code>Saved (n)</code>과 <em>1 line = 1 fn · scroll</em>이 보입니다. 같은 세 보기 편집기(Name 고정, <code>Expr</code>·<code>Range</code>·<code>Full</code>)가 저장한 모든 함수를 보여 줍니다. <strong>Apply</strong>는 모든 줄을 검사해 편집한 줄로 저장 목록을 바꾸며, 틀린 줄이 있으면 줄 번호와 이유를 알려 줍니다. <strong>Cancel</strong>은 바꾸지 않고 닫습니다.</p>
   </div>
   </section>
 
@@ -1967,7 +1929,7 @@
     <ul>
       <li><code>Function:</code> 적은 식 그대로(윗첨자 유지). K·V·J는 적은 글자 그대로 보이지만 계산할 때는 해당 식으로 바뀝니다.</li>
       <li><code>Range: X ∈ [ … ], Y ∈ [ … ]</code> — 계산에 쓴 범위. Range Limits가 켜져 있으면 켜진 경계는 함수 묶음의 값, 꺼진 경계는 그래프 창의 값을 쓰므로 창보다 넓을 수 있습니다.</li>
-      <li><strong>Critical Points:</strong> 극댓값·극솟값을 <code>- Max: (x, y)</code>·<code>- Min: (x, y)</code>로 보여 주며 극댓값·극솟값이 각각 최대 <strong>100개</strong>, 없으면 <code>- None</code>. 후보가 200개 이하이면 황금분할 탐색(28회)으로 정밀화하고, 그보다 많으면 격자 값 그대로를 적습니다.</li>
+      <li><strong>Critical Points:</strong> 극댓값·극솟값을 <code>- Max: (x, y)</code>·<code>- Min: (x, y)</code>로 보여 주며 극댓값·극솟값이 각각 최대 <strong>100개</strong>, 없으면 <code>- None</code>. 극값은 정밀하게 계산합니다.</li>
       <li><strong>x-intercepts (y=0):</strong> 최대 <strong>100</strong>개, <code>- x = …</code> 또는 <code>- None</code>. 양함수에서는 곡선이 x축에 접하기만 하는 점(접점)도 포함합니다.</li>
       <li><strong>y-intercepts (x=0):</strong> 최대 <strong>100</strong>개, 또는 <code>- None</code>.</li>
       <li><code>Errors:</code>는 계산 오류가 났을 때만 나옵니다.</li>
@@ -1978,7 +1940,7 @@
       <thead><tr><th>상수 표기</th><th>값을 적는 방법</th></tr></thead>
       <tbody>
         <tr><td><code>Auto</code></td><td>기본. 값이 방정식으로 확인될 만큼 확실히 가까우면 π·e 모양이나 간단한 분수로, 아니면 소수로 적습니다.</td></tr>
-        <tr><td><code>Dec</code></td><td>소수. 정수에서 1.5×10<sup>−5</sup> 이내이면 그 정수로 적습니다.</td></tr>
+        <tr><td><code>Dec</code></td><td>소수. 정수에 아주 가까우면 그 정수로 적습니다.</td></tr>
         <tr><td><code>p/q</code></td><td>간단한 분수.</td></tr>
         <tr><td><code>π</code></td><td>π의 배수. 예: π/2.</td></tr>
         <tr><td><code>q+π</code></td><td>유리수 + π의 배수.</td></tr>
@@ -1990,8 +1952,8 @@
   <div class="card">
     <ul>
       <li><strong>원과 타원</strong>(원뿔곡선)은 가장 높은 점을 <em>Max</em>, 가장 낮은 점을 <em>Min</em>으로 적고 절편도 보여 줍니다.</li>
-      <li><code>x = f(y)</code>와 짧은 음함수(60자 미만)는 수치 계산으로 풉니다. <code>x = f(y)</code>의 x절편은 <code>f(0)</code>, y절편은 <code>f(y) = 0</code>의 근입니다.</li>
-      <li>길이 <strong>60자 이상</strong>인 음함수와 <code>random()</code>이 들어간 식은 값이 매번 달라지므로 일부러 <em>None</em>으로 둡니다.</li>
+      <li><code>x = f(y)</code>와 보통 음함수는 절편과 극값을 수치 계산으로 구합니다. <code>x = f(y)</code>의 x절편은 <code>f(0)</code>, y절편은 <code>f(y) = 0</code>의 근입니다.</li>
+      <li>아주 긴 음함수와 <code>random()</code>이 들어간 식은 값이 매번 달라지므로 일부러 <em>None</em>으로 둡니다.</li>
       <li><strong>tan·sec·csc.</strong> <code>tan</code>, <code>1/cos</code>, <code>1/sin</code>가 점근선에서 무한대로 발산하며 만드는 허위 극댓값·극솟값은 버려, 실제 극값만 남습니다.</li>
       <li><strong>Value Set 우선.</strong> 그 함수의 B(Apply) 또는 모드의 Label Value Set에서 X-int·Y-int·Max·Min이 켜져 있고 함수가 보통의 양함수 <code>y = f(x)</code>이면, 그 갈래는 결과에서 Value Set의 점으로 바뀝니다. 곡선을 옮기거나 확대한 뒤에는 일반 분석을 보여 줍니다.</li>
     </ul>
@@ -2030,7 +1992,7 @@
         <thead><tr><th>묶음</th><th>이름</th></tr></thead>
         <tbody>
           <tr><td>삼각함수</td><td><code>sin</code> <code>cos</code> <code>tan</code> <code>sec</code> <code>csc</code> <code>cot</code></td></tr>
-          <tr><td>역삼각함수</td><td><code>asin</code> <code>acos</code> <code>atan</code>, <code>arcsin</code> <code>arccos</code> <code>arctan</code>, <code>acot</code> <code>asec</code> <code>acsc</code>, <code>atan2(y,x)</code></td></tr>
+          <tr><td>역삼각함수</td><td><code>asin</code> <code>acos</code> <code>atan</code>, <code>arcsin</code> <code>arccos</code> <code>arctan</code>, <code>acot</code> <code>asec</code> <code>acsc</code></td></tr>
           <tr><td>쌍곡선 함수와 역함수</td><td><code>sinh</code> <code>cosh</code> <code>tanh</code> <code>sech</code> <code>csch</code> <code>coth</code> <code>asinh</code> <code>acosh</code> <code>atanh</code> <code>asech</code> <code>acsch</code> <code>acoth</code></td></tr>
           <tr><td>로그</td><td><code>ln</code>(자연로그), <code>log</code>(상용로그), <code>log10</code>, <code>log2</code>, 다른 밑은 <code>log3(x)</code> … <code>logN(x)</code> 또는 <code>log(x, b)</code></td></tr>
           <tr><td>올림·내림·부호</td><td><code>abs</code> <code>sign</code> <code>floor</code> <code>ceil</code> <code>round</code></td></tr>
@@ -2048,13 +2010,13 @@
   <div class="card">
     <ul>
       <li><strong>아무것도 안 그려질 때.</strong> 괄호 짝을 확인하고, Range Limits가 곡선을 잘라 내지 않는지와 곡선이 화면 안에 있는지 보십시오. <strong>P</strong>로 하나씩 그려 보면 문제 있는 묶음을 가장 빨리 찾습니다. 식에 k·v·j가 있으면 Value Settings에서 그 변수가 켜져 있고 올바른지 확인하십시오.</li>
-      <li><strong>곡선이 끊겨 보이는 곳</strong>은 정의역 밖의 점입니다(<code>sqrt(x)</code>의 0 아래, <code>ln(x)</code>의 0). 양함수에서는 ±10,000을 넘는 값을 일부러 잘라 냅니다. <code>tan</code> 곡선은 점근선에서 구간을 나누어 그립니다. 양함수는 최대 10,000점을 표본으로 쓰고, 음함수는 500 × 500 격자(<code>atan2</code>가 든 식은 800 × 800)의 등고선으로 그립니다.</li>
-      <li><strong>휴대폰이 느릴 때.</strong> 묶음 수를 줄이고 음함수 식을 짧게 할수록 빠릅니다. 긴 음함수가 가장 무거운 곡선입니다(<code>atan2</code>가 든 곡선은 더 고운 격자를 씀). <strong>P</strong>로 한 곡선만 보고, 화면 범위를 지나치게 넓히지 마십시오.</li>
+      <li><strong>곡선이 끊겨 보이는 곳</strong>은 정의역 밖의 점입니다(<code>sqrt(x)</code>의 0 아래, <code>ln(x)</code>의 0). 양함수에서는 아주 큰 값은 일부러 잘라 냅니다. <code>tan</code> 곡선은 점근선에서 구간을 나누어 그립니다. 화면 범위가 아주 넓거나 식이 복잡하면 곡선의 정밀도가 조금 달라질 수 있습니다.</li>
+      <li><strong>휴대폰이 느릴 때.</strong> 묶음 수를 줄이고 음함수 식을 짧게 할수록 빠릅니다. 긴 음함수가 가장 무거운 곡선입니다. <strong>P</strong>로 한 곡선만 보고, 화면 범위를 지나치게 넓히지 마십시오.</li>
       <li><strong>교점이 안 보일 때.</strong> 함수 선택 팝업에서 두 함수가 모두 체크되어 있는지, 화면과 Range Limits 안에서 실제로 만나는지 확인하십시오. 교점 표시는 고른 곡선에만 나오며 한 번에 최대 21개입니다.</li>
       <li><strong>라벨이 겹칠 때.</strong> Label에서 <em>Text Size</em>를 낮추거나 필요 없는 표시를 끄십시오. P·Plot에서 그래프는 양함수 하나마다 갈래별로 최대 <strong>100</strong>개, 음함수는 <strong>20</strong>개(x절편·y절편·Max·Min), 교점은 최대 <strong>21</strong>개, 함수 이름 라벨은 최대 <strong>10</strong>개까지만 적습니다.</li>
-      <li><strong>분석 결과가 None일 때.</strong> 60자 이상인 음함수와 <code>random()</code>이 든 식은 일부러 비워 둡니다. 극값 후보가 200개를 넘으면 정밀화하지 않은 격자 값을 보여 줍니다. Value Set이 켜진 갈래는 그 갈래의 값을 Value Set에서 가져옵니다.</li>
-      <li><strong>화면 되돌리기.</strong> <strong>10</strong>·<strong>15</strong>·<strong>1:1</strong>은 화면을 곧바로 정하고, <strong>Plot</strong>은 칸에 적힌 범위로 돌아갑니다. 옮기거나 확대한 곡선을 되돌리려면 <strong>P</strong>·<strong>Plot</strong>을 길게 누르거나 그래프 왼쪽 아래 1/4 구역을 두 번 누르십시오.</li>
-      <li><strong>저장한 함수</strong>는 휴대폰 안 <code>functions.json</code>에만 있고, 저장한 상태(<code>.txt</code>)와 K·V·J 프리셋(<code>kvj_presets.json</code>)은 안드로이드 파일 창에서 다른 폴더를 고르지 않는 한 앱 전용 폴더에 남습니다. 앱 데이터를 지우면 함께 사라지므로, 남기고 싶은 것은 <strong>Save → Save Txt</strong>, <strong>Export</strong>, 또는 <strong>JPG</strong> 그림으로 남겨 두십시오.</li>
+      <li><strong>분석 결과가 None일 때.</strong> 아주 긴 음함수와 <code>random()</code>이 든 식은 일부러 비워 둡니다. Value Set이 켜진 갈래는 그 갈래의 값을 Value Set에서 가져옵니다.</li>
+      <li><strong>화면 되돌리기.</strong> <strong>10</strong>·<strong>15</strong>·<strong>1:1</strong>은 화면을 곧바로 정하고, <strong>Plot</strong>은 칸에 적힌 범위로 돌아갑니다. 옮기거나 확대한 곡선을 되돌리려면 <strong>P</strong>·<strong>Plot</strong>을 길게 누르거나 그래프 왼쪽 아래 모서리 구역을 두 번 누르십시오.</li>
+      <li><strong>저장한 함수</strong>는 휴대폰 안 앱 저장 공간에만 있고, 저장한 상태(<code>.txt</code>)와 K·V·J 프리셋도 안드로이드 파일 창에서 다른 폴더를 고르지 않는 한 앱 저장 공간에 남습니다. 앱 데이터를 지우면 함께 사라지므로, 남기고 싶은 것은 <strong>Save → Save Txt</strong>, <strong>Export</strong>, 또는 <strong>JPG</strong> 그림으로 남겨 두십시오.</li>
       <li><strong>식 옮기기.</strong> <strong>D</strong>가 지우기 전에 복사하고, 다른 묶음의 식 칸을 길게 누르면 붙여집니다.</li>
       <li><strong>처음 2초.</strong> 앱을 열면 곰돌이 곡선이 굵기 4의 흰 축과 함께 2초 동안 보이고, 그 뒤 축이 검정과 회색으로 돌아옵니다.</li>
     </ul>
@@ -2504,6 +2466,31 @@
       for (var ti = 0; ti < tocEls.length; ti++) { tocEls[ti].open = false; }
     }
   } catch (e) {}
+  /* ---- copy / drag / right-click / print protection (search box stays editable) ---- */
+  function isSearchBox(t) {
+    if (!t) { return false; }
+    if (t === qInput) { return true; }
+    if (t.closest) { return !!t.closest('#q'); }
+    var p = t.parentNode;
+    while (p) { if (p === qInput) { return true; } p = p.parentNode; }
+    return false;
+  }
+  ['contextmenu', 'copy', 'cut', 'dragstart'].forEach(function (name) {
+    document.addEventListener(name, function (ev) {
+      if (isSearchBox(ev.target)) { return; }
+      ev.preventDefault();
+    }, true);
+  });
+  document.addEventListener('selectstart', function (ev) {
+    if (isSearchBox(ev.target)) { return; }
+    ev.preventDefault();
+  });
+  document.addEventListener('keydown', function (ev) {
+    if ((ev.ctrlKey || ev.metaKey) && !ev.altKey && (ev.key === 'p' || ev.key === 'P')) {
+      ev.preventDefault();
+    }
+  }, true);
+
   applyLang(asked === 'ko' ? 'ko' : 'en');
 })();
 </script>
