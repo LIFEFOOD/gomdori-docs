@@ -60,10 +60,37 @@
     font:inherit; font-size:.85rem; font-weight:600; color:var(--ink); cursor:pointer;
     max-width:220px; padding:7px 30px 7px 13px; border-radius:999px; border:1.5px solid var(--line);
     background:var(--card) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2358697a' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 12px center / 10px 7px;
-    -webkit-appearance:none; appearance:none; text-overflow:ellipsis;
+    -webkit-appearance:none; appearance:none; text-overflow:ellipsis; white-space:nowrap; overflow:hidden; text-align:left; line-height:1.5;
   }
   .secjump:hover{border-color:var(--brand)}
   .secjump:focus{border-color:var(--brand); outline:none; box-shadow:0 0 0 3px var(--brand-soft)}
+  .secjump[aria-expanded="true"]{border-color:var(--brand); box-shadow:0 0 0 3px var(--brand-soft)}
+  html.secmenu-open{overflow:hidden}
+  .secmenu-backdrop[hidden], .secmenu[hidden]{display:none}
+  .secmenu-backdrop{position:fixed; inset:0; z-index:60; background:rgba(20,32,43,.22); -webkit-tap-highlight-color:transparent}
+  .secmenu{
+    position:fixed; z-index:61; margin:0; padding:6px; background:var(--card); border:1px solid var(--line);
+    border-radius:14px; box-shadow:0 14px 40px rgba(16,24,40,.22), 0 2px 6px rgba(16,24,40,.08);
+    overflow-y:auto; -webkit-overflow-scrolling:touch; overscroll-behavior:contain;
+    display:flex; flex-direction:column; gap:2px; animation:secmenuIn .14s ease-out;
+  }
+  @keyframes secmenuIn{from{opacity:0; transform:translateY(-5px)} to{opacity:1; transform:none}}
+  @media (prefers-reduced-motion: reduce){ .secmenu{animation:none} }
+  .secmenu-item{
+    display:flex; align-items:baseline; gap:9px; width:100%; text-align:left; flex:0 0 auto;
+    font:inherit; font-size:.9rem; line-height:1.38; color:var(--ink);
+    background:transparent; border:0; border-radius:9px; padding:10px 12px; min-height:44px;
+    cursor:pointer; -webkit-tap-highlight-color:transparent;
+    transition:background-color .09s ease, color .09s ease;
+  }
+  .secmenu-item .sn{flex:0 0 auto; min-width:1.7em; font-weight:800; color:var(--brand); font-variant-numeric:tabular-nums}
+  .secmenu-item .st{flex:1 1 auto; min-width:0; overflow-wrap:break-word}
+  @media (hover:hover){
+    .secmenu-item:hover{background:var(--brand-soft); color:var(--brand-ink)}
+  }
+  .secmenu-item:focus-visible{outline:none; box-shadow:inset 0 0 0 2px var(--brand); background:var(--brand-soft); color:var(--brand-ink)}
+  .secmenu-item.is-flash, .secmenu-item.is-flash:focus-visible, .secmenu-item.is-flash:hover{background:var(--brand); color:#fff; transition:none !important; box-shadow:none}
+  .secmenu-item.is-flash .sn{color:inherit}
   #q::placeholder{color:var(--muted)}
   #q:focus{border-color:var(--brand); outline:none; box-shadow:0 0 0 3px var(--brand-soft)}
   .qclear{position:absolute; right:5px; width:26px; height:26px; border-radius:50%; border:0; cursor:pointer;
@@ -71,6 +98,9 @@
   .qclear:hover{color:var(--ink)}
   @media (prefers-color-scheme: dark){
     .secjump{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5l5 5 5-5' fill='none' stroke='%2393a4b2' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+    .secmenu-backdrop{background:rgba(0,0,0,.5)}
+    .secmenu{box-shadow:0 14px 40px rgba(0,0,0,.62), 0 2px 6px rgba(0,0,0,.4)}
+    .secmenu-item.is-flash, .secmenu-item.is-flash:focus-visible, .secmenu-item.is-flash:hover{color:#06201d}
   }
   .langsw{display:flex; gap:6px; align-items:center; flex-wrap:wrap}
   .langsw button{
@@ -268,7 +298,7 @@
   }
 
   @media print{
-    .topbar,.toTop,.search-status{display:none !important}
+    .topbar,.toTop,.search-status,.secmenu,.secmenu-backdrop{display:none !important}
     body{background:#fff; font-size:11pt}
     .card,.btn,.map,.toc{box-shadow:none}
     .doc[hidden]{display:none !important}
@@ -291,9 +321,7 @@
         <input id="q" type="search" placeholder="Search this guide ( / )" aria-label="Search this guide" autocomplete="off" spellcheck="false">
         <button id="qclear" type="button" class="qclear" aria-label="Clear search" hidden>×</button>
       </div>
-      <select id="secjump" class="secjump" aria-label="Jump to section">
-        <option value="">Sections…</option>
-      </select>
+      <button type="button" id="secjump" class="secjump" aria-label="Jump to section" aria-haspopup="menu" aria-expanded="false" aria-controls="secmenu">Sections…</button>
       <nav class="langsw" aria-label="Language / 언어">
         <button type="button" data-set-lang="en" class="on" aria-pressed="true">English</button>
         <button type="button" data-set-lang="ko" aria-pressed="false">한국어</button>
@@ -303,6 +331,9 @@
   </div>
   <div id="qstatus" class="search-status" role="status" aria-live="polite" hidden></div>
 </header>
+
+<div id="secmenu-backdrop" class="secmenu-backdrop" hidden></div>
+<div id="secmenu" class="secmenu" role="menu" aria-label="Jump to section" hidden></div>
 
 <main class="wrap" id="top">
 
@@ -2078,6 +2109,10 @@
   var qClear = document.getElementById('qclear');
   var qStatus = document.getElementById('qstatus');
   var secJump = document.getElementById('secjump');
+  var secMenu = document.getElementById('secmenu');
+  var secBackdrop = document.getElementById('secmenu-backdrop');
+  var secMenuOpen = false;
+  var secFlashTimer = 0;
   var toTop = document.getElementById('toTop');
   var currentLang = 'en';
   var reduceMotion = false;
@@ -2115,42 +2150,170 @@
     runSearch();
   }
 
-  /* ---- section jump ---- */
+  /* ---- section jump (custom menu, no radio buttons) ---- */
   function buildJump() {
     if (!secJump) { return; }
-    while (secJump.options.length > 1) { secJump.remove(1); }
+    secJump.textContent = currentLang === 'ko' ? '목차…' : 'Sections…';
+    secJump.setAttribute('aria-label', currentLang === 'ko' ? '절로 이동' : 'Jump to section');
+  }
+
+  function sectionTitle(seg) {
+    var h2 = seg.querySelector('h2');
+    if (!h2) { return null; }
+    var numEl = h2.querySelector('.num');
+    var num = numEl ? numEl.textContent.trim() : '';
+    var title = '';
+    for (var n = 0; n < h2.childNodes.length; n++) {
+      if (h2.childNodes[n] !== numEl) { title += h2.childNodes[n].textContent || ''; }
+    }
+    return { num: num, title: title.replace(/\s+/g, ' ').trim() };
+  }
+
+  function closeSecMenu(restoreFocus) {
+    if (!secMenuOpen) { return; }
+    secMenuOpen = false;
+    if (secFlashTimer) { window.clearTimeout(secFlashTimer); secFlashTimer = 0; }
+    if (secMenu) { secMenu.hidden = true; secMenu.innerHTML = ''; }
+    if (secBackdrop) { secBackdrop.hidden = true; }
+    if (secJump) { secJump.setAttribute('aria-expanded', 'false'); }
+    document.documentElement.classList.remove('secmenu-open');
+    if (restoreFocus && secJump) {
+      try { secJump.focus({ preventScroll: true }); } catch (e) { try { secJump.focus(); } catch (e2) {} }
+    }
+  }
+
+  function layoutSecMenu() {
+    if (!secMenuOpen || !secJump || !secMenu) { return; }
+    var vw = window.innerWidth;
+    var vh = window.innerHeight;
+    var r = secJump.getBoundingClientRect();
+    var gap = 6;
+    var edge = 8;
+    var width = Math.min(380, vw - edge * 2);
+    secMenu.style.width = width + 'px';
+    var left = r.right - width;
+    if (left < edge) { left = edge; }
+    if (left + width > vw - edge) { left = vw - edge - width; }
+    secMenu.style.left = Math.round(left) + 'px';
+    var top = Math.round(r.bottom + gap);
+    var avail = vh - top - edge;
+    if (avail < 200) {
+      secMenu.style.top = 'auto';
+      secMenu.style.bottom = Math.round(vh - r.top + gap) + 'px';
+      secMenu.style.maxHeight = Math.max(160, Math.round(r.top - gap - edge)) + 'px';
+    } else {
+      secMenu.style.bottom = 'auto';
+      secMenu.style.top = top + 'px';
+      secMenu.style.maxHeight = Math.round(avail) + 'px';
+    }
+  }
+
+  function openSecMenu() {
+    if (!secMenu || !secBackdrop || !secJump || secMenuOpen) { return; }
+    buildJump();
     var doc = activeDoc();
     var segs = doc.querySelectorAll('section.seg');
+    secMenu.innerHTML = '';
+    var first = null;
     for (var i = 0; i < segs.length; i++) {
       var seg = segs[i];
-      var h2 = seg.querySelector('h2');
-      if (!h2 || !seg.id) { continue; }
-      var numEl = h2.querySelector('.num');
-      var num = numEl ? numEl.textContent.trim() : '';
-      var title = '';
-      for (var n = 0; n < h2.childNodes.length; n++) {
-        if (h2.childNodes[n] !== numEl) { title += h2.childNodes[n].textContent || ''; }
+      if (!seg.id) { continue; }
+      var info = sectionTitle(seg);
+      if (!info) { continue; }
+      var item = document.createElement('button');
+      item.type = 'button';
+      item.className = 'secmenu-item';
+      item.setAttribute('role', 'menuitem');
+      item.setAttribute('tabindex', '-1');
+      item.setAttribute('data-target', seg.id);
+      if (info.num) {
+        var sn = document.createElement('span');
+        sn.className = 'sn';
+        sn.textContent = info.num + '.';
+        item.appendChild(sn);
       }
-      title = title.replace(/\s+/g, ' ').trim();
-      var opt = document.createElement('option');
-      opt.value = seg.id;
-      opt.textContent = (num ? num + '. ' : '') + title;
-      secJump.appendChild(opt);
+      var st = document.createElement('span');
+      st.className = 'st';
+      st.textContent = info.title;
+      item.appendChild(st);
+      secMenu.appendChild(item);
+      if (!first) { first = item; }
     }
-    secJump.selectedIndex = 0;
+    secMenu.setAttribute('aria-label', currentLang === 'ko' ? '절로 이동' : 'Jump to section');
+    try { window.scrollTo({ top: window.scrollY, behavior: 'instant' }); } catch (e) {}
+    secBackdrop.hidden = false;
+    secMenu.hidden = false;
+    secMenuOpen = true;
+    secJump.setAttribute('aria-expanded', 'true');
+    document.documentElement.classList.add('secmenu-open');
+    secMenu.scrollTop = 0;
+    layoutSecMenu();
+    if (first) {
+      try { first.focus({ preventScroll: true }); } catch (e) { try { first.focus(); } catch (e2) {} }
+    }
   }
+
+  function jumpToSection(id) {
+    if (!id) { return; }
+    var target = document.getElementById(id);
+    if (!target) { return; }
+    if (target.classList.contains('seg-hide') && qInput && qInput.value) {
+      qInput.value = '';
+      runSearch();
+    }
+    target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
+    try { history.replaceState(null, '', '#' + id); } catch (e) {}
+  }
+
+  function chooseSecItem(item) {
+    if (!secMenuOpen || secFlashTimer || !item || item.classList.contains('is-flash')) { return; }
+    var id = item.getAttribute('data-target');
+    item.classList.add('is-flash');
+    secFlashTimer = window.setTimeout(function () {
+      secFlashTimer = 0;
+      closeSecMenu(true);
+      jumpToSection(id);
+    }, 170);
+  }
+
   if (secJump) {
-    secJump.addEventListener('change', function () {
-      var id = secJump.value;
-      if (!id) { return; }
-      var target = document.getElementById(id);
-      if (target) {
-        target.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
-        try { history.replaceState(null, '', '#' + id); } catch (e) {}
+    secJump.addEventListener('click', function () {
+      if (secMenuOpen) { closeSecMenu(true); } else { openSecMenu(); }
+    });
+    secJump.addEventListener('keydown', function (ev) {
+      if ((ev.key === 'ArrowDown' || ev.key === 'ArrowUp') && !secMenuOpen) {
+        ev.preventDefault();
+        openSecMenu();
       }
-      secJump.selectedIndex = 0;
     });
   }
+  if (secBackdrop) {
+    secBackdrop.addEventListener('click', function () { closeSecMenu(true); });
+  }
+  if (secMenu) {
+    secMenu.addEventListener('click', function (ev) {
+      var t = ev.target;
+      while (t && t !== secMenu && !(t.classList && t.classList.contains('secmenu-item'))) { t = t.parentNode; }
+      if (t && t !== secMenu) { chooseSecItem(t); }
+    });
+    secMenu.addEventListener('keydown', function (ev) {
+      var items = Array.prototype.slice.call(secMenu.querySelectorAll('.secmenu-item'));
+      if (!items.length) { return; }
+      var idx = items.indexOf(document.activeElement);
+      if (ev.key === 'ArrowDown') { ev.preventDefault(); items[(idx + 1) % items.length].focus(); }
+      else if (ev.key === 'ArrowUp') { ev.preventDefault(); items[(idx - 1 + items.length) % items.length].focus(); }
+      else if (ev.key === 'Home') { ev.preventDefault(); items[0].focus(); }
+      else if (ev.key === 'End') { ev.preventDefault(); items[items.length - 1].focus(); }
+      else if (ev.key === 'Tab') { ev.preventDefault(); closeSecMenu(true); }
+    });
+  }
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Escape' || !secMenuOpen) { return; }
+    closeSecMenu(true);
+  });
+  window.addEventListener('resize', function () {
+    if (secMenuOpen) { layoutSecMenu(); }
+  });
 
   /* ---- search ---- */
   function clearMarks(root) {
@@ -2296,6 +2459,7 @@
     if (ev.key !== '/' || ev.ctrlKey || ev.metaKey || ev.altKey) { return; }
     var tag = (ev.target && ev.target.tagName) ? ev.target.tagName.toLowerCase() : '';
     if (tag === 'input' || tag === 'textarea' || tag === 'select') { return; }
+    if (secMenuOpen) { return; }
     ev.preventDefault();
     if (qInput) { qInput.focus(); qInput.select(); }
   });
