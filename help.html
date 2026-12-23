@@ -360,6 +360,7 @@
       <li><a href="#en-start">Quick start</a></li>
       <li><a href="#en-layout">The screen, area by area</a></li>
       <li><a href="#en-touch">Touch: moving and zooming</a></li>
+      <li><a href="#en-gallery">Graph Gallery</a></li>
       <li><a href="#en-bar">Range — button reference</a></li>
       <li><a href="#en-toolbar">Toolbar — button reference</a></li>
       <li><a href="#en-toprow">Top row — Help, + Add Function and Label</a></li>
@@ -376,7 +377,6 @@
       <li><a href="#en-syntax">Input syntax</a></li>
       <li><a href="#en-tips">Tips, limits &amp; troubleshooting</a></li>
       <li><a href="#en-info">App information</a></li>
-      <li><a href="#en-gallery">Graph Gallery</a></li>
     </ol>
   </details>
 
@@ -422,7 +422,7 @@
   <h3>3.1 Axis or graph</h3>
   <div class="card">
     <ul>
-      <li>In <em>Label</em>, the <strong>Touch</strong> section has two rows, <strong>Move</strong> (one-finger drag) and <strong>Zoom</strong> (two-finger pinch). Each chooses <code>graph</code> or <code>Axis</code>, and the <strong>Set</strong> button beside a row opens the <em>graph</em> popup (section 10).</li>
+      <li>In <em>Label</em>, the <strong>Touch</strong> section has two rows, <strong>Move</strong> (one-finger drag) and <strong>Zoom</strong> (two-finger pinch). Each chooses <code>graph</code> or <code>Axis</code>, and the <strong>Set</strong> button beside a row opens the <em>graph</em> popup (section 11).</li>
       <li>By default both rows use <strong>graph</strong> in the P and Plot graphs. <em>Integral</em> always uses <strong>Axis</strong>.</li>
       <li>P and Plot keep their own choice, and a function with its own label settings (<strong>B → Apply</strong>) can keep its own.</li>
       <li>A gesture that starts on a curve acts on the curve when its target is <em>graph</em>; otherwise it moves the window. A gesture on empty space moves the window only when the mode's target is <em>Axis</em>.</li>
@@ -452,7 +452,7 @@
     <ul>
       <li>With <code>Touch → graph</code>, a one-finger drag on a curve shifts it in the direction of your finger, and a two-finger pinch scales it around the zoom centre. The window is not changed.</li>
       <li>When you lift your finger the equation field is rewritten to the new expression, and Function Analysis and labels use that same expression. The app remembers the original expression; editing the equation field by hand discards that record.</li>
-      <li>The <strong>graph</strong> popup (section 10) sets how a move or zoom is applied: the step size, whether one axis or both move, which axis scales, the centre that stays fixed, and whether moves and scales snap to whole steps. Values may be numbers or expressions with π and e.</li>
+      <li>The <strong>graph</strong> popup (section 11) sets how a move or zoom is applied: the step size, whether one axis or both move, which axis scales, the centre that stays fixed, and whether moves and scales snap to whole steps. Values may be numbers or expressions with π and e.</li>
       <li><strong>Target</strong> (when the popup is opened from Label) — the <strong>P</strong> option lets the same graph settings apply when the function is drawn with P.</li>
       <li><strong>Apply / Axis / Cancel.</strong> Apply stores the settings and makes the row use graph touch; Axis does the same and selects Axis; Cancel discards the changes. Opened from a function's own label settings, the window applies to that function only.</li>
     </ul>
@@ -469,8 +469,44 @@
   </section>
 
   <!-- 4 ---------------------------------------------------------------- -->
+  <section class="seg" id="en-gallery">
+  <h2><span class="num">4</span>Graph Gallery</h2>
+  <div class="card">
+    <p>A few curves drawn with the app's own graph renderer. The decorative curves are built-in library curves shown by name; the ordinary functions are shown with their equations.</p>
+  </div>
+
+  <h3>Decorative curves</h3>
+  <div class="gal">
+    <figure class="gal-card"><img src="images/art-01-gomdori-blossom.webp" alt="Gomdori Blossom" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Blossom</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-02-gomdori-heart-15.webp" alt="Gomdori Heart 15" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Heart 15</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-03-gomdori-heli-comet.webp" alt="Gomdori Heli Comet" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Heli Comet</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-04-gomdori-wildflower-2.webp" alt="Gomdori Wildflower 2" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Wildflower 2</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-05-gomdori-square-15.webp" alt="Gomdori Square 15" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Square 15</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-06-gomdori-tiger.webp" alt="Gomdori Tiger" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Tiger</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-07-gomdori-flower-1-6.webp" alt="Gomdori Flower 1-6" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower 1-6</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-08-gomdori-flower1-2.webp" alt="Gomdori Flower1-2" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower1-2</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-09-gomdori-flower2-3.webp" alt="Gomdori Flower2-3" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower2-3</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-10-gomdori-flowers1.webp" alt="Gomdori Flowers1" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flowers1</figcaption></figure>
+  </div>
+
+  <h3>Ordinary functions</h3>
+  <div class="gal">
+    <figure class="gal-card"><img src="images/math-01-sine.webp" alt="Graph of y = sin(x)" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = sin(x)</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-02-cubic.webp" alt="Graph of y = x³ − 3x" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = x<sup>3</sup> − 3x</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-03-exponential.webp" alt="Graph of y = eˣ" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = e<sup>x</sup></figcaption></figure>
+    <figure class="gal-card"><img src="images/math-04-logarithm.webp" alt="Graph of y = ln(x)" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = ln(x)</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-05-rational.webp" alt="Graph of y = 1/x" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = 1/x</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-06-circle.webp" alt="Graph of x² + y² = 9" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup> + y<sup>2</sup> = 9</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-07-ellipse.webp" alt="Graph of x²/16 + y²/9 = 1" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup>/16 + y<sup>2</sup>/9 = 1</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-08-hyperbola.webp" alt="Graph of x² − y² = 4" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup> − y<sup>2</sup> = 4</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-09-cardioid.webp" alt="Graph of (x² + y² − 2x)² = 4(x² + y²)" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">(x<sup>2</sup> + y<sup>2</sup> − 2x)<sup>2</sup> = 4(x<sup>2</sup> + y<sup>2</sup>)</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-10-lemniscate.webp" alt="Graph of (x² + y²)² = 8(x² − y²)" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">(x<sup>2</sup> + y<sup>2</sup>)<sup>2</sup> = 8(x<sup>2</sup> − y<sup>2</sup>)</figcaption></figure>
+  </div>
+  </section>
+
+  <!-- 5 ---------------------------------------------------------------- -->
   <section class="seg" id="en-bar">
-  <h2><span class="num">4</span>Range — button reference</h2>
+  <h2><span class="num">5</span>Range — button reference</h2>
   <div class="tiles">
     <article class="btn">
       <div class="btn-head"><span class="k k-teal">1:1</span><h4>1:1 — equal scale on both axes</h4></div>
@@ -504,9 +540,9 @@
   <div class="note">X boxes are peach and Y boxes lavender, so you can tell at a glance which axis a box belongs to. At launch the boxes read <code>−10.0</code> and <code>10.0</code>.</div>
   </section>
 
-  <!-- 5 ---------------------------------------------------------------- -->
+  <!-- 6 ---------------------------------------------------------------- -->
   <section class="seg" id="en-toolbar">
-  <h2><span class="num">5</span>Toolbar — button reference</h2>
+  <h2><span class="num">6</span>Toolbar — button reference</h2>
   <div class="tiles">
     <article class="btn">
       <div class="btn-head"><span class="k k-gray">Plot</span><h4>Plot — draw every function</h4></div>
@@ -541,9 +577,9 @@
   </div>
   </section>
 
-  <!-- 6 ---------------------------------------------------------------- -->
+  <!-- 7 ---------------------------------------------------------------- -->
   <section class="seg" id="en-toprow">
-  <h2><span class="num">6</span>Top row — Help, + Add Function and Label</h2>
+  <h2><span class="num">7</span>Top row — Help, + Add Function and Label</h2>
   <div class="tiles">
     <article class="btn">
       <div class="btn-head"><span class="k k-purple">Help</span><h4>Help — this page</h4></div>
@@ -555,14 +591,14 @@
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-purple">Label</span><h4>Label — what is printed on the graph</h4></div>
-      <p>Opens <strong>Graph Label Settings</strong>: text size, Value Set, Touch behaviour, range limits and the display labels (intercepts, Maximum / Minimum points, intersections, function labels), set separately for the P, Plot and Integral graphs. See section 7.</p>
+      <p>Opens <strong>Graph Label Settings</strong>: text size, Value Set, Touch behaviour, range limits and the display labels (intercepts, Maximum / Minimum points, intersections, function labels), set separately for the P, Plot and Integral graphs. See section 8.</p>
     </article>
   </div>
   </section>
 
-  <!-- 7 ---------------------------------------------------------------- -->
+  <!-- 8 ---------------------------------------------------------------- -->
   <section class="seg" id="en-label">
-  <h2><span class="num">7</span>Graph Label Settings &amp; intersections</h2>
+  <h2><span class="num">8</span>Graph Label Settings &amp; intersections</h2>
   <div class="card">
     <p>The <strong>Label</strong> button opens <em>Graph Label Settings</em>. Three tabs at the top — <code>p Graph</code>, <code>Plot Graph</code> and <code>Integral Graph</code> — choose which kind of graph you are editing. Only the chosen tab is changed; the other two keep their own values. The <strong>×</strong> in the corner closes without applying.</p>
     <div class="tw">
@@ -571,8 +607,8 @@
         <thead><tr><th>Control</th><th>What it does</th></tr></thead>
         <tbody>
           <tr><td><strong>Text Size</strong></td><td>Adjusts the size of point labels. While you zoom in, point labels grow by themselves up to the largest size.</td></tr>
-          <tr><td><strong>Value Set ›</strong></td><td>Opens <em>Value Settings</em> for this mode (section 12). The button is highlighted when Value Set is on; it is inactive in Integral Graph.</td></tr>
-          <tr><td><strong>Touch</strong></td><td>Move and Zoom rows; each chooses <code>graph</code> or <code>Axis</code>, with a <strong>Set</strong> button for the graph popup (section 10). Integral uses Axis.</td></tr>
+          <tr><td><strong>Value Set ›</strong></td><td>Opens <em>Value Settings</em> for this mode (section 13). The button is highlighted when Value Set is on; it is inactive in Integral Graph.</td></tr>
+          <tr><td><strong>Touch</strong></td><td>Move and Zoom rows; each chooses <code>graph</code> or <code>Axis</code>, with a <strong>Set</strong> button for the graph popup (section 11). Integral uses Axis.</td></tr>
           <tr><td><strong>Range Limits</strong></td><td>X Min, X Max, Y Min, Y Max. When checked, the function is drawn and analysed only inside that boundary of the row's own range; unchecked boundaries use the edge of the graph window. Not used in Integral Graph.</td></tr>
           <tr><td><strong>Display Labels</strong></td><td>Tick the labels to show: X Intercept, Y Intercept, Maximum Point, Minimum Point, Intersection and Function Labels.</td></tr>
           <tr><td><strong>Intersection</strong></td><td>Switches intersection marks on and off. The small text beside it opens the picker of functions to compare. Plot Graph only; the other tabs show it disabled with <em>Plot only</em>.</td></tr>
@@ -595,13 +631,13 @@
   </div>
   </section>
 
-  <!-- 8 ---------------------------------------------------------------- -->
+  <!-- 9 ---------------------------------------------------------------- -->
   <section class="seg" id="en-fn1">
-  <h2><span class="num">8</span>Function row, top line — button reference</h2>
+  <h2><span class="num">9</span>Function row, top line — button reference</h2>
   <div class="tiles">
     <article class="btn">
       <div class="btn-head"><span class="k k-teal">Fn N</span><h4>Fn N — Function Analysis</h4></div>
-      <p>The coloured badge on the left. Tap it to analyse the equation in that row: maxima and minima, x-intercepts, y-intercepts and, for circles and ellipses, the highest and lowest points. See section 16.</p>
+      <p>The coloured badge on the left. Tap it to analyse the equation in that row: maxima and minima, x-intercepts, y-intercepts and, for circles and ellipses, the highest and lowest points. See section 17.</p>
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-ink">equation</span><h4>The equation field</h4></div>
@@ -619,9 +655,9 @@
   </div>
   </section>
 
-  <!-- 9 ---------------------------------------------------------------- -->
+  <!-- 10 --------------------------------------------------------------- -->
   <section class="seg" id="en-fn2">
-  <h2><span class="num">9</span>Function row, bottom line — button reference</h2>
+  <h2><span class="num">10</span>Function row, bottom line — button reference</h2>
   <div class="tiles">
     <article class="btn">
       <div class="btn-head"><span class="k k-olive">range</span><h4>X min · X max · Y min · Y max</h4></div>
@@ -633,11 +669,11 @@
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-purple">B</span><h4>B — this function's own label settings</h4></div>
-      <p>Opens the function's own label window (section 11): follow the main Label, or give this function its own format mode, text size, Value Set, touch targets, range limits, graph options and display labels.</p>
+      <p>Opens the function's own label window (section 12): follow the main Label, or give this function its own format mode, text size, Value Set, touch targets, range limits, graph options and display labels.</p>
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-green">S</span><h4>S — Manager (saved functions)</h4></div>
-      <p>Opens the <em>Manager</em> directly: your saved functions listed by name, plus Add, Edit, Delete, file Open / Import / Replace, View All, Export and Close. One tap selects a name, two quick taps load it into this row and draw it alone. See section 14.</p>
+      <p>Opens the <em>Manager</em> directly: your saved functions listed by name, plus Add, Edit, Delete, file Open / Import / Replace, View All, Export and Close. One tap selects a name, two quick taps load it into this row and draw it alone. See section 15.</p>
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-blue">G</span><h4>G — the built-in library</h4></div>
@@ -645,14 +681,14 @@
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-purple">F</span><h4>F — symmetry</h4></div>
-      <p>Opens the symmetry window. Tick as many symmetries as you like and press <strong>Apply</strong>; a copy is added as a new function row for each one, while the original stays as it is. See section 15.</p>
+      <p>Opens the symmetry window. Tick as many symmetries as you like and press <strong>Apply</strong>; a copy is added as a new function row for each one, while the original stays as it is. See section 16.</p>
     </article>
   </div>
   </section>
 
-  <!-- 10 --------------------------------------------------------------- -->
+  <!-- 11 --------------------------------------------------------------- -->
   <section class="seg" id="en-graph">
-  <h2><span class="num">10</span>graph — touch behaviour settings</h2>
+  <h2><span class="num">11</span>graph — touch behaviour settings</h2>
   <div class="card">
     <p>The <strong>graph</strong> popup is opened with <strong>Set</strong> next to Move or Zoom in <em>Label</em>, or from a function's own label settings. It controls what happens when a touch lands on a curve whose <code>Touch</code> target is <code>graph</code> (section 3).</p>
     <ul>
@@ -664,9 +700,9 @@
   </div>
   </section>
 
-  <!-- 11 --------------------------------------------------------------- -->
+  <!-- 12 --------------------------------------------------------------- -->
   <section class="seg" id="en-b">
-  <h2><span class="num">11</span>B — Function Label Settings</h2>
+  <h2><span class="num">12</span>B — Function Label Settings</h2>
   <div class="card">
     <p><strong>B</strong> opens the function's own label window. Choose <strong>None (Main Label)</strong> to follow the main Label settings, or <strong>Apply</strong> to make this function independent. In Apply mode the function keeps its own format mode, text size, Value Set, touch targets, range limits, graph options and display labels.</p>
     <ul>
@@ -678,9 +714,9 @@
   </div>
   </section>
 
-  <!-- 12 --------------------------------------------------------------- -->
+  <!-- 13 --------------------------------------------------------------- -->
   <section class="seg" id="en-valueset">
-  <h2><span class="num">12</span>Value Settings</h2>
+  <h2><span class="num">13</span>Value Settings</h2>
   <div class="card">
     <p><strong>Value Set ›</strong> opens <em>Value Settings</em>, from Label or from B → Apply. It has three parts: named variables, the Value Set itself, and the rows that choose where points are taken.</p>
     <ul>
@@ -692,9 +728,9 @@
   </div>
   </section>
 
-  <!-- 13 --------------------------------------------------------------- -->
+  <!-- 14 --------------------------------------------------------------- -->
   <section class="seg" id="en-dialogs">
-  <h2><span class="num">13</span>Other popups — button reference</h2>
+  <h2><span class="num">14</span>Other popups — button reference</h2>
 
   <h3>Line &amp; Outline (L)</h3>
   <div class="card">
@@ -725,13 +761,13 @@
 
   <h3>Analysis result window</h3>
   <div class="card">
-    <p>Tapping the coloured <code>Fn N</code> badge opens a popup titled <em>Function Analysis</em> with the constant display bar, a scrollable result and <strong>Close</strong>. What it prints is described in section 16.</p>
+    <p>Tapping the coloured <code>Fn N</code> badge opens a popup titled <em>Function Analysis</em> with the constant display bar, a scrollable result and <strong>Close</strong>. What it prints is described in section 17.</p>
   </div>
   </section>
 
-  <!-- 14 --------------------------------------------------------------- -->
+  <!-- 15 --------------------------------------------------------------- -->
   <section class="seg" id="en-manager">
-  <h2><span class="num">14</span>Manager — saved functions &amp; .txt files</h2>
+  <h2><span class="num">15</span>Manager — saved functions &amp; .txt files</h2>
   <div class="card">
     <p><strong>S</strong> opens the <em>Manager</em> directly. Your saved functions are listed by name in three columns; with none saved it says so. <strong>One tap</strong> selects a name, and <strong>two quick taps</strong> load that function into the row you pressed S on and draw it alone. Saved functions are kept in the app's storage on the phone; use <strong>Export</strong> or <strong>Save Txt</strong> to keep a file outside the app.</p>
   </div>
@@ -745,9 +781,9 @@
   </div>
   </section>
 
-  <!-- 15 --------------------------------------------------------------- -->
+  <!-- 16 --------------------------------------------------------------- -->
   <section class="seg" id="en-symmetry">
-  <h2><span class="num">15</span>F — Symmetry</h2>
+  <h2><span class="num">16</span>F — Symmetry</h2>
   <div class="card">
     <p>The <strong>F</strong> button opens the symmetry window for that function. Choose one or more symmetries and press <strong>Apply</strong>; a new function row is added for each one, named after the original with a suffix, in its own colour and with the same ranges. The original row is not changed. <strong>Cancel</strong> adds nothing.</p>
     <ul>
@@ -758,9 +794,9 @@
   </div>
   </section>
 
-  <!-- 16 --------------------------------------------------------------- -->
+  <!-- 17 --------------------------------------------------------------- -->
   <section class="seg" id="en-analysis">
-  <h2><span class="num">16</span>Function Analysis — what it prints</h2>
+  <h2><span class="num">17</span>Function Analysis — what it prints</h2>
   <div class="card">
     <p>Tapping the coloured <strong>Fn N</strong> badge opens <em>Function Analysis</em>. At the top is the <em>Constant display</em> bar; changing the mode rewrites the result on the spot and is also stored as that function's format mode and used for its P labels.</p>
     <ul>
@@ -772,9 +808,9 @@
   </div>
   </section>
 
-  <!-- 17 --------------------------------------------------------------- -->
+  <!-- 18 --------------------------------------------------------------- -->
   <section class="seg" id="en-syntax">
-  <h2><span class="num">17</span>Input syntax</h2>
+  <h2><span class="num">18</span>Input syntax</h2>
   <div class="card">
     <p><strong>The four shapes an equation can take</strong></p>
     <ul>
@@ -791,21 +827,12 @@
       <li><strong>Multiplication you may leave out.</strong> <code>2x</code>, <code>2(x+1)</code>, <code>x(x+1)</code>, <code>(x+1)(x-1)</code>, <code>xy</code>, <code>2sin(x)</code>, <code>7π</code> and <code>πx</code> all work.</li>
       <li><strong>Powers and case.</strong> <code>^</code> and <code>**</code> both work. <code>X</code> and <code>Y</code> are read as x and y; function names may be typed in capitals.</li>
     </ul>
-    <p><strong>Functions you can call</strong></p>
-    <ul>
-      <li>Trigonometric: <code>sin</code> <code>cos</code> <code>tan</code> <code>sec</code> <code>csc</code> <code>cot</code>; inverse: <code>asin</code> <code>acos</code> <code>atan</code>, also <code>arcsin</code> <code>arccos</code> <code>arctan</code>, <code>acot</code> <code>asec</code> <code>acsc</code>.</li>
-      <li>Hyperbolic and inverse: <code>sinh</code> <code>cosh</code> <code>tanh</code> <code>sech</code> <code>csch</code> <code>coth</code> <code>asinh</code> <code>acosh</code> <code>atanh</code> <code>asech</code> <code>acsch</code> <code>acoth</code>.</li>
-      <li>Logarithms: <code>ln</code>, <code>log</code>, <code>log10</code>, <code>log2</code>, <code>log3(x)</code> … <code>logN(x)</code>, or <code>log(x, b)</code>.</li>
-      <li>Rounding and sign: <code>abs</code> <code>sign</code> <code>floor</code> <code>ceil</code> <code>round</code>.</li>
-      <li>Other: <code>sqrt</code> <code>exp</code> <code>erf</code> <code>pow</code> <code>max</code> <code>min</code> <code>hypot</code> <code>degrees</code> <code>radians</code> <code>random(x)</code>. <code>nan</code> and <code>inf</code> are recognised.</li>
-    </ul>
-    <p class="muted"><code>random(x)</code> gives a fresh random number at every point on every redraw, so the app leaves it out of the analysis.</p>
   </div>
   </section>
 
-  <!-- 18 --------------------------------------------------------------- -->
+  <!-- 19 --------------------------------------------------------------- -->
   <section class="seg" id="en-tips">
-  <h2><span class="num">18</span>Tips, limits &amp; troubleshooting</h2>
+  <h2><span class="num">19</span>Tips, limits &amp; troubleshooting</h2>
   <div class="card">
     <ul>
       <li><strong>Nothing is drawn.</strong> Check the equation for an unbalanced bracket, check that Range Limits do not cut the curve away, and confirm the curve is inside the window. <strong>P</strong> shows one curve at a time. If the equation uses k, v or j, check that the variable is set and valid in Value Settings.</li>
@@ -821,9 +848,9 @@
   </div>
   </section>
 
-  <!-- 19 --------------------------------------------------------------- -->
+  <!-- 20 --------------------------------------------------------------- -->
   <section class="seg" id="en-info">
-  <h2><span class="num">19</span>App information</h2>
+  <h2><span class="num">20</span>App information</h2>
   <div class="card">
     <div class="tw">
       <table class="kv">
@@ -835,47 +862,9 @@
           <tr><th>Platform</th><td>Android 7.0 or later · arm64-v8a · portrait</td></tr>
           <tr><th>Built-in library</th><td>Built-in curves, followed by your saved functions</td></tr>
           <tr><th>Data</th><td>No account, no collection, no ads, no tracking. Equations, saved functions, saved <code>.txt</code> states and K·V·J presets stay on the phone.</td></tr>
-          <tr><th>Network</th><td>Only <strong>Help</strong> and <strong>Terms of Service</strong> open this site in your browser; the INTERNET permission is used for nothing else.</td></tr>
-          <tr><th>Open-source licences</th><td>Kivy, NumPy, Pillow, Matplotlib, Contourpy, Python and the DejaVu Fonts — texts under <em>Tune → Open Source Licenses</em></td></tr>
         </tbody>
       </table>
     </div>
-  </div>
-  </section>
-
-  <!-- 20 --------------------------------------------------------------- -->
-  <section class="seg" id="en-gallery">
-  <h2><span class="num">20</span>Graph Gallery</h2>
-  <div class="card">
-    <p>A few curves drawn with the app's own graph renderer. The decorative curves are built-in library curves shown by name; the ordinary functions are shown with their equations.</p>
-  </div>
-
-  <h3>Decorative curves</h3>
-  <div class="gal">
-    <figure class="gal-card"><img src="images/art-01-gomdori-blossom.webp" alt="Gomdori Blossom" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Blossom</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-02-gomdori-heart-15.webp" alt="Gomdori Heart 15" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Heart 15</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-03-gomdori-heli-comet.webp" alt="Gomdori Heli Comet" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Heli Comet</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-04-gomdori-wildflower-2.webp" alt="Gomdori Wildflower 2" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Wildflower 2</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-05-gomdori-square-15.webp" alt="Gomdori Square 15" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Square 15</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-06-gomdori-tiger.webp" alt="Gomdori Tiger" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Tiger</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-07-gomdori-flower-1-6.webp" alt="Gomdori Flower 1-6" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower 1-6</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-08-gomdori-flower1-2.webp" alt="Gomdori Flower1-2" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower1-2</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-09-gomdori-flower2-3.webp" alt="Gomdori Flower2-3" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower2-3</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-10-gomdori-flowers1.webp" alt="Gomdori Flowers1" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flowers1</figcaption></figure>
-  </div>
-
-  <h3>Ordinary functions</h3>
-  <div class="gal">
-    <figure class="gal-card"><img src="images/math-01-sine.webp" alt="Graph of y = sin(x)" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = sin(x)</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-02-cubic.webp" alt="Graph of y = x³ − 3x" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = x<sup>3</sup> − 3x</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-03-exponential.webp" alt="Graph of y = eˣ" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = e<sup>x</sup></figcaption></figure>
-    <figure class="gal-card"><img src="images/math-04-logarithm.webp" alt="Graph of y = ln(x)" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = ln(x)</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-05-rational.webp" alt="Graph of y = 1/x" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = 1/x</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-06-circle.webp" alt="Graph of x² + y² = 9" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup> + y<sup>2</sup> = 9</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-07-ellipse.webp" alt="Graph of x²/16 + y²/9 = 1" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup>/16 + y<sup>2</sup>/9 = 1</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-08-hyperbola.webp" alt="Graph of x² − y² = 4" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup> − y<sup>2</sup> = 4</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-09-cardioid.webp" alt="Graph of (x² + y² − 2x)² = 4(x² + y²)" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">(x<sup>2</sup> + y<sup>2</sup> − 2x)<sup>2</sup> = 4(x<sup>2</sup> + y<sup>2</sup>)</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-10-lemniscate.webp" alt="Graph of (x² + y²)² = 8(x² − y²)" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">(x<sup>2</sup> + y<sup>2</sup>)<sup>2</sup> = 8(x<sup>2</sup> − y<sup>2</sup>)</figcaption></figure>
   </div>
   </section>
 
@@ -897,6 +886,7 @@
       <li><a href="#ko-start">빠른 시작</a></li>
       <li><a href="#ko-layout">화면 구성</a></li>
       <li><a href="#ko-touch">손가락 조작 — 이동과 확대</a></li>
+      <li><a href="#ko-gallery">그래프 예시</a></li>
       <li><a href="#ko-bar">범위 — 버튼 설명</a></li>
       <li><a href="#ko-toolbar">도구 막대 — 버튼 설명</a></li>
       <li><a href="#ko-toprow">윗줄 — Help, + Add Function, Label</a></li>
@@ -913,7 +903,6 @@
       <li><a href="#ko-syntax">수식 입력 규칙</a></li>
       <li><a href="#ko-tips">요령·한계·문제 해결</a></li>
       <li><a href="#ko-info">앱 정보</a></li>
-      <li><a href="#ko-gallery">그래프 예시</a></li>
     </ol>
   </details>
 
@@ -959,7 +948,7 @@
   <h3>3.1 Axis 또는 graph</h3>
   <div class="card">
     <ul>
-      <li><em>Label</em>의 <strong>Touch</strong>에는 <strong>Move</strong>(한 손가락 끌기)와 <strong>Zoom</strong>(두 손가락 벌리기) 두 줄이 있습니다. 줄마다 <code>graph</code> 또는 <code>Axis</code>를 고르며, 옆의 <strong>Set</strong> 단추로 <em>graph</em> 팝업(10장)을 엽니다.</li>
+      <li><em>Label</em>의 <strong>Touch</strong>에는 <strong>Move</strong>(한 손가락 끌기)와 <strong>Zoom</strong>(두 손가락 벌리기) 두 줄이 있습니다. 줄마다 <code>graph</code> 또는 <code>Axis</code>를 고르며, 옆의 <strong>Set</strong> 단추로 <em>graph</em> 팝업(11장)을 엽니다.</li>
       <li>기본값: P 그래프와 Plot 그래프 모두 <strong>graph</strong>입니다. <em>Integral</em>은 항상 <strong>Axis</strong>입니다.</li>
       <li>P와 Plot은 각자 값을 저장하며, 함수 자체의 라벨 설정(<strong>B → Apply</strong>)을 쓰는 함수는 그 함수만의 값을 가집니다.</li>
       <li>제스처가 무엇을 하는지는 시작한 자리가 정합니다. 터치 대상이 <em>graph</em>인 곡선 위에서 시작하면 그 곡선을 변환하고, 그 밖에는 창을 옮깁니다. 모드의 터치 대상이 <em>graph</em>일 때 빈 곳에서 시작하면 아무 일도 일어나지 않습니다.</li>
@@ -989,7 +978,7 @@
     <ul>
       <li><code>Touch → graph</code>이면 곡선 위를 한 손가락으로 끌 때 곡선이 손가락 방향으로 움직이고, 두 손가락으로 벌리면 확대 기준점을 중심으로 배율이 바뀝니다. 화면 범위는 바뀌지 않습니다.</li>
       <li>손을 떼면 식 칸이 바뀐 식으로 다시 적히고, 함수 분석과 라벨도 그 식을 씁니다. 원래 식은 앱 안에 보존되며, 식 칸을 직접 고치면 그 기록은 버려집니다.</li>
-      <li><strong>graph</strong> 팝업(10장)은 곡선을 옮기거나 확대할 때의 방법을 정합니다. 이동 간격, 한 축만인지 두 축 함께인지, 배율이 바뀌는 축, 제자리에 머무는 기준점, 이동·확대를 정수 단계로 맞출지 여부입니다. 값은 수나 π·e 수식으로 넣을 수 있습니다.</li>
+      <li><strong>graph</strong> 팝업(11장)은 곡선을 옮기거나 확대할 때의 방법을 정합니다. 이동 간격, 한 축만인지 두 축 함께인지, 배율이 바뀌는 축, 제자리에 머무는 기준점, 이동·확대를 정수 단계로 맞출지 여부입니다. 값은 수나 π·e 수식으로 넣을 수 있습니다.</li>
       <li><strong>Target</strong>(Label에서 연 팝업에만 있음) — <code>P</code> 옵션을 켜면 같은 graph 설정이 <strong>P</strong>로 그릴 때도 적용됩니다.</li>
       <li><strong>Apply / Axis / Cancel.</strong> Apply는 설정을 저장하고 그 줄의 터치 대상을 graph로 정합니다. Axis는 같은 일을 하고 대상을 Axis로 정합니다. Cancel은 변경을 버립니다. 함수별 라벨 설정에서 열면 그 함수에만 적용됩니다.</li>
     </ul>
@@ -1006,8 +995,44 @@
   </section>
 
   <!-- 4 ---------------------------------------------------------------- -->
+  <section class="seg" id="ko-gallery">
+  <h2><span class="num">4</span>그래프 예시</h2>
+  <div class="card">
+    <p>앱 자체의 그래프 렌더러로 그린 곡선 몇 가지입니다. 장식 곡선은 내장 라이브러리 곡선을 이름 그대로 보여 주고, 일반 함수는 식과 함께 보여 줍니다.</p>
+  </div>
+
+  <h3>장식 곡선</h3>
+  <div class="gal">
+    <figure class="gal-card"><img src="images/art-01-gomdori-blossom.webp" alt="Gomdori Blossom" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Blossom</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-02-gomdori-heart-15.webp" alt="Gomdori Heart 15" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Heart 15</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-03-gomdori-heli-comet.webp" alt="Gomdori Heli Comet" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Heli Comet</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-04-gomdori-wildflower-2.webp" alt="Gomdori Wildflower 2" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Wildflower 2</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-05-gomdori-square-15.webp" alt="Gomdori Square 15" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Square 15</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-06-gomdori-tiger.webp" alt="Gomdori Tiger" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Tiger</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-07-gomdori-flower-1-6.webp" alt="Gomdori Flower 1-6" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower 1-6</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-08-gomdori-flower1-2.webp" alt="Gomdori Flower1-2" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower1-2</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-09-gomdori-flower2-3.webp" alt="Gomdori Flower2-3" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower2-3</figcaption></figure>
+    <figure class="gal-card"><img src="images/art-10-gomdori-flowers1.webp" alt="Gomdori Flowers1" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flowers1</figcaption></figure>
+  </div>
+
+  <h3>일반 함수</h3>
+  <div class="gal">
+    <figure class="gal-card"><img src="images/math-01-sine.webp" alt="y = sin(x) 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = sin(x)</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-02-cubic.webp" alt="y = x³ − 3x 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = x<sup>3</sup> − 3x</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-03-exponential.webp" alt="y = eˣ 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = e<sup>x</sup></figcaption></figure>
+    <figure class="gal-card"><img src="images/math-04-logarithm.webp" alt="y = ln(x) 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = ln(x)</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-05-rational.webp" alt="y = 1/x 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = 1/x</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-06-circle.webp" alt="x² + y² = 9 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup> + y<sup>2</sup> = 9</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-07-ellipse.webp" alt="x²/16 + y²/9 = 1 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup>/16 + y<sup>2</sup>/9 = 1</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-08-hyperbola.webp" alt="x² − y² = 4 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup> − y<sup>2</sup> = 4</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-09-cardioid.webp" alt="(x² + y² − 2x)² = 4(x² + y²) 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">(x<sup>2</sup> + y<sup>2</sup> − 2x)<sup>2</sup> = 4(x<sup>2</sup> + y<sup>2</sup>)</figcaption></figure>
+    <figure class="gal-card"><img src="images/math-10-lemniscate.webp" alt="(x² + y²)² = 8(x² − y²) 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">(x<sup>2</sup> + y<sup>2</sup>)<sup>2</sup> = 8(x<sup>2</sup> − y<sup>2</sup>)</figcaption></figure>
+  </div>
+  </section>
+
+  <!-- 5 ---------------------------------------------------------------- -->
   <section class="seg" id="ko-bar">
-  <h2><span class="num">4</span>범위 — 버튼 설명</h2>
+  <h2><span class="num">5</span>범위 — 버튼 설명</h2>
   <div class="tiles">
     <article class="btn">
       <div class="btn-head"><span class="k k-teal">1:1</span><h4>1:1 — 가로세로 같은 눈금</h4></div>
@@ -1041,9 +1066,9 @@
   <div class="note">X 칸은 살구색, Y 칸은 연보라색이라 어느 축의 칸인지 바로 알 수 있습니다. 처음 값은 <code>−10.0</code>과 <code>10.0</code>입니다.</div>
   </section>
 
-  <!-- 5 ---------------------------------------------------------------- -->
+  <!-- 6 ---------------------------------------------------------------- -->
   <section class="seg" id="ko-toolbar">
-  <h2><span class="num">5</span>도구 막대 — 버튼 설명</h2>
+  <h2><span class="num">6</span>도구 막대 — 버튼 설명</h2>
   <div class="tiles">
     <article class="btn">
       <div class="btn-head"><span class="k k-gray">Plot</span><h4>Plot — 모든 함수 그리기</h4></div>
@@ -1078,9 +1103,9 @@
   </div>
   </section>
 
-  <!-- 6 ---------------------------------------------------------------- -->
+  <!-- 7 ---------------------------------------------------------------- -->
   <section class="seg" id="ko-toprow">
-  <h2><span class="num">6</span>윗줄 — Help, + Add Function, Label</h2>
+  <h2><span class="num">7</span>윗줄 — Help, + Add Function, Label</h2>
   <div class="tiles">
     <article class="btn">
       <div class="btn-head"><span class="k k-purple">Help</span><h4>Help — 이 설명서</h4></div>
@@ -1092,14 +1117,14 @@
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-purple">Label</span><h4>Label — 그래프에 적을 것</h4></div>
-      <p><strong>Graph Label Settings</strong>를 엽니다. 글자 크기, Value Set, 터치 동작, 범위 제한, 표시 라벨(절편, 최댓값·최솟값 점, 교점, 함수 라벨)을 P·Plot·Integral 그래프별로 따로 정합니다. 7장을 보십시오.</p>
+      <p><strong>Graph Label Settings</strong>를 엽니다. 글자 크기, Value Set, 터치 동작, 범위 제한, 표시 라벨(절편, 최댓값·최솟값 점, 교점, 함수 라벨)을 P·Plot·Integral 그래프별로 따로 정합니다. 8장을 보십시오.</p>
     </article>
   </div>
   </section>
 
-  <!-- 7 ---------------------------------------------------------------- -->
+  <!-- 8 ---------------------------------------------------------------- -->
   <section class="seg" id="ko-label">
-  <h2><span class="num">7</span>그래프 라벨 설정과 교점</h2>
+  <h2><span class="num">8</span>그래프 라벨 설정과 교점</h2>
   <div class="card">
     <p><strong>Label</strong> 단추는 <em>Graph Label Settings</em>를 엽니다. 위의 세 탭 <code>p Graph</code>, <code>Plot Graph</code>, <code>Integral Graph</code>가 어느 그래프를 고치는지 정합니다. 고른 탭만 바뀌고 다른 두 탭은 자기 값을 지킵니다. 구석의 <strong>×</strong>는 적용하지 않고 닫습니다.</p>
     <div class="tw">
@@ -1108,8 +1133,8 @@
         <thead><tr><th>항목</th><th>하는 일</th></tr></thead>
         <tbody>
           <tr><td><strong>Text Size</strong></td><td>점 라벨의 크기를 조절합니다. 확대하면 점 라벨이 가장 큰 크기까지 저절로 커집니다.</td></tr>
-          <tr><td><strong>Value Set ›</strong></td><td>이 모드의 <em>Value Settings</em>를 엽니다(12장). Value Set이 켜져 있으면 단추가 강조되고, Integral Graph에서는 비활성입니다.</td></tr>
-          <tr><td><strong>Touch</strong></td><td>Move와 Zoom 줄에서 <code>graph</code> 또는 <code>Axis</code>를 고르며, graph 팝업(10장)을 여는 <strong>Set</strong> 단추가 있습니다. Integral은 Axis를 씁니다.</td></tr>
+          <tr><td><strong>Value Set ›</strong></td><td>이 모드의 <em>Value Settings</em>를 엽니다(13장). Value Set이 켜져 있으면 단추가 강조되고, Integral Graph에서는 비활성입니다.</td></tr>
+          <tr><td><strong>Touch</strong></td><td>Move와 Zoom 줄에서 <code>graph</code> 또는 <code>Axis</code>를 고르며, graph 팝업(11장)을 여는 <strong>Set</strong> 단추가 있습니다. Integral은 Axis를 씁니다.</td></tr>
           <tr><td><strong>Range Limits</strong></td><td>X Min, X Max, Y Min, Y Max. 켜면 함수를 그 묶음 자체 범위의 그 경계 안에서만 그리고 분석하며, 끈 경계는 그래프 창의 가장자리를 씁니다. Integral Graph에서는 쓰지 않습니다.</td></tr>
           <tr><td><strong>Display Labels</strong></td><td>보여 줄 라벨을 고릅니다: X Intercept, Y Intercept, Maximum Point, Minimum Point, Intersection, Function Labels.</td></tr>
           <tr><td><strong>Intersection</strong></td><td>교점 표시를 켜고 끕니다. 옆의 작은 글씨로 비교할 함수를 고르는 창을 엽니다. Plot Graph에서만 쓰며, 다른 탭에서는 <em>Plot only</em>로 비활성입니다.</td></tr>
@@ -1132,13 +1157,13 @@
   </div>
   </section>
 
-  <!-- 8 ---------------------------------------------------------------- -->
+  <!-- 9 ---------------------------------------------------------------- -->
   <section class="seg" id="ko-fn1">
-  <h2><span class="num">8</span>함수 묶음 윗줄 — 버튼 설명</h2>
+  <h2><span class="num">9</span>함수 묶음 윗줄 — 버튼 설명</h2>
   <div class="tiles">
     <article class="btn">
       <div class="btn-head"><span class="k k-teal">Fn N</span><h4>Fn N — 함수 분석</h4></div>
-      <p>왼쪽의 색 배지입니다. 누르면 그 묶음의 식을 분석합니다. 극댓값·극솟값, x절편, y절편, 그리고 원·타원이면 가장 높은 점과 낮은 점을 보여 줍니다. 16장을 보십시오.</p>
+      <p>왼쪽의 색 배지입니다. 누르면 그 묶음의 식을 분석합니다. 극댓값·극솟값, x절편, y절편, 그리고 원·타원이면 가장 높은 점과 낮은 점을 보여 줍니다. 17장을 보십시오.</p>
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-ink">equation</span><h4>수식 입력칸</h4></div>
@@ -1156,9 +1181,9 @@
   </div>
   </section>
 
-  <!-- 9 ---------------------------------------------------------------- -->
+  <!-- 10 --------------------------------------------------------------- -->
   <section class="seg" id="ko-fn2">
-  <h2><span class="num">9</span>함수 묶음 아랫줄 — 버튼 설명</h2>
+  <h2><span class="num">10</span>함수 묶음 아랫줄 — 버튼 설명</h2>
   <div class="tiles">
     <article class="btn">
       <div class="btn-head"><span class="k k-olive">range</span><h4>X min · X max · Y min · Y max</h4></div>
@@ -1170,11 +1195,11 @@
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-purple">B</span><h4>B — 이 함수만의 라벨 설정</h4></div>
-      <p>함수 자체의 라벨 창을 엽니다(11장). 메인 Label을 따르거나, 이 함수만의 표기 모드·글자 크기·Value Set·터치 대상·범위 제한·graph 옵션·표시 라벨을 가집니다.</p>
+      <p>함수 자체의 라벨 창을 엽니다(12장). 메인 Label을 따르거나, 이 함수만의 표기 모드·글자 크기·Value Set·터치 대상·범위 제한·graph 옵션·표시 라벨을 가집니다.</p>
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-green">S</span><h4>S — 관리자(저장 함수)</h4></div>
-      <p><em>Manager</em>를 바로 엽니다. 저장 함수를 이름으로 보여 주며 Add, Edit, Delete, 파일 Open·Import·Replace, View All, Export, Close가 있습니다. 한 번 누르면 선택, 두 번 빠르게 누르면 이 묶음에 불러와 그것만 그립니다. 14장을 보십시오.</p>
+      <p><em>Manager</em>를 바로 엽니다. 저장 함수를 이름으로 보여 주며 Add, Edit, Delete, 파일 Open·Import·Replace, View All, Export, Close가 있습니다. 한 번 누르면 선택, 두 번 빠르게 누르면 이 묶음에 불러와 그것만 그립니다. 15장을 보십시오.</p>
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-blue">G</span><h4>G — 내장 라이브러리</h4></div>
@@ -1182,14 +1207,14 @@
     </article>
     <article class="btn">
       <div class="btn-head"><span class="k k-purple">F</span><h4>F — 대칭</h4></div>
-      <p>대칭 창을 엽니다. 원하는 대칭을 여러 개 고르고 <strong>Apply</strong>를 누르면 하나마다 새 함수 묶음이 추가되며 원래 묶음은 그대로입니다. 15장을 보십시오.</p>
+      <p>대칭 창을 엽니다. 원하는 대칭을 여러 개 고르고 <strong>Apply</strong>를 누르면 하나마다 새 함수 묶음이 추가되며 원래 묶음은 그대로입니다. 16장을 보십시오.</p>
     </article>
   </div>
   </section>
 
-  <!-- 10 --------------------------------------------------------------- -->
+  <!-- 11 --------------------------------------------------------------- -->
   <section class="seg" id="ko-graph">
-  <h2><span class="num">10</span>graph — 터치 동작 설정</h2>
+  <h2><span class="num">11</span>graph — 터치 동작 설정</h2>
   <div class="card">
     <p><strong>graph</strong> 팝업은 <em>Label</em>의 Move 또는 Zoom 옆 <strong>Set</strong>으로, 또는 함수별 라벨 설정에서 엽니다. <code>Touch</code> 대상이 <code>graph</code>인 곡선을 만졌을 때의 동작을 정합니다(3장).</p>
     <ul>
@@ -1201,9 +1226,9 @@
   </div>
   </section>
 
-  <!-- 11 --------------------------------------------------------------- -->
+  <!-- 12 --------------------------------------------------------------- -->
   <section class="seg" id="ko-b">
-  <h2><span class="num">11</span>B — 함수별 라벨 설정</h2>
+  <h2><span class="num">12</span>B — 함수별 라벨 설정</h2>
   <div class="card">
     <p><strong>B</strong>는 그 함수 자체의 라벨 창을 엽니다. <strong>None (Main Label)</strong>을 고르면 메인 Label 설정을 따르고, <strong>Apply</strong>를 고르면 이 함수가 독립합니다. Apply 모드에서 함수는 자기만의 표기 모드, 글자 크기, Value Set, 터치 대상, 범위 제한, graph 옵션, 표시 라벨을 가집니다.</p>
     <ul>
@@ -1215,9 +1240,9 @@
   </div>
   </section>
 
-  <!-- 12 --------------------------------------------------------------- -->
+  <!-- 13 --------------------------------------------------------------- -->
   <section class="seg" id="ko-valueset">
-  <h2><span class="num">12</span>값 설정(Value Settings)</h2>
+  <h2><span class="num">13</span>값 설정(Value Settings)</h2>
   <div class="card">
     <p><strong>Value Set ›</strong>는 Label 또는 B → Apply에서 <em>Value Settings</em>를 엽니다. 이름 붙인 변수, Value Set 자체, 점을 고르는 행의 세 부분이 있습니다.</p>
     <ul>
@@ -1229,9 +1254,9 @@
   </div>
   </section>
 
-  <!-- 13 --------------------------------------------------------------- -->
+  <!-- 14 --------------------------------------------------------------- -->
   <section class="seg" id="ko-dialogs">
-  <h2><span class="num">13</span>그 밖의 팝업 — 버튼 설명</h2>
+  <h2><span class="num">14</span>그 밖의 팝업 — 버튼 설명</h2>
 
   <h3>Line &amp; Outline (L)</h3>
   <div class="card">
@@ -1262,13 +1287,13 @@
 
   <h3>함수 분석 결과 창</h3>
   <div class="card">
-    <p><code>Fn N</code> 색 배지를 누르면 <em>Function Analysis</em> 창이 열리며, 상수 표시 막대, 스크롤되는 결과, <strong>Close</strong>가 있습니다. 무엇을 보여 주는지는 16장에 있습니다.</p>
+    <p><code>Fn N</code> 색 배지를 누르면 <em>Function Analysis</em> 창이 열리며, 상수 표시 막대, 스크롤되는 결과, <strong>Close</strong>가 있습니다. 무엇을 보여 주는지는 17장에 있습니다.</p>
   </div>
   </section>
 
-  <!-- 14 --------------------------------------------------------------- -->
+  <!-- 15 --------------------------------------------------------------- -->
   <section class="seg" id="ko-manager">
-  <h2><span class="num">14</span>관리자(Manager) — 저장 함수와 .txt 파일</h2>
+  <h2><span class="num">15</span>관리자(Manager) — 저장 함수와 .txt 파일</h2>
   <div class="card">
     <p><strong>S</strong>는 <em>Manager</em>를 바로 엽니다. 저장 함수를 이름으로 세 열에 보여 주며, 저장 함수가 없으면 그렇다고 알립니다. <strong>한 번 누르면</strong> 선택하고, <strong>두 번 빠르게 누르면</strong> 그 함수를 S를 누른 묶음에 불러와 그것만 그립니다. 저장 함수는 기기 안 앱 저장 공간에 남습니다. <strong>Export</strong>나 <strong>Save Txt</strong>로 앱 밖에 파일을 남길 수 있습니다.</p>
   </div>
@@ -1282,9 +1307,9 @@
   </div>
   </section>
 
-  <!-- 15 --------------------------------------------------------------- -->
+  <!-- 16 --------------------------------------------------------------- -->
   <section class="seg" id="ko-symmetry">
-  <h2><span class="num">15</span>F — 대칭</h2>
+  <h2><span class="num">16</span>F — 대칭</h2>
   <div class="card">
     <p><strong>F</strong> 단추는 그 함수의 대칭 창을 엽니다. 대칭을 하나 이상 고르고 <strong>Apply</strong>를 누르면 하나마다 새 함수 묶음이 원래 이름에 꼬리를 붙인 이름, 자기 색, 같은 범위로 추가됩니다. 원래 묶음은 바뀌지 않습니다. <strong>Cancel</strong>은 아무것도 추가하지 않습니다.</p>
     <ul>
@@ -1295,9 +1320,9 @@
   </div>
   </section>
 
-  <!-- 16 --------------------------------------------------------------- -->
+  <!-- 17 --------------------------------------------------------------- -->
   <section class="seg" id="ko-analysis">
-  <h2><span class="num">16</span>함수 분석 — 무엇을 보여 주는가</h2>
+  <h2><span class="num">17</span>함수 분석 — 무엇을 보여 주는가</h2>
   <div class="card">
     <p><strong>Fn N</strong> 색 배지를 누르면 <em>Function Analysis</em> 창이 열립니다. 위에 <em>Constant display</em> 막대가 있으며, 모드를 바꾸면 결과가 바로 다시 적히고 그 함수의 표기 모드로도 저장되어 P 라벨에 쓰입니다.</p>
     <ul>
@@ -1309,9 +1334,9 @@
   </div>
   </section>
 
-  <!-- 17 --------------------------------------------------------------- -->
+  <!-- 18 --------------------------------------------------------------- -->
   <section class="seg" id="ko-syntax">
-  <h2><span class="num">17</span>수식 입력 규칙</h2>
+  <h2><span class="num">18</span>수식 입력 규칙</h2>
   <div class="card">
     <p><strong>식을 적는 네 가지 꼴</strong></p>
     <ul>
@@ -1328,21 +1353,12 @@
       <li><strong>생략할 수 있는 곱셈.</strong> <code>2x</code>, <code>2(x+1)</code>, <code>x(x+1)</code>, <code>(x+1)(x-1)</code>, <code>xy</code>, <code>2sin(x)</code>, <code>7π</code>, <code>πx</code> 모두 됩니다.</li>
       <li><strong>거듭제곱과 대소문자.</strong> <code>^</code>와 <code>**</code> 모두 됩니다. <code>X</code>와 <code>Y</code>는 x와 y로 읽으며, 함수 이름은 대문자로 써도 됩니다.</li>
     </ul>
-    <p><strong>쓸 수 있는 함수</strong></p>
-    <ul>
-      <li>삼각: <code>sin</code> <code>cos</code> <code>tan</code> <code>sec</code> <code>csc</code> <code>cot</code>; 역삼각: <code>asin</code> <code>acos</code> <code>atan</code>(<code>arcsin</code> <code>arccos</code> <code>arctan</code>도), <code>acot</code> <code>asec</code> <code>acsc</code>.</li>
-      <li>쌍곡과 역쌍곡: <code>sinh</code> <code>cosh</code> <code>tanh</code> <code>sech</code> <code>csch</code> <code>coth</code> <code>asinh</code> <code>acosh</code> <code>atanh</code> <code>asech</code> <code>acsch</code> <code>acoth</code>.</li>
-      <li>로그: <code>ln</code>, <code>log</code>, <code>log10</code>, <code>log2</code>, <code>log3(x)</code> … <code>logN(x)</code>, 또는 <code>log(x, b)</code>.</li>
-      <li>반올림과 부호: <code>abs</code> <code>sign</code> <code>floor</code> <code>ceil</code> <code>round</code>.</li>
-      <li>그 밖: <code>sqrt</code> <code>exp</code> <code>erf</code> <code>pow</code> <code>max</code> <code>min</code> <code>hypot</code> <code>degrees</code> <code>radians</code> <code>random(x)</code>. <code>nan</code>과 <code>inf</code>도 알아봅니다.</li>
-    </ul>
-    <p class="muted"><code>random(x)</code>는 다시 그릴 때마다 점마다 새 난수를 내므로 분석에서 빼 둡니다.</p>
   </div>
   </section>
 
-  <!-- 18 --------------------------------------------------------------- -->
+  <!-- 19 --------------------------------------------------------------- -->
   <section class="seg" id="ko-tips">
-  <h2><span class="num">18</span>요령·한계·문제 해결</h2>
+  <h2><span class="num">19</span>요령·한계·문제 해결</h2>
   <div class="card">
     <ul>
       <li><strong>아무것도 그려지지 않으면.</strong> 괄호가 짝이 맞는지, Range Limits가 곡선을 잘라 내지 않는지, 곡선이 화면 안에 있는지 봅니다. <strong>P</strong>는 한 곡선씩 보여 줍니다. 식에 k, v, j가 있으면 Value Settings에서 변수가 켜져 있고 올바른지 봅니다.</li>
@@ -1358,9 +1374,9 @@
   </div>
   </section>
 
-  <!-- 19 --------------------------------------------------------------- -->
+  <!-- 20 --------------------------------------------------------------- -->
   <section class="seg" id="ko-info">
-  <h2><span class="num">19</span>앱 정보</h2>
+  <h2><span class="num">20</span>앱 정보</h2>
   <div class="card">
     <div class="tw">
       <table class="kv">
@@ -1372,47 +1388,9 @@
           <tr><th>플랫폼</th><td>Android 7.0 이상 · arm64-v8a · 세로</td></tr>
           <tr><th>내장 라이브러리</th><td>내장 곡선, 그리고 뒤에 저장 함수</td></tr>
           <tr><th>자료</th><td>회원 없음, 수집 없음, 광고 없음, 추적 없음. 수식, 저장 함수, 저장한 <code>.txt</code> 상태, K·V·J 프리셋은 휴대폰 안에 남습니다.</td></tr>
-          <tr><th>네트워크</th><td><strong>Help</strong>와 <strong>Terms of Service</strong>만 브라우저로 이 사이트를 엽니다. INTERNET 권한은 그 밖에 쓰지 않습니다.</td></tr>
-          <tr><th>오픈소스 라이선스</th><td>Kivy, NumPy, Pillow, Matplotlib, Contourpy, Python, DejaVu Fonts — 전문은 <em>Tune → Open Source Licenses</em>에서 봅니다</td></tr>
         </tbody>
       </table>
     </div>
-  </div>
-  </section>
-
-  <!-- 20 --------------------------------------------------------------- -->
-  <section class="seg" id="ko-gallery">
-  <h2><span class="num">20</span>그래프 예시</h2>
-  <div class="card">
-    <p>앱 자체의 그래프 렌더러로 그린 곡선 몇 가지입니다. 장식 곡선은 내장 라이브러리 곡선을 이름 그대로 보여 주고, 일반 함수는 식과 함께 보여 줍니다.</p>
-  </div>
-
-  <h3>장식 곡선</h3>
-  <div class="gal">
-    <figure class="gal-card"><img src="images/art-01-gomdori-blossom.webp" alt="Gomdori Blossom" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Blossom</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-02-gomdori-heart-15.webp" alt="Gomdori Heart 15" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Heart 15</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-03-gomdori-heli-comet.webp" alt="Gomdori Heli Comet" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Heli Comet</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-04-gomdori-wildflower-2.webp" alt="Gomdori Wildflower 2" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Wildflower 2</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-05-gomdori-square-15.webp" alt="Gomdori Square 15" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Square 15</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-06-gomdori-tiger.webp" alt="Gomdori Tiger" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Tiger</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-07-gomdori-flower-1-6.webp" alt="Gomdori Flower 1-6" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower 1-6</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-08-gomdori-flower1-2.webp" alt="Gomdori Flower1-2" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower1-2</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-09-gomdori-flower2-3.webp" alt="Gomdori Flower2-3" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flower2-3</figcaption></figure>
-    <figure class="gal-card"><img src="images/art-10-gomdori-flowers1.webp" alt="Gomdori Flowers1" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">Gomdori Flowers1</figcaption></figure>
-  </div>
-
-  <h3>일반 함수</h3>
-  <div class="gal">
-    <figure class="gal-card"><img src="images/math-01-sine.webp" alt="y = sin(x) 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = sin(x)</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-02-cubic.webp" alt="y = x³ − 3x 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = x<sup>3</sup> − 3x</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-03-exponential.webp" alt="y = eˣ 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = e<sup>x</sup></figcaption></figure>
-    <figure class="gal-card"><img src="images/math-04-logarithm.webp" alt="y = ln(x) 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = ln(x)</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-05-rational.webp" alt="y = 1/x 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">y = 1/x</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-06-circle.webp" alt="x² + y² = 9 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup> + y<sup>2</sup> = 9</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-07-ellipse.webp" alt="x²/16 + y²/9 = 1 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup>/16 + y<sup>2</sup>/9 = 1</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-08-hyperbola.webp" alt="x² − y² = 4 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">x<sup>2</sup> − y<sup>2</sup> = 4</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-09-cardioid.webp" alt="(x² + y² − 2x)² = 4(x² + y²) 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">(x<sup>2</sup> + y<sup>2</sup> − 2x)<sup>2</sup> = 4(x<sup>2</sup> + y<sup>2</sup>)</figcaption></figure>
-    <figure class="gal-card"><img src="images/math-10-lemniscate.webp" alt="(x² + y²)² = 8(x² − y²) 그래프" width="640" height="640" draggable="false" decoding="async"><figcaption class="gal-cap">(x<sup>2</sup> + y<sup>2</sup>)<sup>2</sup> = 8(x<sup>2</sup> − y<sup>2</sup>)</figcaption></figure>
   </div>
   </section>
 
