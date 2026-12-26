@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Gomdori math graph — Privacy Policy (English / 한국어).">
+<meta name="theme-color" content="#0f766e">
+<title>Gomdori math graph — Privacy Policy / 개인정보처리방침</title>
+<style>
+  :root{
+    --bg:#f2f6f8; --card:#ffffff; --ink:#14202b; --ink-2:#2f4152; --muted:#58697a; --line:#dce5ec;
+    --brand:#0f766e; --brand-2:#3fa39b; --brand-ink:#0b5a54; --brand-soft:#e3f2ef; --brand-line:#b9ddd7;
+    --code:#f0f4f8; --code-line:#dbe4ec;
+    --shadow:0 1px 2px rgba(16,24,40,.05), 0 10px 28px rgba(16,24,40,.055);
+    --radius:16px;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#0b1115; --card:#131b21; --ink:#e8eef3; --ink-2:#c2d0db; --muted:#93a4b2; --line:#24313b;
+      --brand:#6fd3c8; --brand-2:#4ca1af; --brand-ink:#8adfd6; --brand-soft:#112d2a; --brand-line:#1e4a45;
+      --code:#182229; --code-line:#26333d;
+      --shadow:none;
+    }
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0; background:var(--bg); color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic",Arial,sans-serif;
+    line-height:1.7; font-size:16px;
+  }
+  .topbar{position:sticky; top:0; z-index:20; background:var(--card); border-bottom:1px solid var(--line)}
+  .topbar-inner{
+    max-width:900px; margin:0 auto; padding:10px 16px;
+    display:flex; align-items:center; gap:10px; flex-wrap:wrap;
+  }
+  .brand{font-weight:800; font-size:1rem; margin-right:auto; letter-spacing:-.01em}
+  .brand span{color:var(--brand); font-weight:700}
+  .langsw{display:flex; gap:6px; align-items:center; flex-wrap:wrap}
+  .langsw button{
+    font:inherit; font-size:.85rem; font-weight:650; cursor:pointer;
+    padding:6px 12px; border-radius:999px; border:1.5px solid var(--brand);
+    background:transparent; color:var(--brand);
+  }
+  .langsw button.on{background:var(--brand); color:#fff}
+  @media (prefers-color-scheme: dark){ .langsw button.on{color:#06201d} }
+  .langsw a.tlink{
+    font-size:.85rem; font-weight:650; text-decoration:none; color:var(--ink);
+    border:1.5px solid var(--line); padding:6px 12px; border-radius:999px;
+  }
+  .langsw a.tlink:hover{border-color:var(--brand)}
+  .wrap{max-width:900px; margin:0 auto; padding:20px 16px 72px}
+  .hero{
+    background:linear-gradient(135deg,#0e4f4a 0%,#147c74 52%,#4ea9b1 100%); color:#fff;
+    border-radius:20px; padding:28px 22px;
+  }
+  .hero h1{margin:0 0 6px; font-size:clamp(1.4rem, 1.1rem + 1.4vw, 1.75rem); line-height:1.25; letter-spacing:-.02em}
+  .hero p{margin:0; opacity:.94; font-size:.96rem}
+  .hero .meta{margin-top:12px; font-size:.82rem; opacity:.88; line-height:1.6}
+  h2{font-size:1.1rem; margin:28px 0 9px; letter-spacing:-.01em; display:flex; gap:10px; align-items:center; line-height:1.35}
+  h2 .num{
+    flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center;
+    min-width:28px; height:28px; padding:0 6px; border-radius:9px;
+    background:var(--brand); color:#fff; font-size:.84rem; font-weight:800;
+  }
+  @media (prefers-color-scheme: dark){ h2 .num{color:#06201d} }
+  p{margin:8px 0}
+  ul{margin:8px 0; padding-left:1.25rem}
+  li{margin:5px 0}
+  a{color:var(--brand); text-underline-offset:2px}
+  code{
+    background:var(--code); border:1px solid var(--code-line); border-radius:6px;
+    padding:1px 5px; font-size:.9em;
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Noto Sans Mono",monospace;
+    overflow-wrap:anywhere;
+  }
+  .card{background:var(--card); border:1px solid var(--line); border-radius:var(--radius); padding:17px 20px; margin:12px 0; box-shadow:var(--shadow)}
+  .card > :first-child{margin-top:0}
+  .card > :last-child{margin-bottom:0}
+  .summary{background:var(--brand-soft); border:1px solid var(--brand-line); border-radius:var(--radius); padding:15px 19px; margin:16px 0}
+  .summary strong{color:var(--brand-ink)}
+  .summary p{margin:0 0 4px}
+  .muted{color:var(--muted); font-size:.92rem}
+  .totop{display:inline-block; margin-top:10px; font-weight:650}
+  footer{
+    max-width:900px; margin:0 auto; padding:24px 16px 56px;
+    color:var(--muted); font-size:.86rem; border-top:1px solid var(--line);
+  }
+  @media print{ .topbar{position:static} .card{box-shadow:none} .doc[hidden]{display:none !important} body{background:#fff} }
+  @media (max-width:640px){
+    body{font-size:15.5px}
+    .wrap{padding:16px 12px 64px}
+    .hero{padding:22px 18px; border-radius:16px}
+    .card{padding:14px 15px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">Gomdori math graph <span>· Privacy</span></div>
+    <nav class="langsw" aria-label="Language / 언어">
+      <button type="button" data-set-lang="en" class="on" aria-pressed="true">English</button>
+      <button type="button" data-set-lang="ko" aria-pressed="false">한국어</button>
+      <a class="tlink" href="terms.html">Terms / 약관</a>
+      <a class="tlink" href="help.html">Help / 설명서</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="top">
+
+<!-- ======================= ENGLISH ======================= -->
+<div class="doc" data-lang="en">
+
+  <section class="hero">
+    <h1>Privacy Policy — Gomdori math graph</h1>
+    <p>Provided by Sannaeum</p>
+    <div class="meta">Effective date: 2026-12-26 · App: Gomdori math graph (kr.lifefood.en.gomdori2) · <a href="help.html" style="color:#fff;text-decoration:underline">User guide</a></div>
+  </section>
+
+  <div class="summary">
+    <p><strong>In plain words</strong></p>
+    <ul>
+      <li>The App is a graphing calculator for mathematics. It runs on your own phone.</li>
+      <li>There is no account and no sign-up. The App collects no personal data, stores none on developer servers, and shares none with third parties.</li>
+      <li>There is no advertising, no analytics and no tracking.</li>
+      <li>Your equations, saved functions, presets and settings stay only on your device, and are deleted when you uninstall the App or clear its data.</li>
+    </ul>
+  </div>
+
+  <h2 id="en-1"><span class="num">1</span>Scope of this policy</h2>
+  <div class="card">
+    <p>This Privacy Policy explains how <strong>Sannaeum</strong> ("the Developer", "we") handles information in connection with the mobile application <strong>Gomdori math graph</strong> ("the App", package name <code>kr.lifefood.en.gomdori2</code>), provided by Sannaeum. It applies to the App and to the pages of this website.</p>
+    <p>Your use of the App is also governed by our <a href="terms.html">Terms of Service</a>. Please read this policy together with those Terms.</p>
+  </div>
+
+  <h2 id="en-2"><span class="num">2</span>Information we do not collect</h2>
+  <div class="card">
+    <p>The App does not collect, request or record any personal data about you.</p>
+    <ul>
+      <li><strong>No account.</strong> There is no account system and no sign-up. You do not need to give us your name, email address, phone number, contacts, location, photos or any other personal information to use the App.</li>
+      <li><strong>No advertising, analytics or tracking.</strong> The App contains no advertising, no analytics and no tracking SDK, and it does not build a profile of you.</li>
+      <li><strong>Nothing on developer servers.</strong> We do not collect device identifiers or usage data, and we do not store any of your data on developer servers.</li>
+      <li><strong>No sharing.</strong> We do not share, sell or rent personal data with third parties. We hold no personal data to share.</li>
+      <li>Because the App collects no personal data, no personal data is transmitted to the Developer.</li>
+    </ul>
+  </div>
+
+  <h2 id="en-3"><span class="num">3</span>Your data stays on your device</h2>
+  <div class="card">
+    <p>All calculations happen on your phone. The App keeps the following only in its own private storage on your device:</p>
+    <ul>
+      <li><strong>Equations, the function list and saved functions</strong>, including saved functions in <code>functions.json</code></li>
+      <li><strong>K·V·J presets</strong> — the saved values for the named variables K, V and J — in <code>kvj_presets.json</code></li>
+      <li><strong>Settings</strong> and other app preferences</li>
+    </ul>
+    <p>Files the App writes or reads:</p>
+    <ul>
+      <li><strong>Graph pictures</strong> you export with <em>Save → JPG</em> are written to the folder you choose in the system save dialog, or to your device's <code>Pictures/GomdoriGraph</code> folder, or to the App's own folder if that is not available.</li>
+      <li><strong>Text files</strong> you create with <em>Save Txt</em> or <em>Export</em>, and files you open with <em>Load Txt</em> or <em>Open</em>, are read from and written to the folder you choose in the system file dialog, or to the App's own storage if that dialog is not available. These files hold only your equations and settings.</li>
+    </ul>
+    <p>The Developer has no access to any of this data. Nothing is uploaded to, synced with, or backed up by the Developer.</p>
+  </div>
+
+  <h2 id="en-4"><span class="num">4</span>Retention and deletion</h2>
+  <div class="card">
+    <p>Data the App stores stays on your device until you delete it. <strong>Uninstalling the App or clearing its app data</strong> (for example in Android <em>Settings → Apps → Gomdori math graph → Storage → Clear data</em>) permanently deletes all functions, presets, settings and other data the App has stored. Because the Developer keeps no copy, there is nothing left for us to delete at your request.</p>
+    <p>Files you exported — JPG images and TXT files — remain in the folder you chose until you delete them yourself.</p>
+  </div>
+
+  <h2 id="en-5"><span class="num">5</span>Permissions and network use</h2>
+  <div class="card">
+    <p>The only permission the App requests is <code>INTERNET</code> access.</p>
+    <p>It is used only so your browser can open external pages when you tap their links: the User Guide (<em>Help</em>), the Terms of Service, and this Privacy Policy. These pages are hosted on GitHub Pages. When your browser loads a web page, the host may receive ordinary web server request information such as your IP address, browser type and the time of the request, as any website does. No equations, saved functions, settings or other content of yours are transmitted with that request.</p>
+    <p>The App does not use the network for anything else: there is no account, no syncing, no advertising and no analytics.</p>
+  </div>
+
+  <h2 id="en-6"><span class="num">6</span>Children's privacy</h2>
+  <div class="card">
+    <p>The App is a general-purpose mathematics tool. We do not knowingly collect personal information from children — in fact, the App collects no personal information from anyone, of any age. There are no accounts, no advertising and no analytics.</p>
+  </div>
+
+  <h2 id="en-7"><span class="num">7</span>Google Play purchases and third-party links</h2>
+  <div class="card">
+    <p>The App is distributed through Google Play. Purchases, payments and refunds are processed solely by Google Play under Google Play's privacy policy and terms. The Developer does not receive or process your payment details.</p>
+    <p>This website and the App's pages may link to external pages such as GitHub Pages; those services handle information under their own privacy policies.</p>
+  </div>
+
+  <h2 id="en-8"><span class="num">8</span>Changes to this policy</h2>
+  <div class="card">
+    <p>This Privacy Policy may be revised. The revised version takes effect when it is published on this page, and the effective date shown above is updated accordingly. If a change is material, it will be announced on this page. Continued use of the App after a revision means you accept the revised policy.</p>
+  </div>
+
+  <h2 id="en-9"><span class="num">9</span>Contact</h2>
+  <div class="card">
+    <p>Questions about this Privacy Policy, or about privacy in the App, are welcome at <a href="mailto:ugijil@gmail.com">ugijil@gmail.com</a>.</p>
+    <p class="muted">Developer: Sannaeum · App: Gomdori math graph (곰돌이 수학 그래프) · Effective 2026-12-26</p>
+    <p style="margin-bottom:0"><a class="totop" href="#top">↑ Back to top</a> · <a href="terms.html">Terms of Service</a> · <a href="help.html">User guide / 설명서</a></p>
+  </div>
+</div>
+
+<!-- ======================= KOREAN ======================= -->
+<div class="doc" data-lang="ko" hidden>
+
+  <section class="hero">
+    <h1>개인정보처리방침 — 곰돌이 수학 그래프</h1>
+    <p>제공: 산내음(Sannaeum)</p>
+    <div class="meta">시행일: 2026년 12월 26일 · 앱: 곰돌이 수학 그래프 (kr.lifefood.en.gomdori2) · <a href="help.html" style="color:#fff;text-decoration:underline">설명서</a></div>
+  </section>
+
+  <div class="summary">
+    <p><strong>쉽게 말하면</strong></p>
+    <ul>
+      <li>이 앱은 수학 그래프를 그리는 계산 도구이며, 사용자의 휴대폰 안에서 동작합니다.</li>
+      <li>회원가입이 없습니다. 앱은 개인정보를 수집하지 않고, 개발자 서버에 저장하지 않으며, 제3자에게 제공하지 않습니다.</li>
+      <li>광고, 분석 도구, 추적 기능이 없습니다.</li>
+      <li>수식, 저장한 함수, 프리셋, 설정은 기기 안에만 남으며, 앱을 지우거나 앱 데이터를 지우면 함께 사라집니다.</li>
+    </ul>
+  </div>
+
+  <h2 id="ko-1"><span class="num">1</span>방침의 적용 범위</h2>
+  <div class="card">
+    <p>본 개인정보처리방침은 <strong>산내음</strong>(이하 "개발자")이 제공하는 수학 함수 그래프 앱 <strong>곰돌이 수학 그래프</strong>(Gomdori math graph, 패키지 이름 <code>kr.lifefood.en.gomdori2</code>, 이하 "앱")의 정보 처리 방식을 설명합니다. 본 방침은 앱과 이 웹사이트의 페이지에 적용됩니다.</p>
+    <p>앱의 이용에는 <a href="terms.html">이용약관</a>이 함께 적용됩니다. 본 방침은 그 약관과 함께 읽어 주십시오.</p>
+  </div>
+
+  <h2 id="ko-2"><span class="num">2</span>수집하지 않는 정보</h2>
+  <div class="card">
+    <p>앱은 사용자에 관한 어떤 개인정보도 수집·요구·기록하지 않습니다.</p>
+    <ul>
+      <li><strong>회원 체계가 없습니다.</strong> 회원가입이 없으며, 앱을 쓰기 위해 이름, 이메일 주소, 전화번호, 연락처, 위치, 사진 등 개인정보를 개발자에게 제공하실 필요가 없습니다.</li>
+      <li><strong>광고, 분석, 추적이 없습니다.</strong> 앱에는 광고, 분석 도구, 추적 SDK가 없으며, 사용자 프로필을 만들지 않습니다.</li>
+      <li><strong>개발자 서버에 저장하지 않습니다.</strong> 기기 식별자나 이용 기록을 수집하지 않고, 사용자의 어떤 자료도 개발자 서버에 저장하지 않습니다.</li>
+      <li><strong>제3자에게 제공하지 않습니다.</strong> 개인정보를 제3자에게 제공·판매·대여하지 않습니다. 제공할 개인정보 자체를 가지고 있지 않습니다.</li>
+      <li>앱은 개인정보를 수집하지 않으므로, 개발자에게 전달되는 개인정보도 없습니다.</li>
+    </ul>
+  </div>
+
+  <h2 id="ko-3"><span class="num">3</span>자료는 기기 안에만 머뭅니다</h2>
+  <div class="card">
+    <p>모든 계산은 사용자의 휴대폰 안에서 이루어집니다. 앱은 다음 자료를 기기 안 앱 전용 저장 공간에만 둡니다.</p>
+    <ul>
+      <li><strong>수식, 함수 목록, 저장한 함수</strong> — 저장 함수는 <code>functions.json</code></li>
+      <li><strong>K·V·J 프리셋</strong> — 이름 붙인 변수 K, V, J에 저장한 값 — 은 <code>kvj_presets.json</code></li>
+      <li><strong>설정</strong>과 그 밖의 앱 환경 값</li>
+    </ul>
+    <p>앱이 읽고 쓰는 파일:</p>
+    <ul>
+      <li><strong>그래프 그림</strong>은 <em>Save → JPG</em>로 저장할 때 시스템 저장 창에서 고른 폴더, 또는 기기의 <code>Pictures/GomdoriGraph</code> 폴더, 그것이 어려우면 앱 전용 폴더에 기록됩니다.</li>
+      <li><strong>텍스트 파일</strong>은 <em>Save Txt</em>·<em>Export</em>로 만들거나 <em>Load Txt</em>·<em>Open</em>으로 열 때 시스템 파일 창에서 고른 폴더(창을 쓸 수 없으면 앱 전용 저장 공간)에서 읽고 씁니다. 이 파일에는 사용자의 수식과 설정만 들어갑니다.</li>
+    </ul>
+    <p>개발자는 이 자료에 접근할 수 없습니다. 어떤 자료도 개발자 쪽으로 업로드되거나 동기화되거나 백업되지 않습니다.</p>
+  </div>
+
+  <h2 id="ko-4"><span class="num">4</span>보관과 삭제</h2>
+  <div class="card">
+    <p>앱이 저장한 자료는 사용자가 지울 때까지 기기 안에 남습니다. <strong>앱을 삭제하거나 앱 데이터를 지우면</strong>(예: Android <em>설정 → 앱 → 곰돌이 수학 그래프 → 저장공간 → 저장공간 비우기</em>) 앱이 저장한 함수, 프리셋, 설정과 그 밖의 자료가 모두 영구히 삭제됩니다. 개발자는 사본을 가지고 있지 않으므로, 사용자가 삭제를 요청할 개발자 쪽 자료도 없습니다.</p>
+    <p>사용자가 내보낸 파일(JPG 그림, TXT 파일)은 사용자가 직접 지울 때까지 고른 폴더에 남습니다.</p>
+  </div>
+
+  <h2 id="ko-5"><span class="num">5</span>권한과 네트워크 사용</h2>
+  <div class="card">
+    <p>앱이 요청하는 권한은 인터넷 접근(<code>INTERNET</code>) 하나뿐입니다.</p>
+    <p>이 권한은 설명서(<em>Help</em>), 이용약관, 본 개인정보처리방침의 링크를 누를 때 브라우저로 해당 페이지를 여는 데만 쓰입니다. 이 페이지들은 GitHub Pages에서 제공됩니다. 브라우저가 웹 페이지를 받아 올 때 다른 웹사이트와 마찬가지로 접속 IP 주소, 브라우저 종류, 접속 시각 같은 통상적인 요청 정보가 그 호스트에 전달될 수 있습니다. 사용자의 수식, 저장한 함수, 설정 등 어떤 내용도 그 요청에 함께 전송되지 않습니다.</p>
+    <p>앱은 그 밖의 목적으로 네트워크를 쓰지 않습니다. 회원, 동기화, 광고, 분석 기능이 없습니다.</p>
+  </div>
+
+  <h2 id="ko-6"><span class="num">6</span>아동의 개인정보</h2>
+  <div class="card">
+    <p>앱은 일반 수학 도구입니다. 개발자는 아동의 개인정보를 알면서 수집하지 않으며, 실제로 연령과 관계없이 누구의 개인정보도 수집하지 않습니다. 회원 체계, 광고, 분석 도구가 없습니다.</p>
+  </div>
+
+  <h2 id="ko-7"><span class="num">7</span>Google Play 결제와 외부 링크</h2>
+  <div class="card">
+    <p>앱은 Google Play를 통해 배포됩니다. 구매, 결제, 환불은 Google Play의 개인정보 처리방침과 약관에 따라 Google Play가 전담하여 처리합니다. 개발자는 사용자의 결제 정보를 받거나 처리하지 않습니다.</p>
+    <p>이 웹사이트와 앱의 페이지에는 GitHub Pages 같은 외부 페이지로 가는 링크가 있을 수 있으며, 그 서비스는 자기 개인정보 처리방침에 따라 정보를 다룹니다.</p>
+  </div>
+
+  <h2 id="ko-8"><span class="num">8</span>방침의 변경</h2>
+  <div class="card">
+    <p>본 개인정보처리방침은 개정될 수 있습니다. 개정된 방침은 이 페이지에 게시된 때부터 효력이 있으며, 위의 시행일도 함께 고칩니다. 중요한 변경은 이 페이지에서 알려 드립니다. 개정 후에도 앱을 계속 사용하시면 개정 방침에 동의하신 것으로 봅니다.</p>
+  </div>
+
+  <h2 id="ko-9"><span class="num">9</span>문의</h2>
+  <div class="card">
+    <p>본 개인정보처리방침이나 앱의 개인정보 처리에 관한 문의는 <a href="mailto:ugijil@gmail.com">ugijil@gmail.com</a>으로 보내 주십시오.</p>
+    <p class="muted">개발: 산내음(Sannaeum) · 앱: 곰돌이 수학 그래프 (Gomdori math graph) · 시행일 2026-12-26</p>
+    <p style="margin-bottom:0"><a class="totop" href="#top">↑ 맨 위로</a> · <a href="terms.html">이용약관</a> · <a href="help.html">설명서 / User guide</a></p>
+  </div>
+</div>
+
+</main>
+
+<footer>
+  <div>Gomdori math graph · Sannaeum · <a href="mailto:ugijil@gmail.com">ugijil@gmail.com</a></div>
+  <div>개인정보처리방침 · Privacy Policy: <a href="privacy.html">privacy.html</a> · 이용약관 · Terms: <a href="terms.html">terms.html</a></div>
+  <div>설명서 · User guide: <a href="help.html">help.html</a></div>
+</footer>
+
+<script>
+(function () {
+  function apply(lang) {
+    lang = (lang === 'ko') ? 'ko' : 'en';
+    document.documentElement.lang = lang;
+    var docs = document.querySelectorAll('.doc');
+    for (var i = 0; i < docs.length; i++) {
+      var d = docs[i];
+      if (d.getAttribute('data-lang') === lang) { d.removeAttribute('hidden'); }
+      else { d.setAttribute('hidden', ''); }
+    }
+    var btns = document.querySelectorAll('[data-set-lang]');
+    for (var j = 0; j < btns.length; j++) {
+      var b = btns[j];
+      var on = (b.getAttribute('data-set-lang') === lang);
+      if (on) { b.className = 'on'; } else { b.className = ''; }
+      b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    var links = document.querySelectorAll('a[href]');
+    for (var k = 0; k < links.length; k++) {
+      var a = links[k];
+      var href = a.getAttribute('href') || '';
+      if (href.indexOf('help.html') === -1 && href.indexOf('terms.html') === -1) { continue; }
+      var base = href.split('?')[0];
+      a.setAttribute('href', lang === 'ko' ? base + '?lang=ko' : base);
+    }
+  }
+  var btns = document.querySelectorAll('[data-set-lang]');
+  for (var i = 0; i < btns.length; i++) {
+    btns[i].addEventListener('click', function () {
+      apply(this.getAttribute('data-set-lang'));
+      window.scrollTo(0, 0);
+    });
+  }
+  var asked = '';
+  try {
+    var m = /[?&]lang=([^&]*)/.exec(window.location.search || '');
+    if (m) { asked = decodeURIComponent(m[1]).toLowerCase(); }
+  } catch (e) {}
+  apply(asked === 'ko' ? 'ko' : 'en');
+})();
+</script>
+</body>
+</html>
